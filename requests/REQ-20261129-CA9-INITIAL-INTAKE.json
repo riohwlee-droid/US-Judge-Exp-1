@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "request_id": "REQ-20261129-CA9-INITIAL-INTAKE",
+  "base_checkpoint": "S0002-ca9-whitmore-appointment",
+  "base_revision": 3,
+  "checkpoint": "S0003-ca9-initial-intake",
+  "events": [
+    {
+      "id": "EV-20261129-CA9-INITIAL-INTAKE",
+      "type": "ca9.supply_intake",
+      "payload": {
+        "limit": 1,
+        "reviews": {
+          "CA9-26-001": {
+            "conflict_review_completed": true,
+            "jurisdiction_review_completed": true,
+            "review_note": "Clerk intake review at 2026-11-30 08:30 PST: sealed FIFO candidate; NDCA Oakland federal Title VII civil action under 28 USC 1331; separate final judgment 2026-08-21 resolves sole claim, timely notice 2026-09-03 (13 days, FRAP 4(a)(1)(A)), no recorded tolling motion, appellate jurisdiction 28 USC 1291; opening, answer and reply filed, no known related appeal per both briefs. Compared case actor names, counsel, district judge Rosa L. Vellum and recorded former firm/government/district history; no recorded identity match or prior Whitmore ruling in retained docket. Intake-level screening only; individual financial/family/prior-participation declarations and calendar slot conflict clearance remain required before assigning any panel, particularly former NDCA judge Whitmore. No individual clearance inferred from incomplete profile. No merits determination or game-time advance."
+          }
+        }
+      }
+    }
+  ]
+}
