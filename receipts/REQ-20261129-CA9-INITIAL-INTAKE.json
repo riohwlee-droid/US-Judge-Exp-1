@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "request_id": "REQ-20261129-CA9-INITIAL-INTAKE",
+  "request_sha256": "c83a1a069c7641bdd075435ee61c18a0ff6e3f87e2742f52da8503b7dbd23f1e",
+  "status": "accepted",
+  "checkpoint": "S0003-ca9-initial-intake",
+  "revision": 37
+}
