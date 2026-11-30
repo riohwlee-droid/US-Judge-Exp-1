@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "S0004-ca9-first-calendar",
+  "parent": "S0003-ca9-initial-intake",
+  "parent_manifest_sha256": "7bdb74aff51fad910b48a2e3bef0302d5e951aae17f6605ab43af854fdba93da",
+  "base_revision": 37,
+  "revision": 38,
+  "state_path": "saves/S0004-ca9-first-calendar/state.json",
+  "events_path": "saves/S0004-ca9-first-calendar/events.json",
+  "state_digest": "5363e7c6ab60e43e21e74efff1c3dcc91ed6c3fd9a57abfa74ddaf9e1f7df8ec",
+  "events_digest": "b5ea6c17f4abbe1a61706e298dc181c6dd04d45ec8077d3bfd6f051a5499568f"
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_serial": 3,
+  "next_serial": 4,
   "jobs": {
     "CA9-26-001": {
       "id": "CA9-26-001",
@@ -170,6 +170,28 @@
           "action": "seal",
           "note": "Immutable release if all gates pass.",
           "revision": 1
+        }
+      ]
+    },
+    "CA9-SUP-000003": {
+      "id": "CA9-SUP-000003",
+      "version": "v1",
+      "track": "civil_trial",
+      "origin_district": "AZ",
+      "legal_cutoff": "2026-11-27",
+      "status": "queued",
+      "stage_index": -1,
+      "attempt": 0,
+      "blueprint_path": "factory/CA9-SUP-000003/v1/blueprint.json",
+      "release_path": null,
+      "release_digest": null,
+      "record_as_of": null,
+      "requested_revision": 38,
+      "history": [
+        {
+          "action": "request",
+          "note": "automatic stock replenishment",
+          "revision": 38
         }
       ]
     }
@@ -356,6 +378,6 @@
       "stage_index": 5
     }
   },
-  "as_of_checkpoint": "S0003-ca9-initial-intake",
-  "as_of_revision": 37
+  "as_of_checkpoint": "S0004-ca9-first-calendar",
+  "as_of_revision": 38
 }

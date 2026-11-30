@@ -1,0 +1,45 @@
+[
+  {
+    "id": "EV-20261130-CA9-FIRST-CALENDAR-A1",
+    "type": "ca9.assign",
+    "payload": {
+      "case_id": "CA9-26-001",
+      "seed": "346e5f25ebd445e3dc64167b833bdb5662c92f231de6866f8e885e9340f739dc",
+      "calendar_month": "2027-01",
+      "case_weight": 1,
+      "slots": [
+        {
+          "id": "SF-2027-01-A",
+          "location": "San Francisco",
+          "month": "2027-01",
+          "judges": [
+            "J-CA9-01",
+            "J-CA9-13",
+            "J-CA9-19"
+          ],
+          "conflicts": [],
+          "remaining_weight": 4,
+          "total_weight": 4
+        },
+        {
+          "id": "SF-2027-01-B",
+          "location": "San Francisco",
+          "month": "2027-01",
+          "judges": [
+            "J-CA9-28",
+            "J-CA9-PLAYER",
+            "J-CA9-S01"
+          ],
+          "conflicts": [],
+          "remaining_weight": 4,
+          "total_weight": 4
+        }
+      ],
+      "calendar_review_completed": true,
+      "legal_review_completed": true,
+      "rule_basis": "GO 3.2–3.3 and repository CA9 operating package as of 2026-11-27; ordinary three-member Ninth Circuit panels. Clerk simulation: January 2027 San Francisco sitting, local available roster only, six active-status roster members including one senior judge, no other recorded assignments or availability restrictions. Fixed ascending roster seniority split into two consecutive groups of three, equal capacity four weight units each. No panel preference or redraw. All candidate NPC declarations simulated negative after comparing recorded names/careers with retained case party/counsel/district-judge metadata; Whitmore explicitly directed by user to assume no conflicts, including financial/family/prior participation. Prior district judgment was by Rosa L. Vellum, not Whitmore. No current district judge sitting on originating district appeal. Calendar month is a simulated sitting allocation, not an actual hearing date.",
+      "priority_review": "Briefing complete 2026-11-24; ordinary represented civil appeal of final judgment, no related appeal, recorded emergency, expedited request or statutory priority; oldest registered unassigned case, ordinary weight one, no existing assigned workload. January 2027 allows advance preparation; no argument date set and no merits screening determination.",
+      "supply_calendar": true
+    }
+  }
+]
