@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "request_id": "REQ-20261202-CA9-ADDITIONAL-CALENDAR",
+  "base_checkpoint": "S0006-ca9-001-record-review",
+  "base_revision": 44,
+  "checkpoint": "S0007-ca9-additional-calendar",
+  "events": [
+    {
+      "id": "EV-20261202-CA9-ADDITIONAL-INTAKE",
+      "type": "ca9.supply_intake",
+      "payload": {
+        "limit": 1,
+        "reviews": {
+          "CA9-SUP-000001": {
+            "conflict_review_completed": true,
+            "jurisdiction_review_completed": true,
+            "review_note": "Oldest eligible sealed case, reviewed 2026-12-02 17:00 PST. NDCA criminal case within 18 USC 3231, final judgment of conviction and sentence entered 2026-09-01 disposing of sole count; 28 USC 1291 appellate jurisdiction. Notice filed 2026-09-10, nine days after judgment within FRAP 4(b)(1)(A); no later tolling motion on retained docket. Briefing order and docket show October 15 opening, November 12 answer, November 23 reply, no known related appeal per counsel. Record-as-of and cutoff match. Compared all named actors against recorded roster and Whitmore's prior roles: district judge Miriam V. Keene, not Whitmore; player prior USAO/NDCA roles screened under explicit user no-conflict assumption. NPC individual declarations simulated negative, including specifically verifying no family/financial or other relationship between witness Evan L. Merrick and Judge Ethan D. Merrick (shared surname only; no relationship supplied in existing fictional records); no candidate was district judge in this proceeding. No merits view taken. Actual surrender/current custody not established in retained judgment/docket; flag for calendar priority review. Intake one case because request concerns available San Francisco sitting, not unrelated Pasadena calendar; no leapfrog."
+          }
+        }
+      }
+    },
+    {
+      "id": "EV-20261202-CA9-ADDITIONAL-CALENDAR",
+      "type": "ca9.clerk_calendar",
+      "payload": {
+        "limit": 1,
+        "reviews": {
+          "CA9-SUP-000001": {
+            "calendar_review_completed": true,
+            "legal_review_completed": true,
+            "rule_basis": "GO 3.2–3.3, stored operating package and legal cutoff 2026-11-27. Reuse January 2027 San Francisco preconstituted slots from first calendar event without changing membership or capacity. All six roster members remain available in official state; A has no recorded assignments, B has one of four weight units used. Same conflict screening as intake: player user-authorized assumption, fictional NPC negative declarations including shared surname check; no prior participation or originating district judge on either panel. Both slots eligible, one deterministic draw only. No user-selected case or forced assignment.",
+            "priority_review": "Criminal conviction appeal with six-month imprisonment sentence, briefing complete November 23, no related appeal or recorded emergency motion. Actual surrender/release-pending-appeal status not established: treat as potentially custody-sensitive and prioritize review in earliest existing January San Francisco calendar; do not presume out of custody or a fixed hearing date. Clerk to confirm custody/expedition needs before fixing oral argument. One unit under existing simulated weight policy; both slots have room, no conflicting assignment recorded. No merits or no-argument decision.",
+            "calendar_month": "2027-01",
+            "case_weight": 1,
+            "slots": [
+              {
+                "id": "SF-2027-01-A",
+                "location": "San Francisco",
+                "month": "2027-01",
+                "judges": [
+                  "J-CA9-01",
+                  "J-CA9-13",
+                  "J-CA9-19"
+                ],
+                "conflicts": [],
+                "total_weight": 4
+              },
+              {
+                "id": "SF-2027-01-B",
+                "location": "San Francisco",
+                "month": "2027-01",
+                "judges": [
+                  "J-CA9-28",
+                  "J-CA9-PLAYER",
+                  "J-CA9-S01"
+                ],
+                "conflicts": [],
+                "total_weight": 4
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
