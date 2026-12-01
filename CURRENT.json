@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checkpoint": "S0004-ca9-first-calendar",
-  "revision": 38,
-  "manifest_sha256": "24cb8f3d7731626be5e4e6d800abcf9df6e9480ea6722f2dea81110ae0738368"
+  "checkpoint": "S0005-ca9-001-clerk-tasks",
+  "revision": 41,
+  "manifest_sha256": "1cf560f7caeb3a6eac557e6afe1d6e586e51aad7d4187a946a5c61088bfb6ef0"
 }

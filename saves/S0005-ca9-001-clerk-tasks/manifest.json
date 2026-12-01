@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "S0005-ca9-001-clerk-tasks",
+  "parent": "S0004-ca9-first-calendar",
+  "parent_manifest_sha256": "24cb8f3d7731626be5e4e6d800abcf9df6e9480ea6722f2dea81110ae0738368",
+  "base_revision": 38,
+  "revision": 41,
+  "state_path": "saves/S0005-ca9-001-clerk-tasks/state.json",
+  "events_path": "saves/S0005-ca9-001-clerk-tasks/events.json",
+  "state_digest": "fccfb7f4f0bdc7fb350f880a86adef68dcc87dd3fe36c9c152e7a6f656dda75b",
+  "events_digest": "5b65dbea41eac37a84ca5867d4a9097879bf3e3084780fee10e93d40f474367a"
+}

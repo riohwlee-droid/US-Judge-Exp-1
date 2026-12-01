@@ -1,0 +1,41 @@
+[
+  {
+    "id": "EV-20261201-CA9-001-TASK-ELENA",
+    "type": "task.assign",
+    "payload": {
+      "task_id": "TASK-CA9-26-001-ELENA-01",
+      "case_id": "CA9-26-001",
+      "assignee_id": "CH-J-CA9-PLAYER-LC1",
+      "assigning_judge_id": "J-CA9-PLAYER",
+      "task_kind": "bench_memo",
+      "due_at": "2026-12-07T17:00:00-08:00",
+      "instructions": "Prepare a confidential, English-language neutral bench memorandum for Judge Whitmore. Review both sides' briefs and the lower-court ruling; state jurisdiction and standard of review, procedural history, preserved issues, strongest arguments and counterarguments, alternative legally supportable dispositions and proposed oral argument questions. Incorporate Ivy's record verification and Tessa's authority research when actually completed; reconcile disagreements explicitly. Distinguish evidence from allegations and do not predetermine the judge's vote. Provide precise record pinpoints and verified research packet under LEGAL_RESEARCH.md; cite actual source texts and bounded subsequent-treatment checks. Do not circulate outside Whitmore chambers."
+    }
+  },
+  {
+    "id": "EV-20261201-CA9-001-TASK-IVY",
+    "type": "task.assign",
+    "payload": {
+      "task_id": "TASK-CA9-26-001-IVY-01",
+      "case_id": "CA9-26-001",
+      "assignee_id": "CH-J-CA9-PLAYER-LC2",
+      "assigning_judge_id": "J-CA9-PLAYER",
+      "task_kind": "record_check",
+      "due_at": "2026-12-02T17:00:00-08:00",
+      "instructions": "Prepare a confidential English record-review report: examine lower court docket, exhibits, depositions, excerpts volumes 1 and 2, index, briefs and order. Cross-check material record citations against source pages; separate undisputed facts, disputed testimony, allegations and inferences; identify material mismatches, preservation/record-scope questions and limitations without resolving credibility or adding evidence. Provide precise record citations and a discrepancy table; make report available to Elena for her bench memo within Whitmore chambers only."
+    }
+  },
+  {
+    "id": "EV-20261201-CA9-001-TASK-TESSA",
+    "type": "task.assign",
+    "payload": {
+      "task_id": "TASK-CA9-26-001-TESSA-01",
+      "case_id": "CA9-26-001",
+      "assignee_id": "CH-J-CA9-PLAYER-LC3",
+      "assigning_judge_id": "J-CA9-PLAYER",
+      "task_kind": "research",
+      "due_at": "2026-12-03T17:00:00-08:00",
+      "instructions": "Prepare a confidential English legal research memorandum under the campaign legal cutoff 2026-11-27: identify applicable statutes, standards and binding Supreme Court/Ninth Circuit authorities, both parties' cited authorities and material additional contrary or distinguishable authorities. Verify actual source texts, pinpoints, proposition-specific precedential force and subsequent treatment with CourtListener and official sources per LEGAL_RESEARCH.md. Document gaps and unresolved uncertainty, attach verified research packet. Make report available to Elena for synthesis within Whitmore chambers only. No judicial vote or predetermined result."
+    }
+  }
+]

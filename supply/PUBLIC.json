@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checkpoint": "S0004-ca9-first-calendar",
-  "revision": 38,
+  "checkpoint": "S0005-ca9-001-clerk-tasks",
+  "revision": 41,
   "campaign_status": "active",
   "inventory": {
     "cutoff": "2026-11-27",
