@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checkpoint": "S0006-ca9-001-record-review",
-  "revision": 44,
-  "manifest_sha256": "a7a328252c1d7da9cad390098e655ab1e777eaf17053d79c9deb94d0e4489b4e"
+  "checkpoint": "S0007-ca9-additional-calendar",
+  "revision": 75,
+  "manifest_sha256": "95ba91878c372cd2aadfcc7bb815f4dce9cb8c97525a2bd3ef4c9d171117adf3"
 }

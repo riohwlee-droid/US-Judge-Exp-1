@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "request_id": "REQ-20261202-CA9-ADDITIONAL-CALENDAR",
+  "request_sha256": "a8f49e96e61866256937c4ae7b4d25cae26fb8e26f0f3ddd715410ee6cfe40c7",
+  "status": "accepted",
+  "checkpoint": "S0007-ca9-additional-calendar",
+  "revision": 75
+}

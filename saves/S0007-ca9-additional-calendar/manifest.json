@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "S0007-ca9-additional-calendar",
+  "parent": "S0006-ca9-001-record-review",
+  "parent_manifest_sha256": "a7a328252c1d7da9cad390098e655ab1e777eaf17053d79c9deb94d0e4489b4e",
+  "base_revision": 44,
+  "revision": 75,
+  "state_path": "saves/S0007-ca9-additional-calendar/state.json",
+  "events_path": "saves/S0007-ca9-additional-calendar/events.json",
+  "state_digest": "82bba9374e106fd6638cd43fb5a885fb55f2e51dbfc90fb132a34e78086f351e",
+  "events_digest": "19bc91dd3d6269f5f3e7a9a2ecc32809795d569202c149b17337af3834faaa9a"
+}

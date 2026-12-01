@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_serial": 4,
+  "next_serial": 5,
   "jobs": {
     "CA9-26-001": {
       "id": "CA9-26-001",
@@ -194,6 +194,28 @@
           "revision": 38
         }
       ]
+    },
+    "CA9-SUP-000004": {
+      "id": "CA9-SUP-000004",
+      "version": "v1",
+      "track": "civil_trial",
+      "origin_district": "WDWA",
+      "legal_cutoff": "2026-11-27",
+      "status": "queued",
+      "stage_index": -1,
+      "attempt": 0,
+      "blueprint_path": "factory/CA9-SUP-000004/v1/blueprint.json",
+      "release_path": null,
+      "release_digest": null,
+      "record_as_of": null,
+      "requested_revision": 75,
+      "history": [
+        {
+          "action": "request",
+          "note": "automatic stock replenishment",
+          "revision": 75
+        }
+      ]
     }
   },
   "receipts": {
@@ -378,6 +400,6 @@
       "stage_index": 5
     }
   },
-  "as_of_checkpoint": "S0006-ca9-001-record-review",
-  "as_of_revision": 44
+  "as_of_checkpoint": "S0007-ca9-additional-calendar",
+  "as_of_revision": 75
 }
