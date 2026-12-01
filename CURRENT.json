@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checkpoint": "S0005-ca9-001-clerk-tasks",
-  "revision": 41,
-  "manifest_sha256": "1cf560f7caeb3a6eac557e6afe1d6e586e51aad7d4187a946a5c61088bfb6ef0"
+  "checkpoint": "S0006-ca9-001-record-review",
+  "revision": 44,
+  "manifest_sha256": "a7a328252c1d7da9cad390098e655ab1e777eaf17053d79c9deb94d0e4489b4e"
 }

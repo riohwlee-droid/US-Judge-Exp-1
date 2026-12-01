@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "request_id": "REQ-20261202-CA9-001-RECORD-REVIEW",
+  "request_sha256": "559006336cc14a2a8510fd758dfaa5c0162d8e354309881a97e53255cedcfcde",
+  "status": "accepted",
+  "checkpoint": "S0006-ca9-001-record-review",
+  "revision": 44
+}

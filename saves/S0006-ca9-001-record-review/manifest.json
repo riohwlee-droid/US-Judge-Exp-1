@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "S0006-ca9-001-record-review",
+  "parent": "S0005-ca9-001-clerk-tasks",
+  "parent_manifest_sha256": "1cf560f7caeb3a6eac557e6afe1d6e586e51aad7d4187a946a5c61088bfb6ef0",
+  "base_revision": 41,
+  "revision": 44,
+  "state_path": "saves/S0006-ca9-001-record-review/state.json",
+  "events_path": "saves/S0006-ca9-001-record-review/events.json",
+  "state_digest": "6c3cdd0482d3462b4106eaaccd8298ede2e5e303bf8de982a3a6577feaf167d2",
+  "events_digest": "4b51186140e567b8d54bef57603d5c99a25f9c8f5a80cb95323abebc5032d152"
+}

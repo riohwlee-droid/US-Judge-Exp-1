@@ -1,0 +1,445 @@
+[
+  {
+    "id": "EV-20261202-CA9-TIME-ADVANCE",
+    "type": "time.advance",
+    "payload": {
+      "user_authorized": true,
+      "minutes": 3390
+    }
+  },
+  {
+    "id": "EV-20261202-CA9-001-IVY-DOC",
+    "type": "document.register",
+    "payload": {
+      "document": {
+        "id": "CA9-26-001-IVY-RECORD-REVIEW-01",
+        "case_id": "CA9-26-001",
+        "title": "Ivy Wynn — Record Verification and Evidence Review",
+        "kind": "record_check",
+        "path": "records/CA9-26-001/chambers/IVY-RECORD-REVIEW-01-v1.md",
+        "sha256": "26cb04a58e3cb7bc0fe674e08b74cb5ed0bbe461608d0bc1ec957ec7a4b8da48",
+        "pages": 6,
+        "page_system": "stable_logical_pages",
+        "access": "judge",
+        "status": "internal",
+        "filed_at": "2026-12-02T17:00:00-08:00",
+        "supersedes": null,
+        "citations": [
+          {
+            "document_id": "CA9-26-001-TD",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-TD",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-26-001-TD",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-AD",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-AD",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-26-001-IDX",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-IDX",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-26-001-IDX",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-26-001-IDX",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-IDX",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-26-001-IDX",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-26-001-IDX",
+            "page": 7
+          },
+          {
+            "document_id": "CA9-26-001-EEOC",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-EEOC",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-26-001-EEOC",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-26-001-COM",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-COM",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-26-001-ANS",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-ANS",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-26-001-HEAR",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-HEAR",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-HEAR",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-26-001-HEAR",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-26-001-HEAR",
+            "page": 7
+          },
+          {
+            "document_id": "CA9-26-001-HEAR",
+            "page": 8
+          },
+          {
+            "document_id": "CA9-26-001-ORDER",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-ORDER",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-ORDER",
+            "page": 8
+          },
+          {
+            "document_id": "CA9-26-001-JUD",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-NOA",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-REV",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-REV",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-26-001-REV",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-POL",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-26-001-POL",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-MDEP",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-26-001-MDEP",
+            "page": 7
+          },
+          {
+            "document_id": "CA9-26-001-MDEP",
+            "page": 8
+          },
+          {
+            "document_id": "CA9-26-001-AUD",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-AUD",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-26-001-AUD",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-26-001-AUD",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-AUD",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-26-001-AUD",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-26-001-COMP",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-COMP",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-26-001-COMP",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-26-001-SDEP",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-SDEP",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-26-001-SDEP",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-26-001-SDEP",
+            "page": 12
+          },
+          {
+            "document_id": "CA9-26-001-SDEP",
+            "page": 16
+          },
+          {
+            "document_id": "CA9-26-001-ADEP",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-26-001-ADEP",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-ADEP",
+            "page": 11
+          },
+          {
+            "document_id": "CA9-26-001-LOG",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-26-001-LOG",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-26-001-LOG",
+            "page": 9
+          },
+          {
+            "document_id": "CA9-26-001-LOG",
+            "page": 10
+          },
+          {
+            "document_id": "CA9-26-001-LOG",
+            "page": 11
+          },
+          {
+            "document_id": "CA9-26-001-WDEP",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-WDEP",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-26-001-WDEP",
+            "page": 7
+          },
+          {
+            "document_id": "CA9-26-001-WDEP",
+            "page": 8
+          },
+          {
+            "document_id": "CA9-26-001-CDEP",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-CDEP",
+            "page": 7
+          },
+          {
+            "document_id": "CA9-26-001-WARN",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-WARN",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-26-001-WARN",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-HDEP",
+            "page": 8
+          },
+          {
+            "document_id": "CA9-26-001-HDEP",
+            "page": 11
+          },
+          {
+            "document_id": "CA9-26-001-TERM",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-TERM",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-26-001-TERM",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-26-001-TERM",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-TERM",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-26-001-TERM",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-26-001-OPP",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-OPP",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-26-001-OPP",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-OPP",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-26-001-OPP",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-26-001-OPP",
+            "page": 7
+          },
+          {
+            "document_id": "CA9-26-001-OPEN",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-26-001-OPEN",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-26-001-OPEN",
+            "page": 7
+          },
+          {
+            "document_id": "CA9-26-001-OPEN",
+            "page": 8
+          },
+          {
+            "document_id": "CA9-26-001-OPEN",
+            "page": 10
+          },
+          {
+            "document_id": "CA9-26-001-OPEN",
+            "page": 11
+          },
+          {
+            "document_id": "CA9-26-001-OPEN",
+            "page": 12
+          },
+          {
+            "document_id": "CA9-26-001-OPEN",
+            "page": 14
+          },
+          {
+            "document_id": "CA9-26-001-OPEN",
+            "page": 15
+          },
+          {
+            "document_id": "CA9-26-001-ANSWER",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-26-001-ANSWER",
+            "page": 12
+          },
+          {
+            "document_id": "CA9-26-001-ANSWER",
+            "page": 13
+          },
+          {
+            "document_id": "CA9-26-001-ANSWER",
+            "page": 14
+          },
+          {
+            "document_id": "CA9-26-001-ANSWER",
+            "page": 15
+          },
+          {
+            "document_id": "CA9-26-001-REPLY",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-REPLY",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-26-001-REPLY",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-26-001-REPLY",
+            "page": 7
+          }
+        ],
+        "author_id": "CH-J-CA9-PLAYER-LC2"
+      }
+    }
+  },
+  {
+    "id": "EV-20261202-CA9-001-IVY-COMPLETE",
+    "type": "task.complete",
+    "payload": {
+      "task_id": "TASK-CA9-26-001-IVY-01",
+      "output_document_id": "CA9-26-001-IVY-RECORD-REVIEW-01"
+    }
+  }
+]
