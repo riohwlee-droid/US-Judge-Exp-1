@@ -10,7 +10,7 @@
   "title": "Mira L. Vardon v. Sonoran Relay Systems, Inc.",
   "origin_district": "AZ",
   "calendar_location": "Phoenix",
-  "jurisdiction_basis": "28 U.S.C. §§ 1331 and 1291; federal statutory employment claim, final district court judgment following civil jury trial; precise statutory jurisdiction and timeliness review required before procedure validation.",
+  "jurisdiction_basis": "Federal question under 28 U.S.C. § 1331; private FLSA retaliation claim under 29 U.S.C. §§ 215(a)(3), 216(b); final judgment jurisdiction under 28 U.S.C. § 1291. District of Arizona, Phoenix. Notice within ordinary 30 days under FRAP 4(a)(1)(A).",
   "legal_cutoff": "2026-11-27",
   "record_as_of": "2026-11-27T10:00:00-07:00",
   "actors": [
@@ -764,23 +764,744 @@
       "visibility": "record_possible"
     }
   ],
-  "issues": [],
-  "documents": [],
-  "docket": [],
+  "issues": [
+    {
+      "id": "I1",
+      "question": "Whether the final jury charge on what constitutes a protected internal complaint, read as a whole, erroneously added an explicit assertion-of-illegality requirement to the statutory fair-notice test and, if so, whether the error affected substantial rights.",
+      "standard_of_review": "Preserved challenge to legal correctness of instructions reviewed de novo; trial court's formulation ordinarily reviewed for abuse of discretion; instructions read as a whole and reversal requires prejudice. Review the actual evidence and special verdict; do not retry facts or direct a verdict on unresolved causation.",
+      "preservation_status": "Written proposed instruction and distinct on-record objection at final charge conference before submission under Rule 51(c); adverse ruling retained. No separate sufficiency or damages issue on appeal.",
+      "ruling_document_id": "CA9-SUP-000003-ORDER",
+      "ruling_page": 1,
+      "ruling_quote": "The objection to the final formulation of Instruction 12 is overruled.",
+      "preservation_document_id": "CA9-SUP-000003-CONF",
+      "preservation_page": 5,
+      "preservation_quote": "We object to the added express allegation of illegality requirement, not to the fair-notice standard itself.",
+      "appellant_theory": "The added language requires words of illegality or their equivalent rather than an objective contextual understanding of a written overtime complaint. The payroll correction and acknowledged receipt show potential fair notice. The special verdict rejected only protected complaint and left causation and damages unanswered, so error could matter; seek a new trial rather than a liability judgment.",
+      "appellee_theory": "Read in context, the instruction distinguishes ordinary payroll adjustment requests from assertion of statutory rights; other language permits consideration of the whole communication and context. The record supports an ordinary correction rather than a statutory complaint, and any imprecision did not materially affect the verdict. No entitlement to judgment on unresolved elements.",
+      "appellant_relief": "Vacate final judgment and remand for a new trial under a correct instruction; do not direct a verdict.",
+      "appellee_relief": "Affirm; alternatively remand for a new trial limited as legally appropriate rather than direct entry of liability."
+    }
+  ],
+  "documents": [
+    {
+      "id": "CA9-SUP-000003-COM",
+      "kind": "complaint",
+      "title": "Complaint and jury demand",
+      "actor_id": "PC",
+      "created_at": "2024-07-12T09:00:00-07:00",
+      "filed_at": "2024-07-12T16:00:00-07:00",
+      "pages": 7,
+      "path": "records/CA9-SUP-000003/v1/COM.md",
+      "depends_on": [],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000003-ANS",
+      "kind": "answer",
+      "title": "Answer to complaint",
+      "actor_id": "DC",
+      "created_at": "2024-08-09T09:00:00-07:00",
+      "filed_at": "2024-08-09T16:00:00-07:00",
+      "pages": 7,
+      "path": "records/CA9-SUP-000003/v1/ANS.md",
+      "depends_on": [
+        "CA9-SUP-000003-COM"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000003-SCHED",
+      "kind": "other_lower",
+      "title": "Rule 16 scheduling order",
+      "actor_id": "J",
+      "created_at": "2024-09-20T09:00:00-07:00",
+      "filed_at": "2024-09-20T16:00:00-07:00",
+      "pages": 3,
+      "path": "records/CA9-SUP-000003/v1/SCHED.md",
+      "depends_on": [
+        "CA9-SUP-000003-COM",
+        "CA9-SUP-000003-ANS"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000003-DEP1",
+      "kind": "deposition",
+      "title": "Deposition of Vardon",
+      "actor_id": "R",
+      "created_at": "2025-04-15T09:00:00-07:00",
+      "filed_at": "2025-04-15T16:00:00-07:00",
+      "pages": 14,
+      "path": "records/CA9-SUP-000003/v1/DEP1.md",
+      "depends_on": [
+        "CA9-SUP-000003-SCHED"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000003-DEP2",
+      "kind": "deposition",
+      "title": "Deposition of Vale",
+      "actor_id": "R",
+      "created_at": "2025-05-06T09:00:00-07:00",
+      "filed_at": "2025-05-06T16:00:00-07:00",
+      "pages": 14,
+      "path": "records/CA9-SUP-000003/v1/DEP2.md",
+      "depends_on": [
+        "CA9-SUP-000003-SCHED"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000003-PTO",
+      "kind": "other_lower",
+      "title": "Final pretrial order",
+      "actor_id": "J",
+      "created_at": "2026-06-26T09:00:00-07:00",
+      "filed_at": "2026-06-26T16:00:00-07:00",
+      "pages": 6,
+      "path": "records/CA9-SUP-000003/v1/PTO.md",
+      "depends_on": [
+        "CA9-SUP-000003-DEP1",
+        "CA9-SUP-000003-DEP2"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000003-PROP",
+      "kind": "other_lower",
+      "title": "Plaintiff proposed jury instructions and written objection",
+      "actor_id": "PC",
+      "created_at": "2026-07-06T09:00:00-07:00",
+      "filed_at": "2026-07-06T16:00:00-07:00",
+      "pages": 5,
+      "path": "records/CA9-SUP-000003/v1/PROP.md",
+      "depends_on": [
+        "CA9-SUP-000003-PTO"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000003-RESP",
+      "kind": "other_lower",
+      "title": "Defendant proposed jury instructions and response",
+      "actor_id": "DC",
+      "created_at": "2026-07-08T09:00:00-07:00",
+      "filed_at": "2026-07-08T16:00:00-07:00",
+      "pages": 5,
+      "path": "records/CA9-SUP-000003/v1/RESP.md",
+      "depends_on": [
+        "CA9-SUP-000003-PROP"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000003-POL",
+      "kind": "exhibit",
+      "title": "Joint Exhibit 1 — scheduling and payroll policy",
+      "actor_id": "W5",
+      "created_at": "2026-07-13T09:00:00-07:00",
+      "filed_at": "2026-07-13T16:00:00-07:00",
+      "pages": 5,
+      "path": "records/CA9-SUP-000003/v1/POL.md",
+      "depends_on": [
+        "CA9-SUP-000003-PTO"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000003-TIME",
+      "kind": "exhibit",
+      "title": "Joint Exhibit 2 — time, ticket and payroll adjustment records",
+      "actor_id": "W5",
+      "created_at": "2026-07-13T09:00:00-07:00",
+      "filed_at": "2026-07-13T16:00:00-07:00",
+      "pages": 6,
+      "path": "records/CA9-SUP-000003/v1/TIME.md",
+      "depends_on": [
+        "CA9-SUP-000003-PTO"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000003-MAIL",
+      "kind": "exhibit",
+      "title": "Joint Exhibit 3 — overtime correspondence",
+      "actor_id": "W2",
+      "created_at": "2026-07-13T09:00:00-07:00",
+      "filed_at": "2026-07-13T16:00:00-07:00",
+      "pages": 5,
+      "path": "records/CA9-SUP-000003/v1/MAIL.md",
+      "depends_on": [
+        "CA9-SUP-000003-PTO"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000003-STAFF",
+      "kind": "exhibit",
+      "title": "Defendant Exhibit 4 — staffing analysis and recommendation",
+      "actor_id": "W6",
+      "created_at": "2026-07-14T09:00:00-07:00",
+      "filed_at": "2026-07-14T16:00:00-07:00",
+      "pages": 7,
+      "path": "records/CA9-SUP-000003/v1/STAFF.md",
+      "depends_on": [
+        "CA9-SUP-000003-PTO"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000003-HR",
+      "kind": "exhibit",
+      "title": "Joint Exhibit 5 — HR review and termination notice",
+      "actor_id": "W2",
+      "created_at": "2026-07-14T09:00:00-07:00",
+      "filed_at": "2026-07-14T16:00:00-07:00",
+      "pages": 6,
+      "path": "records/CA9-SUP-000003/v1/HR.md",
+      "depends_on": [
+        "CA9-SUP-000003-PTO"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000003-TEMP",
+      "kind": "exhibit",
+      "title": "Plaintiff Exhibit 6 — temporary coverage records",
+      "actor_id": "W5",
+      "created_at": "2026-07-15T09:00:00-07:00",
+      "filed_at": "2026-07-15T16:00:00-07:00",
+      "pages": 4,
+      "path": "records/CA9-SUP-000003/v1/TEMP.md",
+      "depends_on": [
+        "CA9-SUP-000003-PTO"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000003-CONF",
+      "kind": "other_lower",
+      "title": "Certified final charge conference transcript",
+      "actor_id": "R",
+      "created_at": "2026-07-16T09:00:00-07:00",
+      "filed_at": "2026-07-16T16:00:00-07:00",
+      "pages": 6,
+      "path": "records/CA9-SUP-000003/v1/CONF.md",
+      "depends_on": [
+        "CA9-SUP-000003-PROP",
+        "CA9-SUP-000003-RESP"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000003-ORDER",
+      "kind": "trial_order",
+      "title": "Order resolving final instruction objections",
+      "actor_id": "J",
+      "created_at": "2026-07-16T09:00:00-07:00",
+      "filed_at": "2026-07-16T16:00:00-07:00",
+      "pages": 3,
+      "path": "records/CA9-SUP-000003/v1/ORDER.md",
+      "depends_on": [
+        "CA9-SUP-000003-CONF"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000003-INSTR",
+      "kind": "other_lower",
+      "title": "Final jury instructions",
+      "actor_id": "J",
+      "created_at": "2026-07-16T09:00:00-07:00",
+      "filed_at": "2026-07-16T16:00:00-07:00",
+      "pages": 8,
+      "path": "records/CA9-SUP-000003/v1/INSTR.md",
+      "depends_on": [
+        "CA9-SUP-000003-ORDER"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000003-VER",
+      "kind": "verdict",
+      "title": "Special verdict form returned by jury",
+      "actor_id": "Y",
+      "created_at": "2026-07-16T09:00:00-07:00",
+      "filed_at": "2026-07-16T16:00:00-07:00",
+      "pages": 2,
+      "path": "records/CA9-SUP-000003/v1/VER.md",
+      "depends_on": [
+        "CA9-SUP-000003-INSTR"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000003-JUD",
+      "kind": "judgment",
+      "title": "Final judgment",
+      "actor_id": "J",
+      "created_at": "2026-07-17T09:00:00-07:00",
+      "filed_at": "2026-07-17T16:00:00-07:00",
+      "pages": 1,
+      "path": "records/CA9-SUP-000003/v1/JUD.md",
+      "depends_on": [
+        "CA9-SUP-000003-VER"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000003-TRIAL",
+      "kind": "trial_transcript",
+      "title": "Certified civil jury trial transcript, July 13–16",
+      "actor_id": "R",
+      "created_at": "2026-07-31T09:00:00-07:00",
+      "filed_at": "2026-07-31T16:00:00-07:00",
+      "pages": 100,
+      "path": "records/CA9-SUP-000003/v1/TRIAL.md",
+      "depends_on": [
+        "CA9-SUP-000003-POL",
+        "CA9-SUP-000003-TIME",
+        "CA9-SUP-000003-MAIL",
+        "CA9-SUP-000003-STAFF",
+        "CA9-SUP-000003-HR",
+        "CA9-SUP-000003-TEMP",
+        "CA9-SUP-000003-CONF",
+        "CA9-SUP-000003-ORDER",
+        "CA9-SUP-000003-INSTR",
+        "CA9-SUP-000003-VER"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000003-NOA",
+      "kind": "notice_appeal",
+      "title": "Notice of appeal",
+      "actor_id": "PC",
+      "created_at": "2026-08-10T09:00:00-07:00",
+      "filed_at": "2026-08-10T16:00:00-07:00",
+      "pages": 1,
+      "path": "records/CA9-SUP-000003/v1/NOA.md",
+      "depends_on": [
+        "CA9-SUP-000003-JUD"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000003-TD",
+      "kind": "trial_docket",
+      "title": "District civil docket",
+      "actor_id": "K",
+      "created_at": "2026-08-10T09:00:00-07:00",
+      "filed_at": "2026-08-10T16:00:00-07:00",
+      "pages": 4,
+      "path": "records/CA9-SUP-000003/v1/TD.md",
+      "depends_on": [
+        "CA9-SUP-000003-NOA",
+        "CA9-SUP-000003-TRIAL"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000003-BRORD",
+      "kind": "order_appeal",
+      "title": "Briefing schedule order",
+      "actor_id": "AC",
+      "created_at": "2026-08-17T09:00:00-07:00",
+      "filed_at": "2026-08-17T16:00:00-07:00",
+      "pages": 1,
+      "path": "records/CA9-SUP-000003/v1/BRORD.md",
+      "depends_on": [
+        "CA9-SUP-000003-NOA"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000003-OPEN",
+      "kind": "opening_brief",
+      "title": "Appellant opening brief",
+      "actor_id": "PC",
+      "created_at": "2026-09-30T09:00:00-07:00",
+      "filed_at": "2026-09-30T16:00:00-07:00",
+      "pages": 18,
+      "path": "records/CA9-SUP-000003/v1/OPEN.md",
+      "depends_on": [
+        "CA9-SUP-000003-BRORD",
+        "CA9-SUP-000003-TRIAL"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000003-ER1",
+      "kind": "er_volume",
+      "title": "Excerpts of record, Volume 1",
+      "actor_id": "PC",
+      "created_at": "2026-09-30T09:00:00-07:00",
+      "filed_at": "2026-09-30T16:00:00-07:00",
+      "pages": 4,
+      "path": "records/CA9-SUP-000003/v1/ER1.md",
+      "depends_on": [
+        "CA9-SUP-000003-JUD",
+        "CA9-SUP-000003-ORDER"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000003-ER2",
+      "kind": "er_volume",
+      "title": "Excerpts of record, Volume 2",
+      "actor_id": "PC",
+      "created_at": "2026-09-30T09:00:00-07:00",
+      "filed_at": "2026-09-30T16:00:00-07:00",
+      "pages": 170,
+      "path": "records/CA9-SUP-000003/v1/ER2.md",
+      "depends_on": [
+        "CA9-SUP-000003-TRIAL",
+        "CA9-SUP-000003-INSTR",
+        "CA9-SUP-000003-CONF",
+        "CA9-SUP-000003-VER",
+        "CA9-SUP-000003-PTO",
+        "CA9-SUP-000003-PROP",
+        "CA9-SUP-000003-RESP",
+        "CA9-SUP-000003-MAIL",
+        "CA9-SUP-000003-TIME",
+        "CA9-SUP-000003-STAFF",
+        "CA9-SUP-000003-HR",
+        "CA9-SUP-000003-TEMP",
+        "CA9-SUP-000003-NOA",
+        "CA9-SUP-000003-TD"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000003-IDX",
+      "kind": "er_index",
+      "title": "Excerpts of record index",
+      "actor_id": "PC",
+      "created_at": "2026-09-30T09:00:00-07:00",
+      "filed_at": "2026-09-30T16:00:00-07:00",
+      "pages": 6,
+      "path": "records/CA9-SUP-000003/v1/IDX.md",
+      "depends_on": [
+        "CA9-SUP-000003-ER1",
+        "CA9-SUP-000003-ER2"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000003-ANSWER",
+      "kind": "answering_brief",
+      "title": "Appellee answering brief",
+      "actor_id": "DC",
+      "created_at": "2026-10-30T09:00:00-07:00",
+      "filed_at": "2026-10-30T16:00:00-07:00",
+      "pages": 18,
+      "path": "records/CA9-SUP-000003/v1/ANSWER.md",
+      "depends_on": [
+        "CA9-SUP-000003-OPEN",
+        "CA9-SUP-000003-IDX"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000003-REPLY",
+      "kind": "reply_brief",
+      "title": "Appellant reply brief",
+      "actor_id": "PC",
+      "created_at": "2026-11-20T09:00:00-07:00",
+      "filed_at": "2026-11-20T16:00:00-07:00",
+      "pages": 8,
+      "path": "records/CA9-SUP-000003/v1/REPLY.md",
+      "depends_on": [
+        "CA9-SUP-000003-ANSWER"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000003-AD",
+      "kind": "appellate_docket",
+      "title": "Appellate docket",
+      "actor_id": "AC",
+      "created_at": "2026-11-20T09:00:00-07:00",
+      "filed_at": "2026-11-20T16:00:00-07:00",
+      "pages": 2,
+      "path": "records/CA9-SUP-000003/v1/AD.md",
+      "depends_on": [
+        "CA9-SUP-000003-REPLY"
+      ],
+      "access": "judge",
+      "status": "filed"
+    }
+  ],
+  "docket": [
+    {
+      "id": "DK01",
+      "document_id": "CA9-SUP-000003-COM",
+      "court": "district",
+      "filed_at": "2024-07-12T16:00:00-07:00",
+      "docket_page": 1,
+      "entry_text": "1. 2024-07-12 — Complaint and jury demand. Record ID CA9-SUP-000003-COM."
+    },
+    {
+      "id": "DK02",
+      "document_id": "CA9-SUP-000003-ANS",
+      "court": "district",
+      "filed_at": "2024-08-09T16:00:00-07:00",
+      "docket_page": 1,
+      "entry_text": "2. 2024-08-09 — Answer to complaint. Record ID CA9-SUP-000003-ANS."
+    },
+    {
+      "id": "DK03",
+      "document_id": "CA9-SUP-000003-SCHED",
+      "court": "district",
+      "filed_at": "2024-09-20T16:00:00-07:00",
+      "docket_page": 1,
+      "entry_text": "3. 2024-09-20 — Rule 16 scheduling order. Record ID CA9-SUP-000003-SCHED."
+    },
+    {
+      "id": "DK04",
+      "document_id": "CA9-SUP-000003-DEP1",
+      "court": "district",
+      "filed_at": "2025-04-15T16:00:00-07:00",
+      "docket_page": 1,
+      "entry_text": "4. 2025-04-15 — Deposition of Vardon. Record ID CA9-SUP-000003-DEP1."
+    },
+    {
+      "id": "DK05",
+      "document_id": "CA9-SUP-000003-DEP2",
+      "court": "district",
+      "filed_at": "2025-05-06T16:00:00-07:00",
+      "docket_page": 1,
+      "entry_text": "5. 2025-05-06 — Deposition of Vale. Record ID CA9-SUP-000003-DEP2."
+    },
+    {
+      "id": "DK06",
+      "document_id": "CA9-SUP-000003-PTO",
+      "court": "district",
+      "filed_at": "2026-06-26T16:00:00-07:00",
+      "docket_page": 1,
+      "entry_text": "6. 2026-06-26 — Final pretrial order. Record ID CA9-SUP-000003-PTO."
+    },
+    {
+      "id": "DK07",
+      "document_id": "CA9-SUP-000003-PROP",
+      "court": "district",
+      "filed_at": "2026-07-06T16:00:00-07:00",
+      "docket_page": 2,
+      "entry_text": "7. 2026-07-06 — Plaintiff proposed jury instructions and written objection. Record ID CA9-SUP-000003-PROP."
+    },
+    {
+      "id": "DK08",
+      "document_id": "CA9-SUP-000003-RESP",
+      "court": "district",
+      "filed_at": "2026-07-08T16:00:00-07:00",
+      "docket_page": 2,
+      "entry_text": "8. 2026-07-08 — Defendant proposed jury instructions and response. Record ID CA9-SUP-000003-RESP."
+    },
+    {
+      "id": "DK09",
+      "document_id": "CA9-SUP-000003-POL",
+      "court": "district",
+      "filed_at": "2026-07-13T16:00:00-07:00",
+      "docket_page": 2,
+      "entry_text": "9. 2026-07-13 — Joint Exhibit 1 — scheduling and payroll policy. Record ID CA9-SUP-000003-POL."
+    },
+    {
+      "id": "DK10",
+      "document_id": "CA9-SUP-000003-TIME",
+      "court": "district",
+      "filed_at": "2026-07-13T16:00:00-07:00",
+      "docket_page": 2,
+      "entry_text": "10. 2026-07-13 — Joint Exhibit 2 — time, ticket and payroll adjustment records. Record ID CA9-SUP-000003-TIME."
+    },
+    {
+      "id": "DK11",
+      "document_id": "CA9-SUP-000003-MAIL",
+      "court": "district",
+      "filed_at": "2026-07-13T16:00:00-07:00",
+      "docket_page": 2,
+      "entry_text": "11. 2026-07-13 — Joint Exhibit 3 — overtime correspondence. Record ID CA9-SUP-000003-MAIL."
+    },
+    {
+      "id": "DK12",
+      "document_id": "CA9-SUP-000003-STAFF",
+      "court": "district",
+      "filed_at": "2026-07-14T16:00:00-07:00",
+      "docket_page": 2,
+      "entry_text": "12. 2026-07-14 — Defendant Exhibit 4 — staffing analysis and recommendation. Record ID CA9-SUP-000003-STAFF."
+    },
+    {
+      "id": "DK13",
+      "document_id": "CA9-SUP-000003-HR",
+      "court": "district",
+      "filed_at": "2026-07-14T16:00:00-07:00",
+      "docket_page": 3,
+      "entry_text": "13. 2026-07-14 — Joint Exhibit 5 — HR review and termination notice. Record ID CA9-SUP-000003-HR."
+    },
+    {
+      "id": "DK14",
+      "document_id": "CA9-SUP-000003-TEMP",
+      "court": "district",
+      "filed_at": "2026-07-15T16:00:00-07:00",
+      "docket_page": 3,
+      "entry_text": "14. 2026-07-15 — Plaintiff Exhibit 6 — temporary coverage records. Record ID CA9-SUP-000003-TEMP."
+    },
+    {
+      "id": "DK15",
+      "document_id": "CA9-SUP-000003-CONF",
+      "court": "district",
+      "filed_at": "2026-07-16T16:00:00-07:00",
+      "docket_page": 3,
+      "entry_text": "15. 2026-07-16 — Certified final charge conference transcript. Record ID CA9-SUP-000003-CONF."
+    },
+    {
+      "id": "DK16",
+      "document_id": "CA9-SUP-000003-ORDER",
+      "court": "district",
+      "filed_at": "2026-07-16T16:00:00-07:00",
+      "docket_page": 3,
+      "entry_text": "16. 2026-07-16 — Order resolving final instruction objections. Record ID CA9-SUP-000003-ORDER."
+    },
+    {
+      "id": "DK17",
+      "document_id": "CA9-SUP-000003-INSTR",
+      "court": "district",
+      "filed_at": "2026-07-16T16:00:00-07:00",
+      "docket_page": 3,
+      "entry_text": "17. 2026-07-16 — Final jury instructions. Record ID CA9-SUP-000003-INSTR."
+    },
+    {
+      "id": "DK18",
+      "document_id": "CA9-SUP-000003-VER",
+      "court": "district",
+      "filed_at": "2026-07-16T16:00:00-07:00",
+      "docket_page": 3,
+      "entry_text": "18. 2026-07-16 — Special verdict form returned by jury. Record ID CA9-SUP-000003-VER."
+    },
+    {
+      "id": "DK19",
+      "document_id": "CA9-SUP-000003-JUD",
+      "court": "district",
+      "filed_at": "2026-07-17T16:00:00-07:00",
+      "docket_page": 4,
+      "entry_text": "19. 2026-07-17 — Final judgment. Record ID CA9-SUP-000003-JUD."
+    },
+    {
+      "id": "DK20",
+      "document_id": "CA9-SUP-000003-TRIAL",
+      "court": "district",
+      "filed_at": "2026-07-31T16:00:00-07:00",
+      "docket_page": 4,
+      "entry_text": "20. 2026-07-31 — Certified civil jury trial transcript, July 13–16. Record ID CA9-SUP-000003-TRIAL."
+    },
+    {
+      "id": "DK21",
+      "document_id": "CA9-SUP-000003-NOA",
+      "court": "district",
+      "filed_at": "2026-08-10T16:00:00-07:00",
+      "docket_page": 4,
+      "entry_text": "21. 2026-08-10 — Notice of appeal. Record ID CA9-SUP-000003-NOA."
+    },
+    {
+      "id": "AD01",
+      "document_id": "CA9-SUP-000003-BRORD",
+      "court": "appeals",
+      "filed_at": "2026-08-17T16:00:00-07:00",
+      "docket_page": 1,
+      "entry_text": "1. 2026-08-17 — Briefing schedule order. Record ID CA9-SUP-000003-BRORD."
+    },
+    {
+      "id": "AD02",
+      "document_id": "CA9-SUP-000003-OPEN",
+      "court": "appeals",
+      "filed_at": "2026-09-30T16:00:00-07:00",
+      "docket_page": 1,
+      "entry_text": "2. 2026-09-30 — Appellant opening brief. Record ID CA9-SUP-000003-OPEN."
+    },
+    {
+      "id": "AD03",
+      "document_id": "CA9-SUP-000003-ER1",
+      "court": "appeals",
+      "filed_at": "2026-09-30T16:00:00-07:00",
+      "docket_page": 1,
+      "entry_text": "3. 2026-09-30 — Excerpts of record, Volume 1. Record ID CA9-SUP-000003-ER1."
+    },
+    {
+      "id": "AD04",
+      "document_id": "CA9-SUP-000003-ER2",
+      "court": "appeals",
+      "filed_at": "2026-09-30T16:00:00-07:00",
+      "docket_page": 1,
+      "entry_text": "4. 2026-09-30 — Excerpts of record, Volume 2. Record ID CA9-SUP-000003-ER2."
+    },
+    {
+      "id": "AD05",
+      "document_id": "CA9-SUP-000003-IDX",
+      "court": "appeals",
+      "filed_at": "2026-09-30T16:00:00-07:00",
+      "docket_page": 1,
+      "entry_text": "5. 2026-09-30 — Excerpts of record index. Record ID CA9-SUP-000003-IDX."
+    },
+    {
+      "id": "AD06",
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "court": "appeals",
+      "filed_at": "2026-10-30T16:00:00-07:00",
+      "docket_page": 1,
+      "entry_text": "6. 2026-10-30 — Appellee answering brief. Record ID CA9-SUP-000003-ANSWER."
+    },
+    {
+      "id": "AD07",
+      "document_id": "CA9-SUP-000003-REPLY",
+      "court": "appeals",
+      "filed_at": "2026-11-20T16:00:00-07:00",
+      "docket_page": 2,
+      "entry_text": "7. 2026-11-20 — Appellant reply brief. Record ID CA9-SUP-000003-REPLY."
+    }
+  ],
   "assertions": [],
   "evidence": [],
   "excerpts": [],
   "authorities": [],
   "arguments": [],
   "timeliness_review": {
-    "reviewed": false,
-    "basis": "Pending primary-source rule review and original docket preparation."
+    "reviewed": true,
+    "basis": "Planned separate final judgment on sole FLSA claim July 17, 2026; notice August 10 (24 calendar days later, within 30-day FRAP 4(a)(1)(A) period; no federal party, planned no tolling motion). Final judgment under § 1291, original federal question under § 1331 and private retaliation remedy under 29 USC 216(b); District of Arizona. Trial instruction issue preserved by planned written and contemporaneous distinct objection under FRCP 51(c). Sources reviewed House OLRC 28 USC 1331/1291 and 29 USC 215/216; Cornell FRAP 4, FRCP 51/49/58/61. Recheck actual filed originals and no tolling motions at record/review stages; procedural validation is plan, not an existing release."
   },
   "reviews": [],
   "unresolved_blockers": [
-    "Governing statute, preservation and trial/appellate review standards require primary-source research before procedure validation.",
-    "Original trial documents, exhibits, complete adversarial briefs and excerpt index not yet authored.",
-    "Citation, factual continuity and full seal review pending."
+    "Complete and cross-check original filed record, transcript, special verdict and both briefs (no seal yet).",
+    "Verify proposition-specific authority pinpoints, direct history, adverse/later treatment and full citation audit, including Lambert date discrepancy in CourtListener metadata.",
+    "Create and reconcile complete excerpt map, assertions, evidence provenance, record citations and adversarial review."
   ],
   "legal_uses": [],
   "research": {
@@ -789,5 +1510,56 @@
     "authority_reviews": [],
     "document_audits": [],
     "issue_searches": []
+  },
+  "research_notes": {
+    "status": "preliminary",
+    "date": "2026-12-02",
+    "cutoff": "2026-11-27",
+    "queries": [
+      "Ninth Circuit FLSA retaliation 29 USC 215(a)(3) but for causation jury instruction Lambert Ackerley 180 F3d 997 internal complaint Ninth Circuit",
+      "Ninth Circuit civil jury instruction objection Rule 51 de novo prejudicial error jury instruction FLSA retaliation causation 2025",
+      "Kasten Saint Gobain 563 US 1 14 sufficiently clear detailed reasonable employer fair notice complaint internal",
+      "Lambert Ackerley 180 F.3d 997 1007 1008 sufficiently clear complaint internal en banc subsequent Kasten Ninth Circuit"
+    ],
+    "courtlistener": {
+      "citation_analysis_job": "39f8aecc",
+      "matched_cases": 2,
+      "unresolved": 0,
+      "search_results": [
+        {
+          "citation": "563 U.S. 1",
+          "cluster_ids": [
+            7343084,
+            212970
+          ],
+          "lead_opinion_ids": [
+            7261025,
+            9441257
+          ],
+          "read_opinion_id": 7261025
+        },
+        {
+          "citation": "180 F.3d 997",
+          "cluster_id": 7077905,
+          "read_opinion_id": 6982796,
+          "metadata_date": "1998-10-01",
+          "limitation": "Lead opinion explicitly describes withdrawn 1998 panel and 1999 rehearing en banc; resolve metadata date against reporter/primary source before seal."
+        }
+      ]
+    },
+    "sources": [
+      "https://uscode.house.gov/us/usc/t28/s1331/",
+      "https://uscode.house.gov/us/usc/t28/s1291/",
+      "https://uscode.house.gov/us/usc/119-134/t29/s215/",
+      "https://uscode.house.gov/us/usc/t29/s216/",
+      "https://www.law.cornell.edu/rules/frcp/rule_51",
+      "https://www.law.cornell.edu/rules/frap/rule_4",
+      "https://www.law.cornell.edu/rules/frcp/rule_61",
+      "https://www.law.cornell.edu/rules/frcp/rule_49",
+      "https://www.law.cornell.edu/rules/frcp/rule_58",
+      "https://www.law.cornell.edu/supct/html/09-834.ZO.html",
+      "https://www.courtlistener.com/opinion/7077905/lambert-v-ackerley/"
+    ],
+    "findings": "Kasten majority adopts objective fair notice in content and context and leaves internal-recipient question open; Ninth en banc Lambert expressly includes internal complaints and withdraws 1998 panel. Need separately evaluate actual prejudice and both sides, and complete subsequent treatment before use. No assertion that all relevant authority cleared."
   }
 }
