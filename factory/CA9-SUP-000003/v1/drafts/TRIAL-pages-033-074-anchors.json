@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "case_id": "CA9-SUP-000003",
+  "document_id": "CA9-SUP-000003-TRIAL",
+  "status": "draft_partial",
+  "page_start": 33,
+  "page_end": 74,
+  "planned_total": 100,
+  "anchors": [
+    {
+      "page": 33,
+      "quote": "Mira can perform the relevant diagnostics.",
+      "fact_id": "F16",
+      "speaker_id": "W3"
+    },
+    {
+      "page": 34,
+      "quote": "She declined two optional Saturday assignments.",
+      "fact_id": "F15",
+      "speaker_id": "W3"
+    },
+    {
+      "page": 38,
+      "quote": "The service volume was below the level assumed in the winter schedule.",
+      "fact_id": "F11",
+      "speaker_id": "W6"
+    },
+    {
+      "page": 39,
+      "quote": "A reduction of one regular position, subject to the coverage review.",
+      "fact_id": "F14",
+      "speaker_id": "W6"
+    },
+    {
+      "page": 40,
+      "quote": "Unverified.",
+      "fact_id": "F13",
+      "speaker_id": "W6"
+    },
+    {
+      "page": 47,
+      "quote": "Whether a material qualification was lacking or whether the documentation was incomplete.",
+      "fact_id": "F19",
+      "speaker_id": "W2"
+    },
+    {
+      "page": 49,
+      "quote": "No immediate regular replacement.",
+      "fact_id": "F21",
+      "speaker_id": "W2"
+    },
+    {
+      "page": 53,
+      "quote": "Did you receive a forwarded email from Rowan Mercer on February 12?\nA. Yes.",
+      "fact_id": "F08",
+      "speaker_id": "W1"
+    },
+    {
+      "page": 60,
+      "quote": "I propose eliminating Mira Vardon's regular technician position",
+      "fact_id": "F17",
+      "speaker_id": "W1"
+    },
+    {
+      "page": 60,
+      "quote": "I considered flexible coverage and the certification comparison supplied by Planning.",
+      "fact_id": "F18",
+      "speaker_id": "W1"
+    },
+    {
+      "page": 71,
+      "quote": "Additional inspection and diagnostic coverage for an unexpected service order.",
+      "fact_id": "F22",
+      "speaker_id": "W5"
+    }
+  ],
+  "notes": [
+    "July 14 testimony of Finch, Brier, Mercer and Vale; July 15 Arden, Wren and Brier recall. All six planned exhibits admitted on planned dates. No deposition admitted wholesale. Plaintiff rested; defense recall of Vale is the next step.",
+    "No finding of actual retaliatory motive or legal status; comparative assessment and explanations remain disputed. No new precise damages total or undisclosed witness introduced."
+  ]
+}

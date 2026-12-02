@@ -2378,23 +2378,29 @@
       "CA9-SUP-000003-DEP2"
     ],
     "original_pages": 115,
-    "note": "Twenty completed originals (115 pages), plus 32 trial draft pages. Remaining trial proceedings and full record verification pending.",
+    "note": "Twenty completed originals (115 pages), plus 74 pages of trial draft. Final defense recall, remaining proceedings, charge conference, closings, jury charge, verdict, certification and full record verification pending.",
     "trial_draft": {
       "path": "factory/CA9-SUP-000003/v1/drafts/TRIAL-pages-001-032.md",
       "anchors_path": "factory/CA9-SUP-000003/v1/drafts/TRIAL-pages-001-032-anchors.json",
-      "completed_pages": 32,
+      "completed_pages": 74,
       "planned_pages": 100,
-      "words": 5195,
+      "words": 12662,
       "segments": [
         {
           "path": "factory/CA9-SUP-000003/v1/drafts/TRIAL-pages-001-032.md",
           "start": 1,
           "end": 32
+        },
+        {
+          "path": "factory/CA9-SUP-000003/v1/drafts/TRIAL-pages-033-074.md",
+          "start": 33,
+          "end": 74,
+          "anchors_path": "factory/CA9-SUP-000003/v1/drafts/TRIAL-pages-033-074-anchors.json"
         }
       ],
-      "next_page": 33,
+      "next_page": 75,
       "status": "partial_draft",
-      "note": "Day one complete, day two initial Finch testimony. Not filed; excluded from completed original count."
+      "note": "Day one and day two complete, day three testimony through defense recall of Vale; all six exhibits admitted, closing proceedings pending. Not filed; excluded from completed-original count."
     }
   }
 }
