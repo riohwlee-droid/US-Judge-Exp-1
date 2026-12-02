@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "S0010-ca9-merrick-calendar-consult",
+  "parent": "S0009-ca9-dec07-clerk-reports",
+  "parent_manifest_sha256": "9ba350123ecde5cf11a501937906090b516a04c23f0f57fac2886627f9027bf6",
+  "base_revision": 86,
+  "revision": 88,
+  "state_path": "saves/S0010-ca9-merrick-calendar-consult/state.json",
+  "events_path": "saves/S0010-ca9-merrick-calendar-consult/events.json",
+  "state_digest": "37aca014da03896e78e8c7b7b860756300e0e217b595316ff64213c4beb56854",
+  "events_digest": "e51c7daa22be6a0b96b92bb461075047d0a9cde6443dd09d1d3e3995aeb64df7"
+}

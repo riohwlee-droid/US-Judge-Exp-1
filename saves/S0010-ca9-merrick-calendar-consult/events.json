@@ -1,0 +1,34 @@
+[
+  {
+    "id": "EV-20261207-CA9-MERRICK-CONSULT-DOC",
+    "type": "document.register",
+    "payload": {
+      "document": {
+        "id": "CA9-26-001-MERRICK-CALENDAR-CONSULT-01",
+        "case_id": "CA9-26-001",
+        "title": "Merrick–Whitmore oral argument scheduling consultation",
+        "kind": "correspondence",
+        "path": "records/CA9-26-001/chambers/MERRICK-CALENDAR-CONSULT-01-v1.md",
+        "sha256": "b66b3fecf7e359c3632bf18308dc690324678cfc2fef4f2d8c8e1496d7d88825",
+        "pages": 1,
+        "page_system": "stable_logical_pages",
+        "access": "judge",
+        "status": "internal",
+        "filed_at": "2026-12-07T17:00:00-08:00",
+        "supersedes": null,
+        "citations": []
+      }
+    }
+  },
+  {
+    "id": "EV-20261207-CA9-MERRICK-CONSULT-LOG",
+    "type": "ca9.interaction",
+    "payload": {
+      "actor_id": "J-CA9-PLAYER",
+      "other_id": "J-CA9-28",
+      "document_id": "CA9-26-001-MERRICK-CALENDAR-CONSULT-01",
+      "category": "correspondence",
+      "summary": "Merrick agreed with Whitmore's proposal for prompt oral-argument scheduling for both assigned appeals; proposed early January candidate dates subject to availability and custody-priority review. No calendar order, merits decision or vote."
+    }
+  }
+]
