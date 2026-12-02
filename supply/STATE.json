@@ -334,6 +334,11 @@
           "action": "progress",
           "note": "Authored eight originals, 37 logical pages, including two pretrial orders and six exhibit sets. Registered source assertions and provenance; admission not yet established by authored trial. 10 originals/47 pages complete; no record gate requested.",
           "revision": 104
+        },
+        {
+          "action": "progress",
+          "note": "Authored two 14-page discovery deposition transcripts (28 pages total), with 16 source assertion anchors and two provenance records. Distinguish direct observations, document-based testimony and uncertainty; neither transcript treated as admitted wholesale. Twelve originals / 75 pages; record gate pending.",
+          "revision": 104
         }
       ]
     }
@@ -706,6 +711,14 @@
     "SUPREQ-20261202-324": {
       "request_id": "SUPREQ-20261202-324",
       "request_sha256": "740179a03ca227a368b94f7790c771bd7b5bc4a14ca47ba8609089ca7e6745a4",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000004",
+      "job_status": "working",
+      "stage_index": 1
+    },
+    "SUPREQ-20261203-325": {
+      "request_id": "SUPREQ-20261203-325",
+      "request_sha256": "39ad12a4d50351c03831096847fb0ac04caedc977ac68dd53066bfa2065cb7a1",
       "status": "accepted",
       "job_id": "CA9-SUP-000004",
       "job_status": "working",
