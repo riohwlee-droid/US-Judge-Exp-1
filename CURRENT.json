@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checkpoint": "S0010-ca9-merrick-calendar-consult",
-  "revision": 88,
-  "manifest_sha256": "57960b6b9c2cd29eb7896b63ecd39985f1df7f7d35ae4a69d3da389ea3793327"
+  "checkpoint": "S0011-ca9-merrick-workload-consult",
+  "revision": 90,
+  "manifest_sha256": "1d30593f3d0f88f2cdb94ee283093e0080ccbad18d648ac7abd2f67f4e2d93c9"
 }

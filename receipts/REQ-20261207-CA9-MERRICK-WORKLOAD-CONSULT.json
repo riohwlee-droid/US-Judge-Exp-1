@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "request_id": "REQ-20261207-CA9-MERRICK-WORKLOAD-CONSULT",
+  "request_sha256": "288c93458a98ca09ba9f8f518bfba0bc1bd9e2b56c67a62a88c20639997760dc",
+  "status": "accepted",
+  "checkpoint": "S0011-ca9-merrick-workload-consult",
+  "revision": 90
+}

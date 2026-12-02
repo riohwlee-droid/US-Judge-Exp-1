@@ -1,0 +1,34 @@
+[
+  {
+    "id": "EV-20261207-CA9-MERRICK-WORKLOAD-DOC",
+    "type": "document.register",
+    "payload": {
+      "document": {
+        "id": "CA9-26-001-MERRICK-WORKLOAD-CONSULT-01",
+        "case_id": "CA9-26-001",
+        "title": "Merrick–Whitmore additional assignment consultation",
+        "kind": "correspondence",
+        "path": "records/CA9-26-001/chambers/MERRICK-WORKLOAD-CONSULT-01-v1.md",
+        "sha256": "a564f79feb83c1dba79dff6a108b70a7b69dfb78c009463b74efcc86b62fa580",
+        "pages": 1,
+        "page_system": "stable_logical_pages",
+        "access": "judge",
+        "status": "internal",
+        "filed_at": "2026-12-07T17:00:00-08:00",
+        "supersedes": null,
+        "citations": []
+      }
+    }
+  },
+  {
+    "id": "EV-20261207-CA9-MERRICK-WORKLOAD-LOG",
+    "type": "ca9.interaction",
+    "payload": {
+      "actor_id": "J-CA9-PLAYER",
+      "other_id": "J-CA9-28",
+      "document_id": "CA9-26-001-MERRICK-WORKLOAD-CONSULT-01",
+      "category": "correspondence",
+      "summary": "Merrick supported additional ordinary assignments within the existing January sitting capacity (two of four units occupied), subject to ordinary clerk review and random draw, without delaying the assigned appeals. Asked Whitmore about January versus continuing workload preferences. No assignment or scheduling instruction issued."
+    }
+  }
+]

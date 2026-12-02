@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "S0011-ca9-merrick-workload-consult",
+  "parent": "S0010-ca9-merrick-calendar-consult",
+  "parent_manifest_sha256": "57960b6b9c2cd29eb7896b63ecd39985f1df7f7d35ae4a69d3da389ea3793327",
+  "base_revision": 88,
+  "revision": 90,
+  "state_path": "saves/S0011-ca9-merrick-workload-consult/state.json",
+  "events_path": "saves/S0011-ca9-merrick-workload-consult/events.json",
+  "state_digest": "eba481311bbf70e479be7404bb47e229a752226defa4cff8f01ef69ae050ba96",
+  "events_digest": "db96729c45491a8ba04d41196594c9bcd383e97290a94d93a1c5f1e97272902b"
+}
