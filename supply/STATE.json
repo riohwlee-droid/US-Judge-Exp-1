@@ -242,6 +242,11 @@
           "action": "progress",
           "note": "Completed and assembled all 100 original trial transcript pages (26 new pages); authored 4-page district docket and 1-page appellate briefing order. Page sequence, six exhibit admissions, charge conference/Instruction 12 and verdict cross-checked; 23 completed originals/220 pages. Briefs, excerpts, appellate docket and full legal/record validation remain.",
           "revision": 104
+        },
+        {
+          "action": "progress",
+          "note": "Authored two-page appellate docket and both record excerpt volumes (174 pages) plus six-page index. Mapped each original page to continuous cross-volume citation numbering, compared excerpt text and checked index coverage. Consolidated trial pagination adjusted before excerpt assembly without altering spoken words. 24 originals/222 pages; three briefs and legal/factory verification remain.",
+          "revision": 104
         }
       ]
     },
@@ -524,6 +529,14 @@
     "SUPREQ-20261202-310": {
       "request_id": "SUPREQ-20261202-310",
       "request_sha256": "dddfce78187080e302474b0018063d48fc3bec31e74baf8c2c8125ab9eab25a0",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000003",
+      "job_status": "working",
+      "stage_index": 1
+    },
+    "SUPREQ-20261202-311": {
+      "request_id": "SUPREQ-20261202-311",
+      "request_sha256": "ec7599ecdf5b4093ffab0d29c53bcea92ac31d2ed47fb4f26e59f862b14b1f35",
       "status": "accepted",
       "job_id": "CA9-SUP-000003",
       "job_status": "working",
