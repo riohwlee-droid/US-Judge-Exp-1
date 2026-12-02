@@ -1,0 +1,9 @@
+Reviewed source excerpt (not entire opinion or statute)
+Source: https://www.courtlistener.com/opinion/7343084/x/
+Review date: 2026-12-02; cutoff 2026-11-27
+Kasten v. Saint-Gobain Performance Plastics Corp., 563 U.S. 1, 14 (2011)
+Breyer majority vacated Seventh Circuit categorical oral-complaint bar; this objective fair-notice formulation guides both written and oral complaints. Internal-recipient issue was left open; do not treat it as deciding every internal payroll request. Distinguish the Scalia dissent.
+Additional source checks: https://www.law.cornell.edu/supct/html/09-834.ZO.html
+Subsequent treatment: Rosenfield 811 F.3d 282, 286–87 applies the fair-notice rule to employee role and internal complaints. Johnson No. 23-1673 (4th Cir. 2024) unpublished applied the contextual standard against a manager whose state-law and 50/60-hour proposals did not convey a federal forty-hour entitlement. Marks (D. Nev. 2020) and Howes (D. Idaho 2025) illustrate contrary outcomes on different records. None creates an independent explicit accusation requirement in Ninth Circuit.
+@@ LOC 563 U.S. at 14
+as an assertion of rights protected by the statute and a call for their protection.

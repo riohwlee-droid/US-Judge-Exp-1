@@ -1,0 +1,7 @@
+Reviewed source excerpt (not entire opinion or statute)
+Source: https://www.courtlistener.com/opinion/3162219/x/
+Review date: 2026-12-02; cutoff 2026-11-27
+Rosenfield v. GlobalTranz Enters., Inc., 811 F.3d 282 (9th Cir. 2015)
+Applies Kasten in internal-complaint context; manager role is one contextual factor, not separate rule.
+@@ LOC 811 F.3d at 287
+the question of fair notice must be resolved on a case-by-case basis.

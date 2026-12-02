@@ -1,0 +1,7 @@
+Reviewed source excerpt (not entire opinion or statute)
+Source: https://uscode.house.gov/us/usc/119-120/t29/s216/
+Review date: 2026-12-02; cutoff 2026-11-27
+29 U.S.C. § 216(b)
+1977 amendment added retaliation remedies effective Jan. 1, 1978; 2022 amendment adds 218d coverage effective 120 days after Dec. 29, 2022. Reviewed OLRC text and notes; remedies contingent on liability, no award assumed.
+@@ LOC subsection (b)
+including without limitation employment, reinstatement, promotion, and the payment of wages lost and an additional equal amount as liquidated damages.

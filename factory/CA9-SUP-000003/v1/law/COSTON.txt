@@ -1,0 +1,9 @@
+Reviewed source excerpt (not entire opinion or statute)
+Source: https://www.courtlistener.com/opinion/5296799/x/
+Review date: 2026-12-02; cutoff 2026-11-27
+Coston v. Nangalama, 13 F.4th 729, 732 (9th Cir. 2021)
+Published panel applied this standard in civil rights jury-instruction appeal; substantive prison-deference holding is not wage-law authority. Separate harmlessness standard supported by Gantt and Rule 61. Subsequent Ninth Circuit usage in U.S. Wholesale Outlet distinguishes challenge to evidence foundation from legal accuracy.
+Additional source checks: https://caselaw.findlaw.com/court/us-9th-circuit/2145177.html
+Subsequent treatment: U.S. Wholesale Outlet, No. 21-55397, slip op. 11–12 (July 20, 2023), follows legal accuracy de novo but uses abuse of discretion for evidentiary foundation. 2026 Smith v. City of Mesa search result also invokes Coston; not needed for the proposition. Remand proceedings in original Coston action do not themselves invalidate appellate standard.
+@@ LOC 13 F.4th at 732
+We review de novo whether a district court's jury instructions accurately state the law

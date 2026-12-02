@@ -1,0 +1,7 @@
+Reviewed source excerpt (not entire opinion or statute)
+Source: https://cdn.ca9.uscourts.gov/datastore/opinions/2019/04/16/15-16801.pdf
+Review date: 2026-12-02; cutoff 2026-11-27
+Erickson Productions, Inc. v. Kast, No. 15-16801 (9th Cir. Apr. 16, 2019)
+Repeats Gantt legal-adequacy standard; distinct plain-error review for unpreserved instruction. Public slip opinion p.9 screenshot checked.
+@@ LOC slip op. 9
+must fairly and adequately cover the issues presented, must correctly state the law, and must not be misleading.

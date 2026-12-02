@@ -1,0 +1,7 @@
+Reviewed source excerpt (not entire opinion or statute)
+Source: https://uscode.house.gov/us/usc/t28/s1291/
+Review date: 2026-12-02; cutoff 2026-11-27
+28 U.S.C. § 1291
+OLRC through Pub. L. 119-149; 1982 amendment effective Oct. 1, 1982; no subsequent amendment listed.
+@@ LOC section 1291
+shall have jurisdiction of appeals from all final decisions of the district courts of the United States

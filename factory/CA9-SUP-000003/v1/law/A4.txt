@@ -1,0 +1,7 @@
+Reviewed source excerpt (not entire opinion or statute)
+Source: https://www.law.cornell.edu/rules/frap/rule_4
+Review date: 2026-12-02; cutoff 2026-11-27
+Fed. R. App. P. 4(a)(1)(A)
+Current rule text and advisory notes reviewed; 1998 restyling and later amendments to exceptions/tolling do not change ordinary thirty-day interval relevant to this no-federal-party/no-tolling record.
+@@ LOC Rule 4(a)(1)(A)
+must be filed with the district clerk within 30 days after entry of the judgment or order appealed from.

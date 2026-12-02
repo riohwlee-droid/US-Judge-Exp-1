@@ -1,0 +1,9 @@
+Reviewed source excerpt (not entire opinion or statute)
+Source: https://www.courtlistener.com/opinion/3162219/x/
+Review date: 2026-12-02; cutoff 2026-11-27
+Rosenfield v. GlobalTranz Enters., Inc., 811 F.3d 282, 286–87 (9th Cir. 2015)
+Graber majority reversed summary judgment based on a record permitting a jury to find protected complaint. Not a jury instruction case and not a finding that the plaintiff must prevail. Benson dissent favoring a manager-specific rule is not controlling. At 286–87, the majority expressly declines refinement of Kasten; no automatic protected status for hourly workers.
+Additional source checks: https://law.justia.com/cases/federal/appellate-courts/ca9/13-15292/13-15292-2015-12-14.html; https://www.lexfed.com/cases/3162219/alla-rosenfield-v-globaltranz-enterprises
+Subsequent treatment: Johnson (4th Cir. unpublished, 2024) footnote 3 notes the manager rule but declines deciding it, and finds inadequate notice on distinct exempt-employee/state-law record. Marks (2020) distinguishes insufficient content/context; Howes (2025) allows overtime complaint on record viewed favorably to plaintiff. Neither district ruling binds appellate court.
+@@ LOC 811 F.3d at 286–87
+the employee’s role as a manager often is an important contextual element.

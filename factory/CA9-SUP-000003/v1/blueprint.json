@@ -4426,7 +4426,344 @@
       "source_page": 5
     }
   ],
-  "authorities": [],
+  "authorities": [
+    {
+      "id": "KASTEN",
+      "origin": "real",
+      "authority_type": "case",
+      "citation": "Kasten v. Saint-Gobain Performance Plastics Corp., 563 U.S. 1, 14 (2011)",
+      "court": "scotus",
+      "decided_at": "2011-03-22",
+      "url": "https://www.courtlistener.com/opinion/7343084/x/",
+      "verified_at": "2026-12-02",
+      "source_path": "factory/CA9-SUP-000003/v1/law/KASTEN.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "Breyer majority vacated Seventh Circuit categorical oral-complaint bar; this objective fair-notice formulation guides both written and oral complaints. Internal-recipient issue was left open; do not treat it as deciding every internal payroll request. Distinguish the Scalia dissent.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "Rosenfield 811 F.3d 282, 286–87 applies the fair-notice rule to employee role and internal complaints. Johnson No. 23-1673 (4th Cir. 2024) unpublished applied the contextual standard against a manager whose state-law and 50/60-hour proposals did not convey a federal forty-hour entitlement. Marks (D. Nev. 2020) and Howes (D. Idaho 2025) illustrate contrary outcomes on different records. None creates an independent explicit accusation requirement in Ninth Circuit.",
+        "checked_at": "2026-12-02",
+        "method": "CourtListener citation analysis ec175220 and reviewed majority opinion text, public later citation searches."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "563 U.S. at 14",
+          "quote": "as an assertion of rights protected by the statute and a call for their protection.",
+          "proposition": "Fair notice requires sufficient clarity in content and context; oral complaints can qualify; the Court did not resolve the internal-recipient issue."
+        }
+      ]
+    },
+    {
+      "id": "LAMBERT",
+      "origin": "real",
+      "authority_type": "case",
+      "citation": "Lambert v. Ackerley, 180 F.3d 997, 1007–08 (9th Cir. 1999) (en banc)",
+      "court": "ca9",
+      "decided_at": "1999-06-10",
+      "url": "https://www.courtlistener.com/opinion/7077905/x/",
+      "verified_at": "2026-12-02",
+      "source_path": "factory/CA9-SUP-000003/v1/law/LAMBERT.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "Reinhardt en banc majority withdrew 156 F.3d 1018 panel opinion after March 9, 1999 rehearing grant; June 10, 1999 filing verified against reporter header and opinion. CourtListener metadata 1998-10-01 is withdrawn panel date, not controlling en banc filing. Rymer partial dissent is not controlling. Kasten and Rosenfield supply subsequent objective fair-notice formulation; no use of broad remedial canon or other holdings.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "Kasten references en banc Lambert at 1007 on oral complaints; Rosenfield 286 cites 1007–08 on contextual specificity and continued internal protection. Reported cert denial Jan. 18, 2000 noted in reproduced header; not an endorsement of merits.",
+        "checked_at": "2026-12-02",
+        "method": "CourtListener citation analysis ec175220 and reviewed majority opinion text, public later citation searches."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "180 F.3d at 1007–08",
+          "quote": "the substance of his allegations to the employer",
+          "proposition": "Internal complaints can qualify; minimum specificity depends on circumstances, and amorphous discontent is insufficient."
+        }
+      ]
+    },
+    {
+      "id": "ROSENFIELD",
+      "origin": "real",
+      "authority_type": "case",
+      "citation": "Rosenfield v. GlobalTranz Enters., Inc., 811 F.3d 282, 286–87 (9th Cir. 2015)",
+      "court": "ca9",
+      "decided_at": "2015-12-14",
+      "url": "https://www.courtlistener.com/opinion/3162219/x/",
+      "verified_at": "2026-12-02",
+      "source_path": "factory/CA9-SUP-000003/v1/law/ROSENFIELD.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "Graber majority reversed summary judgment based on a record permitting a jury to find protected complaint. Not a jury instruction case and not a finding that the plaintiff must prevail. Benson dissent favoring a manager-specific rule is not controlling. At 286–87, the majority expressly declines refinement of Kasten; no automatic protected status for hourly workers.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "Johnson (4th Cir. unpublished, 2024) footnote 3 notes the manager rule but declines deciding it, and finds inadequate notice on distinct exempt-employee/state-law record. Marks (2020) distinguishes insufficient content/context; Howes (2025) allows overtime complaint on record viewed favorably to plaintiff. Neither district ruling binds appellate court.",
+        "checked_at": "2026-12-02",
+        "method": "CourtListener citation analysis ec175220 and reviewed majority opinion text, public later citation searches."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "811 F.3d at 286–87",
+          "quote": "the employee’s role as a manager often is an important contextual element.",
+          "proposition": "Employee role is relevant to objective context; no distinct categorical manager rule replaces Kasten's standard."
+        }
+      ]
+    },
+    {
+      "id": "COSTON",
+      "origin": "real",
+      "authority_type": "case",
+      "citation": "Coston v. Nangalama, 13 F.4th 729, 732 (9th Cir. 2021)",
+      "court": "ca9",
+      "decided_at": "2021-09-15",
+      "url": "https://www.courtlistener.com/opinion/5296799/x/",
+      "verified_at": "2026-12-02",
+      "source_path": "factory/CA9-SUP-000003/v1/law/COSTON.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "Published panel applied this standard in civil rights jury-instruction appeal; substantive prison-deference holding is not wage-law authority. Separate harmlessness standard supported by Gantt and Rule 61. Subsequent Ninth Circuit usage in U.S. Wholesale Outlet distinguishes challenge to evidence foundation from legal accuracy.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "U.S. Wholesale Outlet, No. 21-55397, slip op. 11–12 (July 20, 2023), follows legal accuracy de novo but uses abuse of discretion for evidentiary foundation. 2026 Smith v. City of Mesa search result also invokes Coston; not needed for the proposition. Remand proceedings in original Coston action do not themselves invalidate appellate standard.",
+        "checked_at": "2026-12-02",
+        "method": "CourtListener citation analysis ec175220 and reviewed majority opinion text, public later citation searches."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "13 F.4th at 732",
+          "quote": "We review de novo whether a district court's jury instructions accurately state the law",
+          "proposition": "De novo review of legal accuracy, abuse of discretion for formulation, harmless errors not reversed."
+        }
+      ]
+    },
+    {
+      "id": "GANTT",
+      "origin": "real",
+      "authority_type": "case",
+      "citation": "Gantt v. City of Los Angeles, 717 F.3d 702, 706–08 (9th Cir. 2013)",
+      "court": "ca9",
+      "decided_at": "2013-05-31",
+      "url": "https://www.courtlistener.com/opinion/3066050/x/",
+      "verified_at": "2026-12-02",
+      "source_path": "factory/CA9-SUP-000003/v1/law/GANTT.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "Silverman majority quotes Clem's presumption of prejudice and considers verdict and evidence; not a rule of automatic reversal, and sufficiency of evidence alone is not harmlessness. Kleinfeld dissent on particular fabrication claim is not binding. Applies general civil instructional review rather than importing civil-rights substantive standard.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "Erickson Productions v. Kast, No. 15-16801, slip op. 9 (Apr. 16, 2019), follows Gantt for legal adequacy and uses distinct plain-error analysis when objections are absent. Neither source supplies a result for this particular case.",
+        "checked_at": "2026-12-02",
+        "method": "CourtListener citation analysis ec175220 and reviewed majority opinion text, public later citation searches."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "717 F.3d at 706–08",
+          "quote": "An error in instructing the jury in a civil case requires reversal unless the error is more probably than not harmless.",
+          "proposition": "Read the charge as a whole; in civil cases the defending party must show more probable than not the same verdict under correct instructions."
+        }
+      ]
+    },
+    {
+      "id": "S215",
+      "origin": "real",
+      "authority_type": "statute",
+      "citation": "29 U.S.C. § 215(a)(3)",
+      "court": "federal_law",
+      "decided_at": "1938-06-25",
+      "url": "https://uscode.house.gov/us/usc/t29/s215/",
+      "verified_at": "2026-12-02",
+      "source_path": "factory/CA9-SUP-000003/v1/law/S215.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "OLRC text through Pub. L. 119-149 (Nov. 23, 2026); section 15(a)(3) operative complaint language dates to 1938, later section amendments do not change cited language.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "OLRC text through Pub. L. 119-149 (Nov. 23, 2026); section 15(a)(3) operative complaint language dates to 1938, later section amendments do not change cited language.",
+        "checked_at": "2026-12-02",
+        "method": "Current statutory/rule text and amendment notes reviewed."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "subsection (a)(3)",
+          "quote": "to discharge or in any other manner discriminate against any employee because such employee has filed any complaint",
+          "proposition": "Retaliation prohibition for qualifying complaints."
+        }
+      ]
+    },
+    {
+      "id": "S216",
+      "origin": "real",
+      "authority_type": "statute",
+      "citation": "29 U.S.C. § 216(b)",
+      "court": "federal_law",
+      "decided_at": "2023-04-28",
+      "url": "https://uscode.house.gov/us/usc/119-120/t29/s216/",
+      "verified_at": "2026-12-02",
+      "source_path": "factory/CA9-SUP-000003/v1/law/S216.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "1977 amendment added retaliation remedies effective Jan. 1, 1978; 2022 amendment adds 218d coverage effective 120 days after Dec. 29, 2022. Reviewed OLRC text and notes; remedies contingent on liability, no award assumed.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "1977 amendment added retaliation remedies effective Jan. 1, 1978; 2022 amendment adds 218d coverage effective 120 days after Dec. 29, 2022. Reviewed OLRC text and notes; remedies contingent on liability, no award assumed.",
+        "checked_at": "2026-12-02",
+        "method": "Current statutory/rule text and amendment notes reviewed."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "subsection (b)",
+          "quote": "including without limitation employment, reinstatement, promotion, and the payment of wages lost and an additional equal amount as liquidated damages.",
+          "proposition": "Private enforcement and appropriate legal or equitable remedies for retaliation."
+        }
+      ]
+    },
+    {
+      "id": "J1331",
+      "origin": "real",
+      "authority_type": "statute",
+      "citation": "28 U.S.C. § 1331",
+      "court": "federal_law",
+      "decided_at": "1980-12-01",
+      "url": "https://uscode.house.gov/us/usc/119-118/t28/s1331/",
+      "verified_at": "2026-12-02",
+      "source_path": "factory/CA9-SUP-000003/v1/law/J1331.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "OLRC current text and 1980 amendment removing jurisdictional amount; no subsequent amendment listed.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "OLRC current text and 1980 amendment removing jurisdictional amount; no subsequent amendment listed.",
+        "checked_at": "2026-12-02",
+        "method": "Current statutory/rule text and amendment notes reviewed."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "section 1331",
+          "quote": "The district courts shall have original jurisdiction of all civil actions arising under the Constitution, laws, or treaties of the United States.",
+          "proposition": "Federal-question jurisdiction for federal statutory claim."
+        }
+      ]
+    },
+    {
+      "id": "J1291",
+      "origin": "real",
+      "authority_type": "statute",
+      "citation": "28 U.S.C. § 1291",
+      "court": "federal_law",
+      "decided_at": "1982-10-01",
+      "url": "https://uscode.house.gov/us/usc/t28/s1291/",
+      "verified_at": "2026-12-02",
+      "source_path": "factory/CA9-SUP-000003/v1/law/J1291.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "OLRC through Pub. L. 119-149; 1982 amendment effective Oct. 1, 1982; no subsequent amendment listed.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "OLRC through Pub. L. 119-149; 1982 amendment effective Oct. 1, 1982; no subsequent amendment listed.",
+        "checked_at": "2026-12-02",
+        "method": "Current statutory/rule text and amendment notes reviewed."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "section 1291",
+          "quote": "shall have jurisdiction of appeals from all final decisions of the district courts of the United States",
+          "proposition": "Court of appeals jurisdiction over final district judgment."
+        }
+      ]
+    },
+    {
+      "id": "A4",
+      "origin": "real",
+      "authority_type": "rule",
+      "citation": "Fed. R. App. P. 4(a)(1)(A)",
+      "court": "federal_rule",
+      "decided_at": "1998-12-01",
+      "url": "https://www.law.cornell.edu/rules/frap/rule_4",
+      "verified_at": "2026-12-02",
+      "source_path": "factory/CA9-SUP-000003/v1/law/A4.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "Current rule text and advisory notes reviewed; 1998 restyling and later amendments to exceptions/tolling do not change ordinary thirty-day interval relevant to this no-federal-party/no-tolling record.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "Current rule text and advisory notes reviewed; 1998 restyling and later amendments to exceptions/tolling do not change ordinary thirty-day interval relevant to this no-federal-party/no-tolling record.",
+        "checked_at": "2026-12-02",
+        "method": "Current statutory/rule text and amendment notes reviewed."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "Rule 4(a)(1)(A)",
+          "quote": "must be filed with the district clerk within 30 days after entry of the judgment or order appealed from.",
+          "proposition": "Ordinary civil notice deadline thirty days, subject to stated exceptions."
+        }
+      ]
+    },
+    {
+      "id": "C51",
+      "origin": "real",
+      "authority_type": "rule",
+      "citation": "Fed. R. Civ. P. 51(c), (d)(1)",
+      "court": "federal_rule",
+      "decided_at": "2007-12-01",
+      "url": "https://www.law.cornell.edu/rules/frcp/rule_51",
+      "verified_at": "2026-12-02",
+      "source_path": "factory/CA9-SUP-000003/v1/law/C51.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "2003 amendment clarified preservation; 2007 restyling. Current text of (c) and (d)(1) reviewed, no later change identified to relevant provision.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "2003 amendment clarified preservation; 2007 restyling. Current text of (c) and (d)(1) reviewed, no later change identified to relevant provision.",
+        "checked_at": "2026-12-02",
+        "method": "Current statutory/rule text and amendment notes reviewed."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "Rule 51(c)(1), (d)(1)(A)",
+          "quote": "stating distinctly the matter objected to and the grounds for the objection.",
+          "proposition": "Specific timely on-record objection preserves challenge to actually given instruction."
+        }
+      ]
+    },
+    {
+      "id": "C61",
+      "origin": "real",
+      "authority_type": "rule",
+      "citation": "Fed. R. Civ. P. 61",
+      "court": "federal_rule",
+      "decided_at": "2007-12-01",
+      "url": "https://www.law.cornell.edu/rules/frcp/rule_61",
+      "verified_at": "2026-12-02",
+      "source_path": "factory/CA9-SUP-000003/v1/law/C61.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "Current rule and 2007 restyling note; application in conjunction with civil appellate harmlessness case law.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "Current rule and 2007 restyling note; application in conjunction with civil appellate harmlessness case law.",
+        "checked_at": "2026-12-02",
+        "method": "Current statutory/rule text and amendment notes reviewed."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "Rule 61",
+          "quote": "the court must disregard all errors and defects that do not affect any party's substantial rights.",
+          "proposition": "Harmless errors not basis for disturbing judgment."
+        }
+      ]
+    }
+  ],
   "arguments": [],
   "timeliness_review": {
     "reviewed": true,
@@ -4442,9 +4779,1045 @@
   "research": {
     "schema_version": 1,
     "cutoff": "2026-11-27",
-    "authority_reviews": [],
+    "authority_reviews": [
+      {
+        "id": "KASTEN",
+        "authority_id": "KASTEN",
+        "citation": "Kasten v. Saint-Gobain Performance Plastics Corp., 563 U.S. 1, 14 (2011)",
+        "decision_date": "2011-03-22",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-02",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "CourtListener citation-analysis job ec175220 found reporter and case name; lead opinion read; public original text and date cross-check. ",
+        "scope_note": "Breyer majority vacated Seventh Circuit categorical oral-complaint bar; this objective fair-notice formulation guides both written and oral complaints. Internal-recipient issue was left open; do not treat it as deciding every internal payroll request. Distinguish the Scalia dissent.",
+        "source_kind": "courtlistener",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000003/v1/law/KASTEN.txt",
+          "sha256": "server_computed",
+          "url": "https://www.courtlistener.com/opinion/7343084/x/"
+        },
+        "court_level": "scotus",
+        "opinion_kind": "majority",
+        "publication": "published",
+        "panel_kind": "full_court",
+        "identity_lookup": {
+          "provider": "courtlistener",
+          "status": "found",
+          "basis": "Citation analysis and lead text retrieval",
+          "canonical_name": "Kasten v. Saint-Gobain Performance Plastics Corp.",
+          "matched_citation": "563 U.S. 1",
+          "cluster_id": 7343084,
+          "opinion_id": 7261025,
+          "alternate_clusters": [
+            212970
+          ]
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "563 U.S. at 14",
+            "proposition": "Fair notice requires sufficient clarity in content and context; oral complaints can qualify; the Court did not resolve the internal-recipient issue.",
+            "character": "holding",
+            "status": "usable_limited",
+            "weight": "binding",
+            "reasoning": "Breyer majority vacated Seventh Circuit categorical oral-complaint bar; this objective fair-notice formulation guides both written and oral complaints. Internal-recipient issue was left open; do not treat it as deciding every internal payroll request. Distinguish the Scalia dissent.",
+            "applicability": "Only reviewed general legal standard in cited proposition; apply separately to trial record without predicting result.",
+            "limitation": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance. Rosenfield 811 F.3d 282, 286–87 applies the fair-notice rule to employee role and internal complaints. Johnson No. 23-1673 (4th Cir. 2024) unpublished applied the contextual standard against a manager whose state-law and 50/60-hour proposals did not convey a federal forty-hour entitlement. Marks (D. Nev. 2020) and Howes (D. Idaho 2025) illustrate contrary outcomes on different records. None creates an independent explicit accusation requirement in Ninth Circuit."
+          }
+        ],
+        "searches": [
+          {
+            "id": "KASTEN-direct_history",
+            "kind": "direct_history",
+            "provider": "CourtListener verified citation identity and public web primary/reproduced text search",
+            "query": "Kasten v. Saint-Gobain Performance Plastics Corp., 563 U.S. 1, 14 (2011) rehearing certiorari negative treatment later citing; contextual fair notice or civil jury instruction — direct_history",
+            "scope": "Rosenfield 811 F.3d 282, 286–87 applies the fair-notice rule to employee role and internal complaints. Johnson No. 23-1673 (4th Cir. 2024) unpublished applied the contextual standard against a manager whose state-law and 50/60-hour proposals did not convey a federal forty-hour entitlement. Marks (D. Nev. 2020) and Howes (D. Idaho 2025) illustrate contrary outcomes on different records. None creates an independent explicit accusation requirement in Ninth Circuit.",
+            "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "KASTEN-negative_treatment",
+            "kind": "negative_treatment",
+            "provider": "CourtListener verified citation identity and public web primary/reproduced text search",
+            "query": "Kasten v. Saint-Gobain Performance Plastics Corp., 563 U.S. 1, 14 (2011) rehearing certiorari negative treatment later citing; contextual fair notice or civil jury instruction — negative_treatment",
+            "scope": "Rosenfield 811 F.3d 282, 286–87 applies the fair-notice rule to employee role and internal complaints. Johnson No. 23-1673 (4th Cir. 2024) unpublished applied the contextual standard against a manager whose state-law and 50/60-hour proposals did not convey a federal forty-hour entitlement. Marks (D. Nev. 2020) and Howes (D. Idaho 2025) illustrate contrary outcomes on different records. None creates an independent explicit accusation requirement in Ninth Circuit.",
+            "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "KASTEN-later_citing",
+            "kind": "later_citing",
+            "provider": "CourtListener verified citation identity and public web primary/reproduced text search",
+            "query": "Kasten v. Saint-Gobain Performance Plastics Corp., 563 U.S. 1, 14 (2011) rehearing certiorari negative treatment later citing; contextual fair notice or civil jury instruction — later_citing",
+            "scope": "Rosenfield 811 F.3d 282, 286–87 applies the fair-notice rule to employee role and internal complaints. Johnson No. 23-1673 (4th Cir. 2024) unpublished applied the contextual standard against a manager whose state-law and 50/60-hour proposals did not convey a federal forty-hour entitlement. Marks (D. Nev. 2020) and Howes (D. Idaho 2025) illustrate contrary outcomes on different records. None creates an independent explicit accusation requirement in Ninth Circuit.",
+            "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 3,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [
+          {
+            "search_id": "KASTEN-later_citing",
+            "pin_id": "P1",
+            "citation": "Rosenfield v. GlobalTranz Enters., Inc., 811 F.3d 282 (9th Cir. 2015)",
+            "court": "ca9",
+            "date": "2015-12-14",
+            "relation": "followed",
+            "operative": false,
+            "locator": "811 F.3d at 287",
+            "quote": "the question of fair notice must be resolved on a case-by-case basis.",
+            "analysis": "Applies Kasten in internal-complaint context; manager role is one contextual factor, not separate rule.",
+            "source": {
+              "path": "factory/CA9-SUP-000003/v1/law/ROSENFIELD-apply.txt",
+              "sha256": "server_computed",
+              "url": "https://www.courtlistener.com/opinion/3162219/x/"
+            }
+          },
+          {
+            "search_id": "KASTEN-later_citing",
+            "pin_id": "P1",
+            "citation": "Johnson v. Eldor Automotive Powertrain USA, No. 23-1673 (4th Cir. Nov. 26, 2024) (unpublished)",
+            "court": "other_federal",
+            "date": "2024-11-26",
+            "relation": "distinguished",
+            "operative": false,
+            "locator": "slip op. 9",
+            "quote": "Simply “letting off steam” will not suffice to invoke the protections of the statute.",
+            "analysis": "Nonbinding other circuit application against manager referring to exempt employees' state-law obligation and different hour thresholds; not controlling on the present record.",
+            "source": {
+              "path": "factory/CA9-SUP-000003/v1/law/JOHNSON-kasten.txt",
+              "sha256": "server_computed",
+              "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca4-23-01673/pdf/USCOURTS-ca4-23-01673-0.pdf"
+            }
+          }
+        ]
+      },
+      {
+        "id": "LAMBERT",
+        "authority_id": "LAMBERT",
+        "citation": "Lambert v. Ackerley, 180 F.3d 997, 1007–08 (9th Cir. 1999) (en banc)",
+        "decision_date": "1999-06-10",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-02",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "CourtListener citation-analysis job ec175220 found reporter and case name; lead opinion read; public original text and date cross-check. Reinhardt en banc majority withdrew 156 F.3d 1018 panel opinion after March 9, 1999 rehearing grant; June 10, 1999 filing verified against reporter header and opinion. CourtListener metadata 1998-10-01 is withdrawn panel date, not controlling en banc filing. Rymer partial dissent is not controlling. Kasten and Rosenfield supply subsequent objective fair-notice formulation; no use of broad remedial canon or other holdings.",
+        "scope_note": "Reinhardt en banc majority withdrew 156 F.3d 1018 panel opinion after March 9, 1999 rehearing grant; June 10, 1999 filing verified against reporter header and opinion. CourtListener metadata 1998-10-01 is withdrawn panel date, not controlling en banc filing. Rymer partial dissent is not controlling. Kasten and Rosenfield supply subsequent objective fair-notice formulation; no use of broad remedial canon or other holdings.",
+        "source_kind": "courtlistener",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000003/v1/law/LAMBERT.txt",
+          "sha256": "server_computed",
+          "url": "https://www.courtlistener.com/opinion/7077905/x/"
+        },
+        "court_level": "ca9",
+        "opinion_kind": "majority",
+        "publication": "published",
+        "panel_kind": "en_banc",
+        "identity_lookup": {
+          "provider": "courtlistener",
+          "status": "found",
+          "basis": "Citation analysis and lead text retrieval",
+          "canonical_name": "Lambert v. Ackerley",
+          "matched_citation": "180 F.3d 997",
+          "cluster_id": 7077905,
+          "opinion_id": 6982796,
+          "alternate_clusters": []
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "180 F.3d at 1007–08",
+            "proposition": "Internal complaints can qualify; minimum specificity depends on circumstances, and amorphous discontent is insufficient.",
+            "character": "holding",
+            "status": "usable_limited",
+            "weight": "binding",
+            "reasoning": "Reinhardt en banc majority withdrew 156 F.3d 1018 panel opinion after March 9, 1999 rehearing grant; June 10, 1999 filing verified against reporter header and opinion. CourtListener metadata 1998-10-01 is withdrawn panel date, not controlling en banc filing. Rymer partial dissent is not controlling. Kasten and Rosenfield supply subsequent objective fair-notice formulation; no use of broad remedial canon or other holdings.",
+            "applicability": "Only reviewed general legal standard in cited proposition; apply separately to trial record without predicting result.",
+            "limitation": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance. Kasten references en banc Lambert at 1007 on oral complaints; Rosenfield 286 cites 1007–08 on contextual specificity and continued internal protection. Reported cert denial Jan. 18, 2000 noted in reproduced header; not an endorsement of merits."
+          }
+        ],
+        "searches": [
+          {
+            "id": "LAMBERT-direct_history",
+            "kind": "direct_history",
+            "provider": "CourtListener verified citation identity and public web primary/reproduced text search",
+            "query": "Lambert v. Ackerley, 180 F.3d 997, 1007–08 (9th Cir. 1999) (en banc) rehearing certiorari negative treatment later citing; contextual fair notice or civil jury instruction — direct_history",
+            "scope": "Kasten references en banc Lambert at 1007 on oral complaints; Rosenfield 286 cites 1007–08 on contextual specificity and continued internal protection. Reported cert denial Jan. 18, 2000 noted in reproduced header; not an endorsement of merits.",
+            "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "LAMBERT-negative_treatment",
+            "kind": "negative_treatment",
+            "provider": "CourtListener verified citation identity and public web primary/reproduced text search",
+            "query": "Lambert v. Ackerley, 180 F.3d 997, 1007–08 (9th Cir. 1999) (en banc) rehearing certiorari negative treatment later citing; contextual fair notice or civil jury instruction — negative_treatment",
+            "scope": "Kasten references en banc Lambert at 1007 on oral complaints; Rosenfield 286 cites 1007–08 on contextual specificity and continued internal protection. Reported cert denial Jan. 18, 2000 noted in reproduced header; not an endorsement of merits.",
+            "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "LAMBERT-later_citing",
+            "kind": "later_citing",
+            "provider": "CourtListener verified citation identity and public web primary/reproduced text search",
+            "query": "Lambert v. Ackerley, 180 F.3d 997, 1007–08 (9th Cir. 1999) (en banc) rehearing certiorari negative treatment later citing; contextual fair notice or civil jury instruction — later_citing",
+            "scope": "Kasten references en banc Lambert at 1007 on oral complaints; Rosenfield 286 cites 1007–08 on contextual specificity and continued internal protection. Reported cert denial Jan. 18, 2000 noted in reproduced header; not an endorsement of merits.",
+            "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 3,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [
+          {
+            "search_id": "LAMBERT-later_citing",
+            "pin_id": "P1",
+            "citation": "Rosenfield v. GlobalTranz Enters., Inc., 811 F.3d 282 (9th Cir. 2015)",
+            "court": "ca9",
+            "date": "2015-12-14",
+            "relation": "followed",
+            "operative": false,
+            "locator": "811 F.3d at 286",
+            "quote": "to be resolved as a matter of factual analysis on a case-by-case basis.",
+            "analysis": "Quotes Lambert's specificity test and applies Kasten. En banc internal protection remains distinct from mere discontent.",
+            "source": {
+              "path": "factory/CA9-SUP-000003/v1/law/ROSENFIELD-lambert.txt",
+              "sha256": "server_computed",
+              "url": "https://www.courtlistener.com/opinion/3162219/x/"
+            }
+          }
+        ]
+      },
+      {
+        "id": "ROSENFIELD",
+        "authority_id": "ROSENFIELD",
+        "citation": "Rosenfield v. GlobalTranz Enters., Inc., 811 F.3d 282, 286–87 (9th Cir. 2015)",
+        "decision_date": "2015-12-14",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-02",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "CourtListener citation-analysis job ec175220 found reporter and case name; lead opinion read; public original text and date cross-check. ",
+        "scope_note": "Graber majority reversed summary judgment based on a record permitting a jury to find protected complaint. Not a jury instruction case and not a finding that the plaintiff must prevail. Benson dissent favoring a manager-specific rule is not controlling. At 286–87, the majority expressly declines refinement of Kasten; no automatic protected status for hourly workers.",
+        "source_kind": "courtlistener",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000003/v1/law/ROSENFIELD.txt",
+          "sha256": "server_computed",
+          "url": "https://www.courtlistener.com/opinion/3162219/x/"
+        },
+        "court_level": "ca9",
+        "opinion_kind": "majority",
+        "publication": "published",
+        "panel_kind": "panel",
+        "identity_lookup": {
+          "provider": "courtlistener",
+          "status": "found",
+          "basis": "Citation analysis and lead text retrieval",
+          "canonical_name": "Alla Rosenfield v. Globaltranz Enterprises",
+          "matched_citation": "811 F.3d 282",
+          "cluster_id": 3162219,
+          "opinion_id": 9820609,
+          "alternate_clusters": []
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "811 F.3d at 286–87",
+            "proposition": "Employee role is relevant to objective context; no distinct categorical manager rule replaces Kasten's standard.",
+            "character": "holding",
+            "status": "usable_limited",
+            "weight": "binding",
+            "reasoning": "Graber majority reversed summary judgment based on a record permitting a jury to find protected complaint. Not a jury instruction case and not a finding that the plaintiff must prevail. Benson dissent favoring a manager-specific rule is not controlling. At 286–87, the majority expressly declines refinement of Kasten; no automatic protected status for hourly workers.",
+            "applicability": "Only reviewed general legal standard in cited proposition; apply separately to trial record without predicting result.",
+            "limitation": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance. Johnson (4th Cir. unpublished, 2024) footnote 3 notes the manager rule but declines deciding it, and finds inadequate notice on distinct exempt-employee/state-law record. Marks (2020) distinguishes insufficient content/context; Howes (2025) allows overtime complaint on record viewed favorably to plaintiff. Neither district ruling binds appellate court."
+          }
+        ],
+        "searches": [
+          {
+            "id": "ROSENFIELD-direct_history",
+            "kind": "direct_history",
+            "provider": "CourtListener verified citation identity and public web primary/reproduced text search",
+            "query": "Rosenfield v. GlobalTranz Enters., Inc., 811 F.3d 282, 286–87 (9th Cir. 2015) rehearing certiorari negative treatment later citing; contextual fair notice or civil jury instruction — direct_history",
+            "scope": "Johnson (4th Cir. unpublished, 2024) footnote 3 notes the manager rule but declines deciding it, and finds inadequate notice on distinct exempt-employee/state-law record. Marks (2020) distinguishes insufficient content/context; Howes (2025) allows overtime complaint on record viewed favorably to plaintiff. Neither district ruling binds appellate court.",
+            "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "ROSENFIELD-negative_treatment",
+            "kind": "negative_treatment",
+            "provider": "CourtListener verified citation identity and public web primary/reproduced text search",
+            "query": "Rosenfield v. GlobalTranz Enters., Inc., 811 F.3d 282, 286–87 (9th Cir. 2015) rehearing certiorari negative treatment later citing; contextual fair notice or civil jury instruction — negative_treatment",
+            "scope": "Johnson (4th Cir. unpublished, 2024) footnote 3 notes the manager rule but declines deciding it, and finds inadequate notice on distinct exempt-employee/state-law record. Marks (2020) distinguishes insufficient content/context; Howes (2025) allows overtime complaint on record viewed favorably to plaintiff. Neither district ruling binds appellate court.",
+            "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "ROSENFIELD-later_citing",
+            "kind": "later_citing",
+            "provider": "CourtListener verified citation identity and public web primary/reproduced text search",
+            "query": "Rosenfield v. GlobalTranz Enters., Inc., 811 F.3d 282, 286–87 (9th Cir. 2015) rehearing certiorari negative treatment later citing; contextual fair notice or civil jury instruction — later_citing",
+            "scope": "Johnson (4th Cir. unpublished, 2024) footnote 3 notes the manager rule but declines deciding it, and finds inadequate notice on distinct exempt-employee/state-law record. Marks (2020) distinguishes insufficient content/context; Howes (2025) allows overtime complaint on record viewed favorably to plaintiff. Neither district ruling binds appellate court.",
+            "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 3,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [
+          {
+            "search_id": "ROSENFIELD-later_citing",
+            "pin_id": "P1",
+            "citation": "Johnson v. Eldor Automotive Powertrain USA, No. 23-1673 (4th Cir. Nov. 26, 2024) (unpublished)",
+            "court": "other_federal",
+            "date": "2024-11-26",
+            "relation": "mentioned",
+            "operative": false,
+            "locator": "slip op. 11 n.3",
+            "quote": "That rule has never been adopted by this Circuit in the FLSA context",
+            "analysis": "Fourth Circuit did not decide the manager rule and cited Rosenfield in footnote; nonbinding and no negative treatment of Ninth Circuit rule.",
+            "source": {
+              "path": "factory/CA9-SUP-000003/v1/law/JOHNSON-rosenfield.txt",
+              "sha256": "server_computed",
+              "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca4-23-01673/pdf/USCOURTS-ca4-23-01673-0.pdf"
+            }
+          }
+        ]
+      },
+      {
+        "id": "COSTON",
+        "authority_id": "COSTON",
+        "citation": "Coston v. Nangalama, 13 F.4th 729, 732 (9th Cir. 2021)",
+        "decision_date": "2021-09-15",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-02",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "CourtListener citation-analysis job ec175220 found reporter and case name; lead opinion read; public original text and date cross-check. ",
+        "scope_note": "Published panel applied this standard in civil rights jury-instruction appeal; substantive prison-deference holding is not wage-law authority. Separate harmlessness standard supported by Gantt and Rule 61. Subsequent Ninth Circuit usage in U.S. Wholesale Outlet distinguishes challenge to evidence foundation from legal accuracy.",
+        "source_kind": "courtlistener",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000003/v1/law/COSTON.txt",
+          "sha256": "server_computed",
+          "url": "https://www.courtlistener.com/opinion/5296799/x/"
+        },
+        "court_level": "ca9",
+        "opinion_kind": "majority",
+        "publication": "published",
+        "panel_kind": "panel",
+        "identity_lookup": {
+          "provider": "courtlistener",
+          "status": "found",
+          "basis": "Citation analysis and lead text retrieval",
+          "canonical_name": "Daniel Coston v. Andrew Nangalama",
+          "matched_citation": "13 F.4th 729",
+          "cluster_id": 5296799,
+          "opinion_id": 11542942,
+          "alternate_clusters": []
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "13 F.4th at 732",
+            "proposition": "De novo review of legal accuracy, abuse of discretion for formulation, harmless errors not reversed.",
+            "character": "holding",
+            "status": "usable_limited",
+            "weight": "binding",
+            "reasoning": "Published panel applied this standard in civil rights jury-instruction appeal; substantive prison-deference holding is not wage-law authority. Separate harmlessness standard supported by Gantt and Rule 61. Subsequent Ninth Circuit usage in U.S. Wholesale Outlet distinguishes challenge to evidence foundation from legal accuracy.",
+            "applicability": "Only reviewed general legal standard in cited proposition; apply separately to trial record without predicting result.",
+            "limitation": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance. U.S. Wholesale Outlet, No. 21-55397, slip op. 11–12 (July 20, 2023), follows legal accuracy de novo but uses abuse of discretion for evidentiary foundation. 2026 Smith v. City of Mesa search result also invokes Coston; not needed for the proposition. Remand proceedings in original Coston action do not themselves invalidate appellate standard."
+          }
+        ],
+        "searches": [
+          {
+            "id": "COSTON-direct_history",
+            "kind": "direct_history",
+            "provider": "CourtListener verified citation identity and public web primary/reproduced text search",
+            "query": "Coston v. Nangalama, 13 F.4th 729, 732 (9th Cir. 2021) rehearing certiorari negative treatment later citing; contextual fair notice or civil jury instruction — direct_history",
+            "scope": "U.S. Wholesale Outlet, No. 21-55397, slip op. 11–12 (July 20, 2023), follows legal accuracy de novo but uses abuse of discretion for evidentiary foundation. 2026 Smith v. City of Mesa search result also invokes Coston; not needed for the proposition. Remand proceedings in original Coston action do not themselves invalidate appellate standard.",
+            "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "COSTON-negative_treatment",
+            "kind": "negative_treatment",
+            "provider": "CourtListener verified citation identity and public web primary/reproduced text search",
+            "query": "Coston v. Nangalama, 13 F.4th 729, 732 (9th Cir. 2021) rehearing certiorari negative treatment later citing; contextual fair notice or civil jury instruction — negative_treatment",
+            "scope": "U.S. Wholesale Outlet, No. 21-55397, slip op. 11–12 (July 20, 2023), follows legal accuracy de novo but uses abuse of discretion for evidentiary foundation. 2026 Smith v. City of Mesa search result also invokes Coston; not needed for the proposition. Remand proceedings in original Coston action do not themselves invalidate appellate standard.",
+            "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "COSTON-later_citing",
+            "kind": "later_citing",
+            "provider": "CourtListener verified citation identity and public web primary/reproduced text search",
+            "query": "Coston v. Nangalama, 13 F.4th 729, 732 (9th Cir. 2021) rehearing certiorari negative treatment later citing; contextual fair notice or civil jury instruction — later_citing",
+            "scope": "U.S. Wholesale Outlet, No. 21-55397, slip op. 11–12 (July 20, 2023), follows legal accuracy de novo but uses abuse of discretion for evidentiary foundation. 2026 Smith v. City of Mesa search result also invokes Coston; not needed for the proposition. Remand proceedings in original Coston action do not themselves invalidate appellate standard.",
+            "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 2,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [
+          {
+            "search_id": "COSTON-later_citing",
+            "pin_id": "P1",
+            "citation": "U.S. Wholesale Outlet & Distribution, Inc. v. Innovation Ventures, LLC, No. 21-55397 (9th Cir. July 20, 2023)",
+            "court": "ca9",
+            "date": "2023-07-20",
+            "relation": "followed",
+            "operative": false,
+            "locator": "slip op. 11",
+            "quote": "We review legal issues de novo",
+            "analysis": "Cites Coston on legal accuracy, then distinguishes factual foundation review. Public slip opinion p.11 screenshot checked.",
+            "source": {
+              "path": "factory/CA9-SUP-000003/v1/law/WHOLESALE-coston.txt",
+              "sha256": "server_computed",
+              "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2023/07/20/21-55397.pdf"
+            }
+          }
+        ]
+      },
+      {
+        "id": "GANTT",
+        "authority_id": "GANTT",
+        "citation": "Gantt v. City of Los Angeles, 717 F.3d 702, 706–08 (9th Cir. 2013)",
+        "decision_date": "2013-05-31",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-02",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "CourtListener citation-analysis job ec175220 found reporter and case name; lead opinion read; public original text and date cross-check. ",
+        "scope_note": "Silverman majority quotes Clem's presumption of prejudice and considers verdict and evidence; not a rule of automatic reversal, and sufficiency of evidence alone is not harmlessness. Kleinfeld dissent on particular fabrication claim is not binding. Applies general civil instructional review rather than importing civil-rights substantive standard.",
+        "source_kind": "courtlistener",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000003/v1/law/GANTT.txt",
+          "sha256": "server_computed",
+          "url": "https://www.courtlistener.com/opinion/3066050/x/"
+        },
+        "court_level": "ca9",
+        "opinion_kind": "majority",
+        "publication": "published",
+        "panel_kind": "panel",
+        "identity_lookup": {
+          "provider": "courtlistener",
+          "status": "found",
+          "basis": "Citation analysis and lead text retrieval",
+          "canonical_name": "Timothy Gantt v. City of Los Angeles",
+          "matched_citation": "717 F.3d 702",
+          "cluster_id": 3066050,
+          "opinion_id": 9818240,
+          "alternate_clusters": []
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "717 F.3d at 706–08",
+            "proposition": "Read the charge as a whole; in civil cases the defending party must show more probable than not the same verdict under correct instructions.",
+            "character": "holding",
+            "status": "usable_limited",
+            "weight": "binding",
+            "reasoning": "Silverman majority quotes Clem's presumption of prejudice and considers verdict and evidence; not a rule of automatic reversal, and sufficiency of evidence alone is not harmlessness. Kleinfeld dissent on particular fabrication claim is not binding. Applies general civil instructional review rather than importing civil-rights substantive standard.",
+            "applicability": "Only reviewed general legal standard in cited proposition; apply separately to trial record without predicting result.",
+            "limitation": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance. Erickson Productions v. Kast, No. 15-16801, slip op. 9 (Apr. 16, 2019), follows Gantt for legal adequacy and uses distinct plain-error analysis when objections are absent. Neither source supplies a result for this particular case."
+          }
+        ],
+        "searches": [
+          {
+            "id": "GANTT-direct_history",
+            "kind": "direct_history",
+            "provider": "CourtListener verified citation identity and public web primary/reproduced text search",
+            "query": "Gantt v. City of Los Angeles, 717 F.3d 702, 706–08 (9th Cir. 2013) rehearing certiorari negative treatment later citing; contextual fair notice or civil jury instruction — direct_history",
+            "scope": "Erickson Productions v. Kast, No. 15-16801, slip op. 9 (Apr. 16, 2019), follows Gantt for legal adequacy and uses distinct plain-error analysis when objections are absent. Neither source supplies a result for this particular case.",
+            "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "GANTT-negative_treatment",
+            "kind": "negative_treatment",
+            "provider": "CourtListener verified citation identity and public web primary/reproduced text search",
+            "query": "Gantt v. City of Los Angeles, 717 F.3d 702, 706–08 (9th Cir. 2013) rehearing certiorari negative treatment later citing; contextual fair notice or civil jury instruction — negative_treatment",
+            "scope": "Erickson Productions v. Kast, No. 15-16801, slip op. 9 (Apr. 16, 2019), follows Gantt for legal adequacy and uses distinct plain-error analysis when objections are absent. Neither source supplies a result for this particular case.",
+            "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "GANTT-later_citing",
+            "kind": "later_citing",
+            "provider": "CourtListener verified citation identity and public web primary/reproduced text search",
+            "query": "Gantt v. City of Los Angeles, 717 F.3d 702, 706–08 (9th Cir. 2013) rehearing certiorari negative treatment later citing; contextual fair notice or civil jury instruction — later_citing",
+            "scope": "Erickson Productions v. Kast, No. 15-16801, slip op. 9 (Apr. 16, 2019), follows Gantt for legal adequacy and uses distinct plain-error analysis when objections are absent. Neither source supplies a result for this particular case.",
+            "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 2,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [
+          {
+            "search_id": "GANTT-later_citing",
+            "pin_id": "P1",
+            "citation": "Erickson Productions, Inc. v. Kast, No. 15-16801 (9th Cir. Apr. 16, 2019)",
+            "court": "ca9",
+            "date": "2019-04-16",
+            "relation": "followed",
+            "operative": false,
+            "locator": "slip op. 9",
+            "quote": "must fairly and adequately cover the issues presented, must correctly state the law, and must not be misleading.",
+            "analysis": "Repeats Gantt legal-adequacy standard; distinct plain-error review for unpreserved instruction. Public slip opinion p.9 screenshot checked.",
+            "source": {
+              "path": "factory/CA9-SUP-000003/v1/law/ERICKSON-gantt.txt",
+              "sha256": "server_computed",
+              "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2019/04/16/15-16801.pdf"
+            }
+          }
+        ]
+      },
+      {
+        "id": "S215",
+        "authority_id": "S215",
+        "citation": "29 U.S.C. § 215(a)(3)",
+        "decision_date": "1938-06-25",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-02",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "Current primary text or Cornell rule reproduction and amendment notes read.",
+        "scope_note": "OLRC text through Pub. L. 119-149 (Nov. 23, 2026); section 15(a)(3) operative complaint language dates to 1938, later section amendments do not change cited language.",
+        "source_kind": "official",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000003/v1/law/S215.txt",
+          "sha256": "server_computed",
+          "url": "https://uscode.house.gov/us/usc/t29/s215/"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "subsection (a)(3)",
+            "proposition": "Retaliation prohibition for qualifying complaints.",
+            "character": "text",
+            "status": "usable_limited",
+            "weight": "text",
+            "reasoning": "OLRC text through Pub. L. 119-149 (Nov. 23, 2026); section 15(a)(3) operative complaint language dates to 1938, later section amendments do not change cited language.",
+            "applicability": "Federal civil proceeding in Ninth Circuit; apply only relevant provision and exceptions.",
+            "limitation": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance."
+          }
+        ],
+        "searches": [
+          {
+            "id": "S215-version_history",
+            "kind": "version_history",
+            "provider": "CourtListener verified citation identity and public web primary/reproduced text search",
+            "query": "29 U.S.C. § 215(a)(3) current version and amendment notes — version_history",
+            "scope": "OLRC text through Pub. L. 119-149 (Nov. 23, 2026); section 15(a)(3) operative complaint language dates to 1938, later section amendments do not change cited language.",
+            "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "S215-amendments",
+            "kind": "amendments",
+            "provider": "CourtListener verified citation identity and public web primary/reproduced text search",
+            "query": "29 U.S.C. § 215(a)(3) current version and amendment notes — amendments",
+            "scope": "OLRC text through Pub. L. 119-149 (Nov. 23, 2026); section 15(a)(3) operative complaint language dates to 1938, later section amendments do not change cited language.",
+            "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "version_basis": "OLRC text through Pub. L. 119-149 (Nov. 23, 2026); section 15(a)(3) operative complaint language dates to 1938, later section amendments do not change cited language.",
+        "jurisdiction_basis": "Federal civil claim or applicable federal procedural rule.",
+        "effective_from": "1938-06-25",
+        "effective_to": null
+      },
+      {
+        "id": "S216",
+        "authority_id": "S216",
+        "citation": "29 U.S.C. § 216(b)",
+        "decision_date": "2023-04-28",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-02",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "Current primary text or Cornell rule reproduction and amendment notes read.",
+        "scope_note": "1977 amendment added retaliation remedies effective Jan. 1, 1978; 2022 amendment adds 218d coverage effective 120 days after Dec. 29, 2022. Reviewed OLRC text and notes; remedies contingent on liability, no award assumed.",
+        "source_kind": "official",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000003/v1/law/S216.txt",
+          "sha256": "server_computed",
+          "url": "https://uscode.house.gov/us/usc/119-120/t29/s216/"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "subsection (b)",
+            "proposition": "Private enforcement and appropriate legal or equitable remedies for retaliation.",
+            "character": "text",
+            "status": "usable_limited",
+            "weight": "text",
+            "reasoning": "1977 amendment added retaliation remedies effective Jan. 1, 1978; 2022 amendment adds 218d coverage effective 120 days after Dec. 29, 2022. Reviewed OLRC text and notes; remedies contingent on liability, no award assumed.",
+            "applicability": "Federal civil proceeding in Ninth Circuit; apply only relevant provision and exceptions.",
+            "limitation": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance."
+          }
+        ],
+        "searches": [
+          {
+            "id": "S216-version_history",
+            "kind": "version_history",
+            "provider": "CourtListener verified citation identity and public web primary/reproduced text search",
+            "query": "29 U.S.C. § 216(b) current version and amendment notes — version_history",
+            "scope": "1977 amendment added retaliation remedies effective Jan. 1, 1978; 2022 amendment adds 218d coverage effective 120 days after Dec. 29, 2022. Reviewed OLRC text and notes; remedies contingent on liability, no award assumed.",
+            "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "S216-amendments",
+            "kind": "amendments",
+            "provider": "CourtListener verified citation identity and public web primary/reproduced text search",
+            "query": "29 U.S.C. § 216(b) current version and amendment notes — amendments",
+            "scope": "1977 amendment added retaliation remedies effective Jan. 1, 1978; 2022 amendment adds 218d coverage effective 120 days after Dec. 29, 2022. Reviewed OLRC text and notes; remedies contingent on liability, no award assumed.",
+            "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "version_basis": "1977 amendment added retaliation remedies effective Jan. 1, 1978; 2022 amendment adds 218d coverage effective 120 days after Dec. 29, 2022. Reviewed OLRC text and notes; remedies contingent on liability, no award assumed.",
+        "jurisdiction_basis": "Federal civil claim or applicable federal procedural rule.",
+        "effective_from": "2023-04-28",
+        "effective_to": null
+      },
+      {
+        "id": "J1331",
+        "authority_id": "J1331",
+        "citation": "28 U.S.C. § 1331",
+        "decision_date": "1980-12-01",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-02",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "Current primary text or Cornell rule reproduction and amendment notes read.",
+        "scope_note": "OLRC current text and 1980 amendment removing jurisdictional amount; no subsequent amendment listed.",
+        "source_kind": "official",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000003/v1/law/J1331.txt",
+          "sha256": "server_computed",
+          "url": "https://uscode.house.gov/us/usc/119-118/t28/s1331/"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "section 1331",
+            "proposition": "Federal-question jurisdiction for federal statutory claim.",
+            "character": "text",
+            "status": "usable_limited",
+            "weight": "text",
+            "reasoning": "OLRC current text and 1980 amendment removing jurisdictional amount; no subsequent amendment listed.",
+            "applicability": "Federal civil proceeding in Ninth Circuit; apply only relevant provision and exceptions.",
+            "limitation": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance."
+          }
+        ],
+        "searches": [
+          {
+            "id": "J1331-version_history",
+            "kind": "version_history",
+            "provider": "CourtListener verified citation identity and public web primary/reproduced text search",
+            "query": "28 U.S.C. § 1331 current version and amendment notes — version_history",
+            "scope": "OLRC current text and 1980 amendment removing jurisdictional amount; no subsequent amendment listed.",
+            "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "J1331-amendments",
+            "kind": "amendments",
+            "provider": "CourtListener verified citation identity and public web primary/reproduced text search",
+            "query": "28 U.S.C. § 1331 current version and amendment notes — amendments",
+            "scope": "OLRC current text and 1980 amendment removing jurisdictional amount; no subsequent amendment listed.",
+            "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "version_basis": "OLRC current text and 1980 amendment removing jurisdictional amount; no subsequent amendment listed.",
+        "jurisdiction_basis": "Federal civil claim or applicable federal procedural rule.",
+        "effective_from": "1980-12-01",
+        "effective_to": null
+      },
+      {
+        "id": "J1291",
+        "authority_id": "J1291",
+        "citation": "28 U.S.C. § 1291",
+        "decision_date": "1982-10-01",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-02",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "Current primary text or Cornell rule reproduction and amendment notes read.",
+        "scope_note": "OLRC through Pub. L. 119-149; 1982 amendment effective Oct. 1, 1982; no subsequent amendment listed.",
+        "source_kind": "official",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000003/v1/law/J1291.txt",
+          "sha256": "server_computed",
+          "url": "https://uscode.house.gov/us/usc/t28/s1291/"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "section 1291",
+            "proposition": "Court of appeals jurisdiction over final district judgment.",
+            "character": "text",
+            "status": "usable_limited",
+            "weight": "text",
+            "reasoning": "OLRC through Pub. L. 119-149; 1982 amendment effective Oct. 1, 1982; no subsequent amendment listed.",
+            "applicability": "Federal civil proceeding in Ninth Circuit; apply only relevant provision and exceptions.",
+            "limitation": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance."
+          }
+        ],
+        "searches": [
+          {
+            "id": "J1291-version_history",
+            "kind": "version_history",
+            "provider": "CourtListener verified citation identity and public web primary/reproduced text search",
+            "query": "28 U.S.C. § 1291 current version and amendment notes — version_history",
+            "scope": "OLRC through Pub. L. 119-149; 1982 amendment effective Oct. 1, 1982; no subsequent amendment listed.",
+            "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "J1291-amendments",
+            "kind": "amendments",
+            "provider": "CourtListener verified citation identity and public web primary/reproduced text search",
+            "query": "28 U.S.C. § 1291 current version and amendment notes — amendments",
+            "scope": "OLRC through Pub. L. 119-149; 1982 amendment effective Oct. 1, 1982; no subsequent amendment listed.",
+            "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "version_basis": "OLRC through Pub. L. 119-149; 1982 amendment effective Oct. 1, 1982; no subsequent amendment listed.",
+        "jurisdiction_basis": "Federal civil claim or applicable federal procedural rule.",
+        "effective_from": "1982-10-01",
+        "effective_to": null
+      },
+      {
+        "id": "A4",
+        "authority_id": "A4",
+        "citation": "Fed. R. App. P. 4(a)(1)(A)",
+        "decision_date": "1998-12-01",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-02",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "Current primary text or Cornell rule reproduction and amendment notes read.",
+        "scope_note": "Current rule text and advisory notes reviewed; 1998 restyling and later amendments to exceptions/tolling do not change ordinary thirty-day interval relevant to this no-federal-party/no-tolling record.",
+        "source_kind": "other_reviewed",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000003/v1/law/A4.txt",
+          "sha256": "server_computed",
+          "url": "https://www.law.cornell.edu/rules/frap/rule_4"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "Rule 4(a)(1)(A)",
+            "proposition": "Ordinary civil notice deadline thirty days, subject to stated exceptions.",
+            "character": "text",
+            "status": "usable_limited",
+            "weight": "text",
+            "reasoning": "Current rule text and advisory notes reviewed; 1998 restyling and later amendments to exceptions/tolling do not change ordinary thirty-day interval relevant to this no-federal-party/no-tolling record.",
+            "applicability": "Federal civil proceeding in Ninth Circuit; apply only relevant provision and exceptions.",
+            "limitation": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance."
+          }
+        ],
+        "searches": [
+          {
+            "id": "A4-version_history",
+            "kind": "version_history",
+            "provider": "CourtListener verified citation identity and public web primary/reproduced text search",
+            "query": "Fed. R. App. P. 4(a)(1)(A) current version and amendment notes — version_history",
+            "scope": "Current rule text and advisory notes reviewed; 1998 restyling and later amendments to exceptions/tolling do not change ordinary thirty-day interval relevant to this no-federal-party/no-tolling record.",
+            "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "A4-amendments",
+            "kind": "amendments",
+            "provider": "CourtListener verified citation identity and public web primary/reproduced text search",
+            "query": "Fed. R. App. P. 4(a)(1)(A) current version and amendment notes — amendments",
+            "scope": "Current rule text and advisory notes reviewed; 1998 restyling and later amendments to exceptions/tolling do not change ordinary thirty-day interval relevant to this no-federal-party/no-tolling record.",
+            "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "version_basis": "Current rule text and advisory notes reviewed; 1998 restyling and later amendments to exceptions/tolling do not change ordinary thirty-day interval relevant to this no-federal-party/no-tolling record.",
+        "jurisdiction_basis": "Federal civil claim or applicable federal procedural rule.",
+        "effective_from": "1998-12-01",
+        "effective_to": null
+      },
+      {
+        "id": "C51",
+        "authority_id": "C51",
+        "citation": "Fed. R. Civ. P. 51(c), (d)(1)",
+        "decision_date": "2007-12-01",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-02",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "Current primary text or Cornell rule reproduction and amendment notes read.",
+        "scope_note": "2003 amendment clarified preservation; 2007 restyling. Current text of (c) and (d)(1) reviewed, no later change identified to relevant provision.",
+        "source_kind": "other_reviewed",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000003/v1/law/C51.txt",
+          "sha256": "server_computed",
+          "url": "https://www.law.cornell.edu/rules/frcp/rule_51"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "Rule 51(c)(1), (d)(1)(A)",
+            "proposition": "Specific timely on-record objection preserves challenge to actually given instruction.",
+            "character": "text",
+            "status": "usable_limited",
+            "weight": "text",
+            "reasoning": "2003 amendment clarified preservation; 2007 restyling. Current text of (c) and (d)(1) reviewed, no later change identified to relevant provision.",
+            "applicability": "Federal civil proceeding in Ninth Circuit; apply only relevant provision and exceptions.",
+            "limitation": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance."
+          }
+        ],
+        "searches": [
+          {
+            "id": "C51-version_history",
+            "kind": "version_history",
+            "provider": "CourtListener verified citation identity and public web primary/reproduced text search",
+            "query": "Fed. R. Civ. P. 51(c), (d)(1) current version and amendment notes — version_history",
+            "scope": "2003 amendment clarified preservation; 2007 restyling. Current text of (c) and (d)(1) reviewed, no later change identified to relevant provision.",
+            "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "C51-amendments",
+            "kind": "amendments",
+            "provider": "CourtListener verified citation identity and public web primary/reproduced text search",
+            "query": "Fed. R. Civ. P. 51(c), (d)(1) current version and amendment notes — amendments",
+            "scope": "2003 amendment clarified preservation; 2007 restyling. Current text of (c) and (d)(1) reviewed, no later change identified to relevant provision.",
+            "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "version_basis": "2003 amendment clarified preservation; 2007 restyling. Current text of (c) and (d)(1) reviewed, no later change identified to relevant provision.",
+        "jurisdiction_basis": "Federal civil claim or applicable federal procedural rule.",
+        "effective_from": "2007-12-01",
+        "effective_to": null
+      },
+      {
+        "id": "C61",
+        "authority_id": "C61",
+        "citation": "Fed. R. Civ. P. 61",
+        "decision_date": "2007-12-01",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-02",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "Current primary text or Cornell rule reproduction and amendment notes read.",
+        "scope_note": "Current rule and 2007 restyling note; application in conjunction with civil appellate harmlessness case law.",
+        "source_kind": "other_reviewed",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000003/v1/law/C61.txt",
+          "sha256": "server_computed",
+          "url": "https://www.law.cornell.edu/rules/frcp/rule_61"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "Rule 61",
+            "proposition": "Harmless errors not basis for disturbing judgment.",
+            "character": "text",
+            "status": "usable_limited",
+            "weight": "text",
+            "reasoning": "Current rule and 2007 restyling note; application in conjunction with civil appellate harmlessness case law.",
+            "applicability": "Federal civil proceeding in Ninth Circuit; apply only relevant provision and exceptions.",
+            "limitation": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance."
+          }
+        ],
+        "searches": [
+          {
+            "id": "C61-version_history",
+            "kind": "version_history",
+            "provider": "CourtListener verified citation identity and public web primary/reproduced text search",
+            "query": "Fed. R. Civ. P. 61 current version and amendment notes — version_history",
+            "scope": "Current rule and 2007 restyling note; application in conjunction with civil appellate harmlessness case law.",
+            "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "C61-amendments",
+            "kind": "amendments",
+            "provider": "CourtListener verified citation identity and public web primary/reproduced text search",
+            "query": "Fed. R. Civ. P. 61 current version and amendment notes — amendments",
+            "scope": "Current rule and 2007 restyling note; application in conjunction with civil appellate harmlessness case law.",
+            "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "version_basis": "Current rule and 2007 restyling note; application in conjunction with civil appellate harmlessness case law.",
+        "jurisdiction_basis": "Federal civil claim or applicable federal procedural rule.",
+        "effective_from": "2007-12-01",
+        "effective_to": null
+      }
+    ],
     "document_audits": [],
-    "issue_searches": []
+    "issue_searches": [
+      {
+        "issue_id": "I1",
+        "lane": "appellant",
+        "query": "Ninth Circuit FLSA internal complaint Kasten Lambert Rosenfield objective fair notice; civil instruction error Gantt Coston",
+        "provider": "CourtListener identity and original text; public legal source and later citation searches",
+        "through": "2026-11-27",
+        "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+        "findings": "Internal complaint may convey statutory right without statutory citation; objective test; civil preserved instructional error reviewed on whole charge and prejudice. Not every complaint qualifies.",
+        "unresolved": []
+      },
+      {
+        "issue_id": "I1",
+        "lane": "appellee",
+        "query": "FLSA ordinary payroll correction insufficient notice complaint Kasten Rosenfield Marks Johnson; whole charge harmless error",
+        "provider": "CourtListener identity and original text; public legal source and later citation searches",
+        "through": "2026-11-27",
+        "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+        "findings": "Kasten requires adequate fair notice, Lambert excludes amorphous discontent, Rosenfield contextual. Johnson distinct unfavorable application, not binding. Whole-charge and harmlessness arguments require evidence and verdict.",
+        "unresolved": []
+      },
+      {
+        "issue_id": "I1",
+        "lane": "adverse",
+        "query": "Subsequent treatment negative history of five cited cases; Johnson state-law/exempt context; Marks and Howes divergent district results; Coston/Gantt subsequent standards",
+        "provider": "CourtListener identity and original text; public legal source and later citation searches",
+        "through": "2026-11-27",
+        "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+        "findings": "Direct history discrepancy Lambert resolved, no controlling contrary proposition found within bounded reviewed material. Nonbinding adverse factual cases not elevated to controlling law; majority and separate opinions distinguished.",
+        "unresolved": []
+      }
+    ]
   },
   "research_notes": {
     "status": "preliminary",
@@ -4529,7 +5902,7 @@
       "CA9-SUP-000003-REPLY"
     ],
     "original_pages": 266,
-    "note": "All 27 originals (266 logical pages), 174 excerpt pages and 6 index pages authored. Answer and reply now complete with checked record references. Case-law/statute source snapshots, legal tags, proposition-specific later treatment, citation audit and final review remain pending; no seal or legal gate claimed.",
+    "note": "All original texts authored; five case identities verified, seven statutory/rule sources reviewed, bounded treatment excerpts preserved. Full citation occurrence audit and legal uses still pending. No seal.",
     "trial_draft": {
       "path": "factory/CA9-SUP-000003/v1/drafts/TRIAL-pages-001-032.md",
       "anchors_path": "factory/CA9-SUP-000003/v1/drafts/TRIAL-pages-001-032-anchors.json",
@@ -4692,6 +6065,18 @@
       ],
       "source_comparison": "All volume 2 page bodies exact after marker substitution; volume 1 built from judgment and order directly. No new evidence or omission within designated documents.",
       "duplicate_source_pages": []
+    },
+    "legal_review": {
+      "status": "authority_sources_reviewed_audits_pending",
+      "authorities": 12,
+      "case_identity_verified": 5,
+      "case_identity_job": "ec175220",
+      "treatments": 6,
+      "source_snapshots": 18,
+      "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
+      "remaining": [
+        "Audit all original documents; attach authority tags and page-level uses to briefs; add verified substantive lower order citation with exact corresponding ER update; recompute audits and request briefs gate."
+      ]
     }
   },
   "brief_record_refs": [

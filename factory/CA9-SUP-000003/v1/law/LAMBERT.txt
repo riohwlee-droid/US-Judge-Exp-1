@@ -1,0 +1,9 @@
+Reviewed source excerpt (not entire opinion or statute)
+Source: https://www.courtlistener.com/opinion/7077905/x/
+Review date: 2026-12-02; cutoff 2026-11-27
+Lambert v. Ackerley, 180 F.3d 997, 1007–08 (9th Cir. 1999) (en banc)
+Reinhardt en banc majority withdrew 156 F.3d 1018 panel opinion after March 9, 1999 rehearing grant; June 10, 1999 filing verified against reporter header and opinion. CourtListener metadata 1998-10-01 is withdrawn panel date, not controlling en banc filing. Rymer partial dissent is not controlling. Kasten and Rosenfield supply subsequent objective fair-notice formulation; no use of broad remedial canon or other holdings.
+Additional source checks: https://caselaw.findlaw.com/court/us-9th-circuit/1414341.html; https://en.wikisource.org/wiki/180_F.3d_997
+Subsequent treatment: Kasten references en banc Lambert at 1007 on oral complaints; Rosenfield 286 cites 1007–08 on contextual specificity and continued internal protection. Reported cert denial Jan. 18, 2000 noted in reproduced header; not an endorsement of merits.
+@@ LOC 180 F.3d at 1007–08
+the substance of his allegations to the employer

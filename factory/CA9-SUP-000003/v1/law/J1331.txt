@@ -1,0 +1,7 @@
+Reviewed source excerpt (not entire opinion or statute)
+Source: https://uscode.house.gov/us/usc/119-118/t28/s1331/
+Review date: 2026-12-02; cutoff 2026-11-27
+28 U.S.C. § 1331
+OLRC current text and 1980 amendment removing jurisdictional amount; no subsequent amendment listed.
+@@ LOC section 1331
+The district courts shall have original jurisdiction of all civil actions arising under the Constitution, laws, or treaties of the United States.

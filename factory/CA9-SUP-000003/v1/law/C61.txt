@@ -1,0 +1,7 @@
+Reviewed source excerpt (not entire opinion or statute)
+Source: https://www.law.cornell.edu/rules/frcp/rule_61
+Review date: 2026-12-02; cutoff 2026-11-27
+Fed. R. Civ. P. 61
+Current rule and 2007 restyling note; application in conjunction with civil appellate harmlessness case law.
+@@ LOC Rule 61
+the court must disregard all errors and defects that do not affect any party's substantial rights.

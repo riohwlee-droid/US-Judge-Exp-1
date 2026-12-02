@@ -1,0 +1,9 @@
+Reviewed source excerpt (not entire opinion or statute)
+Source: https://www.courtlistener.com/opinion/3066050/x/
+Review date: 2026-12-02; cutoff 2026-11-27
+Gantt v. City of Los Angeles, 717 F.3d 702, 706–08 (9th Cir. 2013)
+Silverman majority quotes Clem's presumption of prejudice and considers verdict and evidence; not a rule of automatic reversal, and sufficiency of evidence alone is not harmlessness. Kleinfeld dissent on particular fabrication claim is not binding. Applies general civil instructional review rather than importing civil-rights substantive standard.
+Additional source checks: https://app.midpage.ai/document/timothy-gantt-v-city-of-3066050; https://www.lexfed.com/cases/3066050/timothy-gantt-v-city-of-los-angeles
+Subsequent treatment: Erickson Productions v. Kast, No. 15-16801, slip op. 9 (Apr. 16, 2019), follows Gantt for legal adequacy and uses distinct plain-error analysis when objections are absent. Neither source supplies a result for this particular case.
+@@ LOC 717 F.3d at 706–08
+An error in instructing the jury in a civil case requires reversal unless the error is more probably than not harmless.

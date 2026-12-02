@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "request_id": "SUPREQ-20261202-316",
+  "action": "progress",
+  "job_id": "CA9-SUP-000003",
+  "expected_status": "working",
+  "note": "Reviewed five cited opinions and seven statutes/rules, verified five CourtListener identities, resolved en banc date discrepancy, preserved source and six later treatment excerpt snapshots. Bounded review, not exhaustive citator clearance. Citation audit and formal briefs/review/seal gates remain."
+}

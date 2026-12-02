@@ -1,0 +1,7 @@
+Reviewed source excerpt (not entire opinion or statute)
+Source: https://uscode.house.gov/us/usc/t29/s215/
+Review date: 2026-12-02; cutoff 2026-11-27
+29 U.S.C. § 215(a)(3)
+OLRC text through Pub. L. 119-149 (Nov. 23, 2026); section 15(a)(3) operative complaint language dates to 1938, later section amendments do not change cited language.
+@@ LOC subsection (a)(3)
+to discharge or in any other manner discriminate against any employee because such employee has filed any complaint
