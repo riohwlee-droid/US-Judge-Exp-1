@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "request_id": "SUPREQ-20261202-312",
+  "action": "advance",
+  "job_id": "CA9-SUP-000003",
+  "expected_status": "working",
+  "stage": "record",
+  "note": "Request official validation of complete lower-court originals, factual anchors, evidence provenance and district docket. Excerpt and brief stages remain separate."
+}
