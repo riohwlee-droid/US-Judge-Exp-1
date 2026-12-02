@@ -541,7 +541,8 @@
       "known_by": [
         "P",
         "W2",
-        "W4"
+        "W4",
+        "W1"
       ],
       "visibility": "record_possible"
     },
@@ -761,6 +762,21 @@
       "unit": "status",
       "known_by": [
         "A",
+        "PC",
+        "DC"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F24",
+      "subject_id": "P",
+      "event_id": "T07",
+      "field": "reported work limitation during recovery",
+      "value": "reported difficulty handling inspection tools and carrying equipment",
+      "unit": "reported functional limitation",
+      "known_by": [
+        "P",
+        "W5",
         "PC",
         "DC"
       ],
@@ -1608,9 +1624,309 @@
       "mode": "allegation",
       "dispute_basis": "",
       "record_cites": []
+    },
+    {
+      "id": "A008",
+      "document_id": "CA9-SUP-000004-PTO",
+      "page": 2,
+      "quote": "Plaintiff was a business invitee.",
+      "fact_id": "F18",
+      "speaker_id": "J",
+      "asserted_value": "business invitee stipulated",
+      "unit": "stipulation",
+      "mode": "finding",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A009",
+      "document_id": "CA9-SUP-000004-PTO",
+      "page": 2,
+      "quote": "Plaintiff signed in at 09:12",
+      "fact_id": "F07",
+      "speaker_id": "J",
+      "asserted_value": "09:12",
+      "unit": "local clock",
+      "mode": "finding",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A010",
+      "document_id": "CA9-SUP-000004-PTO",
+      "page": 2,
+      "quote": "The original visitor boundary consisted of a painted floor strip and movable cones.",
+      "fact_id": "F05",
+      "speaker_id": "J",
+      "asserted_value": "painted floor strip and movable cones",
+      "unit": "configuration",
+      "mode": "finding",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A011",
+      "document_id": "CA9-SUP-000004-ROUTE",
+      "page": 1,
+      "quote": "Visitor boundary: painted floor strip and movable cones.",
+      "fact_id": "F05",
+      "speaker_id": "W1",
+      "asserted_value": "painted floor strip and movable cones",
+      "unit": "configuration",
+      "mode": "canonical",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A012",
+      "document_id": "CA9-SUP-000004-ROUTE",
+      "page": 4,
+      "quote": "We can accommodate your inspection of the used hydraulic equipment on Thursday morning.",
+      "fact_id": "F01",
+      "speaker_id": "W2",
+      "asserted_value": "equipment appraisal by appointment",
+      "unit": "purpose",
+      "mode": "canonical",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A013",
+      "document_id": "CA9-SUP-000004-LOG",
+      "page": 1,
+      "quote": "Floor strip: strip scuffed but visible.",
+      "fact_id": "F06",
+      "speaker_id": "W3",
+      "asserted_value": "strip scuffed but visible",
+      "unit": "recorded observation",
+      "mode": "canonical",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A014",
+      "document_id": "CA9-SUP-000004-LOG",
+      "page": 3,
+      "quote": "Arrival: 09:12",
+      "fact_id": "F07",
+      "speaker_id": "W2",
+      "asserted_value": "09:12",
+      "unit": "local clock",
+      "mode": "canonical",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A015",
+      "document_id": "CA9-SUP-000004-INC",
+      "page": 1,
+      "quote": "Location: near pedestrian route and receiving bay transition",
+      "fact_id": "F08",
+      "speaker_id": "W1",
+      "asserted_value": "near pedestrian route and receiving bay transition",
+      "unit": "location",
+      "mode": "canonical",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A016",
+      "document_id": "CA9-SUP-000004-INC",
+      "page": 1,
+      "quote": "Reported injury: right wrist",
+      "fact_id": "F10",
+      "speaker_id": "W1",
+      "asserted_value": "right wrist",
+      "unit": "body region",
+      "mode": "canonical",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A017",
+      "document_id": "CA9-SUP-000004-INC",
+      "page": 5,
+      "quote": "Limitation: contact point not captured.",
+      "fact_id": "F09",
+      "speaker_id": "W1",
+      "asserted_value": "contact point not captured",
+      "unit": "coverage",
+      "mode": "canonical",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A018",
+      "document_id": "CA9-SUP-000004-MED",
+      "page": 1,
+      "quote": "Diagnosis recorded: right distal radius fracture.",
+      "fact_id": "F11",
+      "speaker_id": "W5",
+      "asserted_value": "right distal radius fracture",
+      "unit": "diagnosis",
+      "mode": "canonical",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A019",
+      "document_id": "CA9-SUP-000004-CHANGE",
+      "page": 1,
+      "quote": "Scope: linked movable stanchions along the visitor boundary near the receiving bay transition.",
+      "fact_id": "F12",
+      "speaker_id": "W1",
+      "asserted_value": "linked movable stanchions",
+      "unit": "measure",
+      "mode": "canonical",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A020",
+      "document_id": "CA9-SUP-000004-CHANGE",
+      "page": 2,
+      "quote": "Installation completed: 2024-04-24",
+      "fact_id": "F13",
+      "speaker_id": "W3",
+      "asserted_value": "2024-04-24",
+      "unit": "date",
+      "mode": "canonical",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A021",
+      "document_id": "CA9-SUP-000004-CHANGE",
+      "page": 2,
+      "quote": "Configuration: cart staging altered; no construction or wall change.",
+      "fact_id": "F14",
+      "speaker_id": "W3",
+      "asserted_value": "cart staging altered; no construction or wall change",
+      "unit": "scope",
+      "mode": "canonical",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A022",
+      "document_id": "CA9-SUP-000004-MED",
+      "page": 2,
+      "quote": "Patient reports difficulty handling inspection tools, carrying equipment and maintaining grip for extended tasks.",
+      "fact_id": "F24",
+      "speaker_id": "W5",
+      "asserted_value": "reported difficulty handling inspection tools and carrying equipment",
+      "unit": "reported functional limitation",
+      "mode": "testimony",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A023",
+      "document_id": "CA9-SUP-000004-LOSS",
+      "page": 3,
+      "quote": "Following the wrist injury I had difficulty performing some inspection tasks and carrying equipment.",
+      "fact_id": "F24",
+      "speaker_id": "P",
+      "asserted_value": "reported difficulty handling inspection tools and carrying equipment",
+      "unit": "reported functional limitation",
+      "mode": "testimony",
+      "dispute_basis": "",
+      "record_cites": []
     }
   ],
-  "evidence": [],
+  "evidence": [
+    {
+      "id": "E001",
+      "document_id": "CA9-SUP-000004-ROUTE",
+      "event_id": "T02",
+      "custodian_id": "W6",
+      "fact_ids": [
+        "F01",
+        "F05"
+      ],
+      "record_status": "filed",
+      "admission_status": "submitted_not_admitted",
+      "provenance": "Retained identified exhibit source and foundation; actual trial admission remains pending authored proceedings.",
+      "page": 1,
+      "quote": "Visitor boundary: painted floor strip and movable cones."
+    },
+    {
+      "id": "E002",
+      "document_id": "CA9-SUP-000004-LOG",
+      "event_id": "T03",
+      "custodian_id": "W6",
+      "fact_ids": [
+        "F06",
+        "F07"
+      ],
+      "record_status": "filed",
+      "admission_status": "submitted_not_admitted",
+      "provenance": "Retained identified exhibit source and foundation; actual trial admission remains pending authored proceedings.",
+      "page": 1,
+      "quote": "Floor strip: strip scuffed but visible."
+    },
+    {
+      "id": "E003",
+      "document_id": "CA9-SUP-000004-INC",
+      "event_id": "T06",
+      "custodian_id": "W6",
+      "fact_ids": [
+        "F08",
+        "F09",
+        "F10"
+      ],
+      "record_status": "filed",
+      "admission_status": "submitted_not_admitted",
+      "provenance": "Retained identified exhibit source and foundation; actual trial admission remains pending authored proceedings.",
+      "page": 1,
+      "quote": "Cause classification: undetermined pending review."
+    },
+    {
+      "id": "E004",
+      "document_id": "CA9-SUP-000004-MED",
+      "event_id": "T07",
+      "custodian_id": "W5",
+      "fact_ids": [
+        "F11",
+        "F24"
+      ],
+      "record_status": "filed",
+      "admission_status": "submitted_not_admitted",
+      "provenance": "Retained identified exhibit source and foundation; actual trial admission remains pending authored proceedings.",
+      "page": 1,
+      "quote": "Diagnosis recorded: right distal radius fracture."
+    },
+    {
+      "id": "E005",
+      "document_id": "CA9-SUP-000004-LOSS",
+      "event_id": "T07",
+      "custodian_id": "P",
+      "fact_ids": [
+        "F24"
+      ],
+      "record_status": "filed",
+      "admission_status": "submitted_not_admitted",
+      "provenance": "Retained identified exhibit source and foundation; actual trial admission remains pending authored proceedings.",
+      "page": 3,
+      "quote": "Following the wrist injury I had difficulty performing some inspection tasks and carrying equipment."
+    },
+    {
+      "id": "E006",
+      "document_id": "CA9-SUP-000004-CHANGE",
+      "event_id": "T09",
+      "custodian_id": "W6",
+      "fact_ids": [
+        "F12",
+        "F13",
+        "F14"
+      ],
+      "record_status": "filed",
+      "admission_status": "submitted_not_admitted",
+      "provenance": "Retained later work authorization, installation and handover record; complete proffer filed separately from evidence admitted to jury. Planned definitive exclusion requires actual authored ruling and transcript.",
+      "page": 2,
+      "quote": "Configuration: cart staging altered; no construction or wall change."
+    }
+  ],
   "excerpts": [],
   "authorities": [],
   "arguments": [],
@@ -1648,13 +1964,21 @@
     "status": "initial_originals_authored",
     "originals_authored": [
       "CA9-SUP-000004-COM",
-      "CA9-SUP-000004-ANS"
+      "CA9-SUP-000004-ANS",
+      "CA9-SUP-000004-SCHED",
+      "CA9-SUP-000004-PTO",
+      "CA9-SUP-000004-ROUTE",
+      "CA9-SUP-000004-LOG",
+      "CA9-SUP-000004-INC",
+      "CA9-SUP-000004-MED",
+      "CA9-SUP-000004-LOSS",
+      "CA9-SUP-000004-CHANGE"
     ],
-    "original_pages": 10,
+    "original_pages": 47,
     "planned_original_documents": 28,
     "planned_original_pages": 259,
     "planned_excerpt_pages": 171,
     "planned_index_pages": 6,
-    "note": "World and procedural inventory authored; complaint and answer original logical pages complete. Legal source and all later record gates pending."
+    "note": "Authored scheduling and final pretrial orders and six exhibit sets, including separately identified limited-purpose proffer. Admission status remains submitted_not_admitted until actual trial proceedings and rulings are authored. Added fact F24 as reported functional limitation only, no canonical lost-income amount. Depositions, written evidentiary motion papers, trial/proffer transcripts, orders, verdict, appellate materials and legal validation remain."
   }
 }
