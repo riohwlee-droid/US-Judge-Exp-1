@@ -2207,7 +2207,7 @@
       "https://www.law.cornell.edu/rules/fre/rule_403",
       "https://www.law.cornell.edu/rules/fre/rule_103"
     ],
-    "findings": "Initial public source searches confirm diversity, ordinary civil time limit and Rule 407's limited purposes and Rule 103 offer/definitive ruling. Preliminary search located Pau (third-party measures, distinguish from defendant's own measures) and Washington Johnson v. Liquor & Cannabis Bd. (notice/foreseeability). Do not cite as verified final authority; exact texts, publication, pinpoints and treatment review required. Later installation not a concession of negligence; no assumed appellate disposition."
+    "findings": "Initial public source searches confirm diversity, ordinary civil time limit and Rule 407's limited purposes and Rule 103 offer/definitive ruling. Preliminary search located Pau (third-party measures, distinguish from defendant's own measures) and Washington Johnson v. Liquor & Cannabis Bd. (notice/foreseeability). Do not cite as verified final authority; exact texts, publication, pinpoints and treatment review required. Later installation not a concession of negligence; no assumed appellate disposition. Written motion batch uses FRE 407, 403, 105 and 103; final authority and occurrence audits remain pending."
   },
   "brief_record_refs": [],
   "production_progress": {
@@ -2224,13 +2224,16 @@
       "CA9-SUP-000004-LOSS",
       "CA9-SUP-000004-CHANGE",
       "CA9-SUP-000004-DEP1",
-      "CA9-SUP-000004-DEP2"
+      "CA9-SUP-000004-DEP2",
+      "CA9-SUP-000004-MIL",
+      "CA9-SUP-000004-OPP",
+      "CA9-SUP-000004-REPL"
     ],
-    "original_pages": 75,
+    "original_pages": 88,
     "planned_original_documents": 28,
     "planned_original_pages": 259,
     "planned_excerpt_pages": 171,
     "planned_index_pages": 6,
-    "note": "Twelve originals (75 pages) authored, including both 14-page sworn deposition transcripts. Plaintiff's uncertain fall mechanism and work-loss limitations, manager's distinction between physical installation and operational feasibility, and separate later staging change preserved without resolving contested facts. Both discovery transcripts and six exhibit sets remain submitted_not_admitted pending actual trial rulings. Written evidence motions, proffer and court order, trial, appellate documents and full legal review pending."
+    "note": "Authored defendant's 5-page motion in limine, plaintiff's 5-page opposition, and defendant's 3-page reply (13 logical pages). Preserved distinct physical placement and practical feasibility, conditional impeachment, Rule 403 analysis, proposed limiting instruction and specific offer procedure. Fifteen originals / 88 pages; record gate pending. No trial ruling authored in this batch; no exhibit admission or appellate disposition assumed."
   }
 }
