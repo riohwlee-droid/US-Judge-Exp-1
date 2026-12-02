@@ -179,13 +179,13 @@
       "track": "civil_trial",
       "origin_district": "AZ",
       "legal_cutoff": "2026-11-27",
-      "status": "working",
-      "stage_index": 4,
+      "status": "sealed",
+      "stage_index": 5,
       "attempt": 1,
       "blueprint_path": "factory/CA9-SUP-000003/v1/blueprint.json",
-      "release_path": null,
-      "release_digest": null,
-      "record_as_of": null,
+      "release_path": "factory/CA9-SUP-000003/v1/release.json",
+      "release_digest": "877d2084859fc0bff5dc619ef781999f77287f35ec0b8cb5e5ae8b1e443821ee",
+      "record_as_of": "2026-11-27T10:00:00-07:00",
       "requested_revision": 38,
       "history": [
         {
@@ -276,6 +276,16 @@
         {
           "action": "advance",
           "note": "All 27 original documents audited; 12 authorities and all citation occurrences annotated; lower order supported by real legal citations and corresponding excerpt updated exactly. Request formal briefs and research validation; no seal claimed.",
+          "revision": 104
+        },
+        {
+          "action": "advance",
+          "note": "Final semantic review and local-rule excerpt rearrangement; all remapped record and authority citations checked.",
+          "revision": 104
+        },
+        {
+          "action": "seal",
+          "note": "Seal only after successful official final review.",
           "revision": 104
         }
       ]
@@ -619,6 +629,22 @@
       "job_id": "CA9-SUP-000003",
       "job_status": "working",
       "stage_index": 4
+    },
+    "SUPREQ-20261202-318": {
+      "request_id": "SUPREQ-20261202-318",
+      "request_sha256": "eac622984aa3a8e9c7f7c8a146da416973dc8a8fb7e4ab28acab7df798ad013c",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000003",
+      "job_status": "reviewed",
+      "stage_index": 5
+    },
+    "SUPREQ-20261202-319": {
+      "request_id": "SUPREQ-20261202-319",
+      "request_sha256": "23a7a55b8dd3a862b396795adcc4321eff6ba083766beba43534aee1e3f7ceab",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000003",
+      "job_status": "sealed",
+      "stage_index": 5
     }
   },
   "as_of_checkpoint": "S0015-ca9-dec14-calendar-status",
