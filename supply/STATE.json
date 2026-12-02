@@ -180,7 +180,7 @@
       "origin_district": "AZ",
       "legal_cutoff": "2026-11-27",
       "status": "working",
-      "stage_index": 1,
+      "stage_index": 2,
       "attempt": 1,
       "blueprint_path": "factory/CA9-SUP-000003/v1/blueprint.json",
       "release_path": null,
@@ -246,6 +246,11 @@
         {
           "action": "progress",
           "note": "Authored two-page appellate docket and both record excerpt volumes (174 pages) plus six-page index. Mapped each original page to continuous cross-volume citation numbering, compared excerpt text and checked index coverage. Consolidated trial pagination adjusted before excerpt assembly without altering spoken words. 24 originals/222 pages; three briefs and legal/factory verification remain.",
+          "revision": 104
+        },
+        {
+          "action": "advance",
+          "note": "Request official validation of complete lower-court originals, factual anchors, evidence provenance and district docket. Excerpt and brief stages remain separate.",
           "revision": 104
         }
       ]
@@ -541,6 +546,14 @@
       "job_id": "CA9-SUP-000003",
       "job_status": "working",
       "stage_index": 1
+    },
+    "SUPREQ-20261202-312": {
+      "request_id": "SUPREQ-20261202-312",
+      "request_sha256": "e6bd5813ec5b3964b84fef73f58735824b6a107851b325c2050abb6e6cd666a5",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000003",
+      "job_status": "working",
+      "stage_index": 2
     }
   },
   "as_of_checkpoint": "S0015-ca9-dec14-calendar-status",
