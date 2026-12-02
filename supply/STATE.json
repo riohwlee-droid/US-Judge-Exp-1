@@ -296,9 +296,9 @@
       "track": "civil_trial",
       "origin_district": "WDWA",
       "legal_cutoff": "2026-11-27",
-      "status": "queued",
-      "stage_index": -1,
-      "attempt": 0,
+      "status": "working",
+      "stage_index": 1,
+      "attempt": 1,
       "blueprint_path": "factory/CA9-SUP-000004/v1/blueprint.json",
       "release_path": null,
       "release_digest": null,
@@ -309,6 +309,26 @@
           "action": "request",
           "note": "automatic stock replenishment",
           "revision": 75
+        },
+        {
+          "action": "start",
+          "note": "Begin oldest queued civil trial job; retain district and legal cutoff.",
+          "revision": 104
+        },
+        {
+          "action": "advance",
+          "note": "World ledger with fixed actors, chronology and facts; no appellate outcome.",
+          "revision": 104
+        },
+        {
+          "action": "advance",
+          "note": "Planned represented diversity appeal, jurisdiction, preservation, docket and document dependencies; full legal research pending.",
+          "revision": 104
+        },
+        {
+          "action": "progress",
+          "note": "Completed 10 original logical pages of complaint and answer; remaining original record, legal research, briefs and release pending.",
+          "revision": 104
         }
       ]
     }
@@ -645,6 +665,38 @@
       "job_id": "CA9-SUP-000003",
       "job_status": "sealed",
       "stage_index": 5
+    },
+    "SUPREQ-20261202-320": {
+      "request_id": "SUPREQ-20261202-320",
+      "request_sha256": "37f7666b27d81c3fbced547a7379cd258bfcac278ed3711ac2b6d0026075fb9a",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000004",
+      "job_status": "working",
+      "stage_index": -1
+    },
+    "SUPREQ-20261202-321": {
+      "request_id": "SUPREQ-20261202-321",
+      "request_sha256": "220d4062dd9d552b859f296e6bed2ea3cce07faf4d702ddd9583073137c06d55",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000004",
+      "job_status": "working",
+      "stage_index": 0
+    },
+    "SUPREQ-20261202-322": {
+      "request_id": "SUPREQ-20261202-322",
+      "request_sha256": "f624e627ab7a8e78d7afc92f943ce9798a8099f56b1052cf21cc4c047d80fe9c",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000004",
+      "job_status": "working",
+      "stage_index": 1
+    },
+    "SUPREQ-20261202-323": {
+      "request_id": "SUPREQ-20261202-323",
+      "request_sha256": "4ae46a23073fbe77b265d81d0d70dbe95e053d6a4d72ee2f1df8ce478cfb99ae",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000004",
+      "job_status": "working",
+      "stage_index": 1
     }
   },
   "as_of_checkpoint": "S0015-ca9-dec14-calendar-status",
