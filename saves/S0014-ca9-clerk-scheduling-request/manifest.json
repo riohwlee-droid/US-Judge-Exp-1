@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "S0014-ca9-clerk-scheduling-request",
+  "parent": "S0013-ca9-dec11-criminal-reports",
+  "parent_manifest_sha256": "c55020805c224a32a7ea8d12cd6d43d13297f3709d402e017434a5bf26164c6d",
+  "base_revision": 98,
+  "revision": 101,
+  "state_path": "saves/S0014-ca9-clerk-scheduling-request/state.json",
+  "events_path": "saves/S0014-ca9-clerk-scheduling-request/events.json",
+  "state_digest": "b9c368d22d90efddbe2875a43a261fb42bca8de1ed6ff7f66d8f416ec98c3f8e",
+  "events_digest": "9b0ca0bdb5695b45579dd4bf44538d9c111a0a7e23fa886495fa7524f4492e3d"
+}

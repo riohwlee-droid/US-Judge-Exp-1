@@ -1,0 +1,48 @@
+[
+  {
+    "id": "EV-20261211-CA9-CLERK-SCHEDULING-DOC",
+    "type": "document.register",
+    "payload": {
+      "document": {
+        "id": "CA9-26-001-CLERK-SCHEDULING-REQUEST-01",
+        "case_id": "CA9-26-001",
+        "title": "Clerk — oral argument scheduling and continuing assignment request",
+        "kind": "correspondence",
+        "path": "records/CA9-26-001/chambers/CLERK-SCHEDULING-REQUEST-01-v1.md",
+        "sha256": "442b9b220c0332e9ae696bdaa1b83c1a2be586b1ee7ff175baead0fb80b2e18b",
+        "pages": 2,
+        "page_system": "stable_logical_pages",
+        "access": "judge",
+        "status": "internal",
+        "filed_at": "2026-12-11T17:00:00-08:00",
+        "supersedes": null,
+        "citations": []
+      }
+    }
+  },
+  {
+    "id": "EV-20261211-CA9-CLERK-SCHEDULING-LOG",
+    "type": "ca9.interaction",
+    "payload": {
+      "actor_id": "J-CA9-PLAYER",
+      "other_id": "U-CLERK-03",
+      "document_id": "CA9-26-001-CLERK-SCHEDULING-REQUEST-01",
+      "category": "correspondence",
+      "summary": "Requested prompt scheduling of both assigned appeals and continuing ordinary assignments across future sittings. Clerk acknowledged tentative January 11–15 planning window, subject to availability, notice, custody priority and ordinary draw; no final dates or additional assignments."
+    }
+  },
+  {
+    "id": "EV-20261211-CA9-CLERK-SCHEDULING-TASK",
+    "type": "task.assign",
+    "payload": {
+      "task_id": "TASK-CA9-26-001-CLERK-CALENDAR-01",
+      "case_id": "CA9-26-001",
+      "assignee_id": "U-CLERK-03",
+      "assigning_judge_id": "J-CA9-PLAYER",
+      "task_kind": "administration",
+      "unit_referral_reviewed": true,
+      "due_at": "2026-12-14T17:00:00-08:00",
+      "instructions": "Administrative calendar referral only: provide an English written scheduling status report for both assigned appeals CA9-26-001 and CA9-SUP-000001 in SF-2027-01-B. Coordinate actual simulated availability of panel members, counsel and courtroom resources; verify applicable advance-notice requirements and current custody/release status or document the absence of reliable confirmation; propose specific hearing dates/argument allocations only with reviewed basis and priority. Consider January 11–15, 2027, earlier if necessary; do not presume availability, custody, merits or consent to submission without argument. Report continuing ordinary assignment availability, remaining workload and location-eligible verified stock; no favored assignment, relocation or forced draw. Report unresolved blockers explicitly. No formal hearing notice or party deadline without separate reviewed action. Scope includes both appeals; registered on civil case for administrative tracking. Internal target Dec 14 17:00 PST, not a party deadline."
+    }
+  }
+]

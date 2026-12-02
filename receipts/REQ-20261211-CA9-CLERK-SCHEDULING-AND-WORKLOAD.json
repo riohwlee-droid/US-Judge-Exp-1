@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "request_id": "REQ-20261211-CA9-CLERK-SCHEDULING-AND-WORKLOAD",
+  "request_sha256": "340cfff96e42f679ab5d719442c20950263d2de292d5721c03c0e97013b62fad",
+  "status": "accepted",
+  "checkpoint": "S0014-ca9-clerk-scheduling-request",
+  "revision": 101
+}

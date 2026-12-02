@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checkpoint": "S0013-ca9-dec11-criminal-reports",
-  "revision": 98,
+  "checkpoint": "S0014-ca9-clerk-scheduling-request",
+  "revision": 101,
   "campaign_status": "active",
   "inventory": {
     "cutoff": "2026-11-27",
