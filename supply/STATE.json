@@ -222,6 +222,11 @@
           "action": "progress",
           "note": "Authored seven original pleadings/pretrial/charge documents, 41 logical pages; 87 total pages across 18 originals. Preserved exact challenged charge wording, distinct written objection and agreed special-verdict sequence; remaining transcripts, appellate documents, excerpts and research audits not complete.",
           "revision": 104
+        },
+        {
+          "action": "progress",
+          "note": "Authored both complete discovery deposition transcripts, 28 original logical pages, with 15 testimony source anchors and two provenance entries. Distinguish filed discovery transcripts from admitted trial evidence. 115 pages / 20 originals; trial and appellate materials pending.",
+          "revision": 104
         }
       ]
     },
@@ -472,6 +477,14 @@
     "SUPREQ-20261202-306": {
       "request_id": "SUPREQ-20261202-306",
       "request_sha256": "4795dbf776262f2e5f23f0e1c9ef403d4b0721b9e9ca3ff5233431d47371b095",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000003",
+      "job_status": "working",
+      "stage_index": 1
+    },
+    "SUPREQ-20261202-307": {
+      "request_id": "SUPREQ-20261202-307",
+      "request_sha256": "7cb0cebe087518db0be7d6dae2273ee989bdaed57013621d99ad2373f257fbf4",
       "status": "accepted",
       "job_id": "CA9-SUP-000003",
       "job_status": "working",
