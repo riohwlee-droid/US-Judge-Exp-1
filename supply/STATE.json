@@ -344,6 +344,11 @@
           "action": "progress",
           "note": "Authored defendant's 5-page motion in limine, plaintiff's 5-page opposition, and defendant's 3-page reply (13 logical pages). Preserved distinct physical placement and practical feasibility, conditional impeachment, Rule 403 analysis, proposed limiting instruction and specific offer procedure. Fifteen originals / 88 pages; record gate pending.",
           "revision": 104
+        },
+        {
+          "action": "progress",
+          "note": "Authored six-page separate Rule 103 offer-of-proof transcript and four-page definitive evidentiary order (10 logical pages). Matched exact preservation and ruling anchors; identified selected source passages, foundation examination, proposed instruction, distinct Rule 407 purposes and independent Rule 403 analysis. Proffer Exhibit 6 retained but excluded from jury evidence. Seventeen originals / 98 pages; full trial transcript and record gate pending.",
+          "revision": 104
         }
       ]
     }
@@ -732,6 +737,14 @@
     "SUPREQ-20261203-326": {
       "request_id": "SUPREQ-20261203-326",
       "request_sha256": "d4de8046f09f26dc68596dc57308cf9d761383394b8891d001ff8d2868d3a155",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000004",
+      "job_status": "working",
+      "stage_index": 1
+    },
+    "SUPREQ-20261203-327": {
+      "request_id": "SUPREQ-20261203-327",
+      "request_sha256": "85fcd7ac5c2193de17f4e6f36e21b19345556351461c08afcd5403f897346d57",
       "status": "accepted",
       "job_id": "CA9-SUP-000004",
       "job_status": "working",
