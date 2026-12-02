@@ -1205,11 +1205,14 @@
       "actor_id": "PC",
       "created_at": "2026-09-30T09:00:00-07:00",
       "filed_at": "2026-09-30T16:00:00-07:00",
-      "pages": 4,
+      "pages": 23,
       "path": "records/CA9-SUP-000003/v1/ER1.md",
       "depends_on": [
         "CA9-SUP-000003-JUD",
-        "CA9-SUP-000003-ORDER"
+        "CA9-SUP-000003-ORDER",
+        "CA9-SUP-000003-INSTR",
+        "CA9-SUP-000003-CONF",
+        "CA9-SUP-000003-PROP"
       ],
       "access": "judge",
       "status": "filed",
@@ -1222,24 +1225,21 @@
       "actor_id": "PC",
       "created_at": "2026-09-30T09:00:00-07:00",
       "filed_at": "2026-09-30T16:00:00-07:00",
-      "pages": 170,
+      "pages": 151,
       "path": "records/CA9-SUP-000003/v1/ER2.md",
       "depends_on": [
-        "CA9-SUP-000003-TRIAL",
-        "CA9-SUP-000003-INSTR",
-        "CA9-SUP-000003-CONF",
         "CA9-SUP-000003-VER",
-        "CA9-SUP-000003-PTO",
-        "CA9-SUP-000003-PROP",
+        "CA9-SUP-000003-TRIAL",
         "CA9-SUP-000003-RESP",
-        "CA9-SUP-000003-MAIL",
+        "CA9-SUP-000003-PTO",
+        "CA9-SUP-000003-POL",
         "CA9-SUP-000003-TIME",
+        "CA9-SUP-000003-MAIL",
         "CA9-SUP-000003-STAFF",
         "CA9-SUP-000003-HR",
         "CA9-SUP-000003-TEMP",
         "CA9-SUP-000003-NOA",
-        "CA9-SUP-000003-TD",
-        "CA9-SUP-000003-POL"
+        "CA9-SUP-000003-TD"
       ],
       "access": "judge",
       "status": "filed",
@@ -2543,7 +2543,7 @@
       "dispute_basis": "",
       "record_cites": [
         {
-          "cite": "2-ER-137",
+          "cite": "2-ER-148",
           "quote": "I want to make sure I am getting the overtime I am owed for the hours I actually work."
         }
       ]
@@ -2561,7 +2561,7 @@
       "dispute_basis": "",
       "record_cites": [
         {
-          "cite": "2-ER-139",
+          "cite": "2-ER-150",
           "quote": "Received. The two-hour estimate may have been carried forward when the labor entry was approved."
         }
       ]
@@ -2597,7 +2597,7 @@
       "dispute_basis": "",
       "record_cites": [
         {
-          "cite": "2-ER-150",
+          "cite": "2-ER-155",
           "quote": "Qualification field for M. Vardon: unverified."
         }
       ]
@@ -2615,7 +2615,7 @@
       "dispute_basis": "",
       "record_cites": [
         {
-          "cite": "2-ER-151",
+          "cite": "2-ER-156",
           "quote": "She declined two optional Saturday assignments."
         }
       ]
@@ -2633,7 +2633,7 @@
       "dispute_basis": "",
       "record_cites": [
         {
-          "cite": "2-ER-159",
+          "cite": "2-ER-164",
           "quote": "Your employment ends on March 15, 2024."
         }
       ]
@@ -2651,7 +2651,7 @@
       "dispute_basis": "",
       "record_cites": [
         {
-          "cite": "2-ER-160",
+          "cite": "2-ER-165",
           "quote": "Immediate replacement hire: none."
         }
       ]
@@ -2687,7 +2687,7 @@
       "dispute_basis": "",
       "record_cites": [
         {
-          "cite": "2-ER-165",
+          "cite": "2-ER-170",
           "quote": "Dated August 10, 2026."
         }
       ]
@@ -2705,7 +2705,7 @@
       "dispute_basis": "",
       "record_cites": [
         {
-          "cite": "2-ER-139",
+          "cite": "2-ER-150",
           "quote": "Received. The two-hour estimate may have been carried forward when the labor entry was approved."
         }
       ]
@@ -2741,7 +2741,7 @@
       "dispute_basis": "",
       "record_cites": [
         {
-          "cite": "2-ER-150",
+          "cite": "2-ER-155",
           "quote": "Qualification field for M. Vardon: unverified."
         }
       ]
@@ -2759,7 +2759,7 @@
       "dispute_basis": "",
       "record_cites": [
         {
-          "cite": "2-ER-151",
+          "cite": "2-ER-156",
           "quote": "She declined two optional Saturday assignments."
         }
       ]
@@ -2777,7 +2777,7 @@
       "dispute_basis": "",
       "record_cites": [
         {
-          "cite": "2-ER-159",
+          "cite": "2-ER-164",
           "quote": "Your employment ends on March 15, 2024."
         }
       ]
@@ -2795,7 +2795,7 @@
       "dispute_basis": "",
       "record_cites": [
         {
-          "cite": "2-ER-160",
+          "cite": "2-ER-165",
           "quote": "Immediate replacement hire: none."
         }
       ]
@@ -2831,7 +2831,7 @@
       "dispute_basis": "",
       "record_cites": [
         {
-          "cite": "2-ER-165",
+          "cite": "2-ER-170",
           "quote": "Dated August 10, 2026."
         }
       ]
@@ -2849,7 +2849,7 @@
       "dispute_basis": "",
       "record_cites": [
         {
-          "cite": "2-ER-137",
+          "cite": "2-ER-148",
           "quote": "I want to make sure I am getting the overtime I am owed for the hours I actually work."
         }
       ]
@@ -2867,7 +2867,7 @@
       "dispute_basis": "",
       "record_cites": [
         {
-          "cite": "2-ER-139",
+          "cite": "2-ER-150",
           "quote": "Received. The two-hour estimate may have been carried forward when the labor entry was approved."
         }
       ]
@@ -3066,1104 +3066,1104 @@
       "source_page": 3
     },
     {
+      "excerpt_document_id": "CA9-SUP-000003-ER1",
+      "excerpt_page": 5,
+      "citation_page": 5,
+      "volume": 1,
+      "source_document_id": "CA9-SUP-000003-INSTR",
+      "source_page": 1
+    },
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER1",
+      "excerpt_page": 6,
+      "citation_page": 6,
+      "volume": 1,
+      "source_document_id": "CA9-SUP-000003-INSTR",
+      "source_page": 2
+    },
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER1",
+      "excerpt_page": 7,
+      "citation_page": 7,
+      "volume": 1,
+      "source_document_id": "CA9-SUP-000003-INSTR",
+      "source_page": 3
+    },
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER1",
+      "excerpt_page": 8,
+      "citation_page": 8,
+      "volume": 1,
+      "source_document_id": "CA9-SUP-000003-INSTR",
+      "source_page": 4
+    },
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER1",
+      "excerpt_page": 9,
+      "citation_page": 9,
+      "volume": 1,
+      "source_document_id": "CA9-SUP-000003-INSTR",
+      "source_page": 5
+    },
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER1",
+      "excerpt_page": 10,
+      "citation_page": 10,
+      "volume": 1,
+      "source_document_id": "CA9-SUP-000003-INSTR",
+      "source_page": 6
+    },
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER1",
+      "excerpt_page": 11,
+      "citation_page": 11,
+      "volume": 1,
+      "source_document_id": "CA9-SUP-000003-INSTR",
+      "source_page": 7
+    },
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER1",
+      "excerpt_page": 12,
+      "citation_page": 12,
+      "volume": 1,
+      "source_document_id": "CA9-SUP-000003-INSTR",
+      "source_page": 8
+    },
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER1",
+      "excerpt_page": 13,
+      "citation_page": 13,
+      "volume": 1,
+      "source_document_id": "CA9-SUP-000003-CONF",
+      "source_page": 1
+    },
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER1",
+      "excerpt_page": 14,
+      "citation_page": 14,
+      "volume": 1,
+      "source_document_id": "CA9-SUP-000003-CONF",
+      "source_page": 2
+    },
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER1",
+      "excerpt_page": 15,
+      "citation_page": 15,
+      "volume": 1,
+      "source_document_id": "CA9-SUP-000003-CONF",
+      "source_page": 3
+    },
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER1",
+      "excerpt_page": 16,
+      "citation_page": 16,
+      "volume": 1,
+      "source_document_id": "CA9-SUP-000003-CONF",
+      "source_page": 4
+    },
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER1",
+      "excerpt_page": 17,
+      "citation_page": 17,
+      "volume": 1,
+      "source_document_id": "CA9-SUP-000003-CONF",
+      "source_page": 5
+    },
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER1",
+      "excerpt_page": 18,
+      "citation_page": 18,
+      "volume": 1,
+      "source_document_id": "CA9-SUP-000003-CONF",
+      "source_page": 6
+    },
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER1",
+      "excerpt_page": 19,
+      "citation_page": 19,
+      "volume": 1,
+      "source_document_id": "CA9-SUP-000003-PROP",
+      "source_page": 1
+    },
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER1",
+      "excerpt_page": 20,
+      "citation_page": 20,
+      "volume": 1,
+      "source_document_id": "CA9-SUP-000003-PROP",
+      "source_page": 2
+    },
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER1",
+      "excerpt_page": 21,
+      "citation_page": 21,
+      "volume": 1,
+      "source_document_id": "CA9-SUP-000003-PROP",
+      "source_page": 3
+    },
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER1",
+      "excerpt_page": 22,
+      "citation_page": 22,
+      "volume": 1,
+      "source_document_id": "CA9-SUP-000003-PROP",
+      "source_page": 4
+    },
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER1",
+      "excerpt_page": 23,
+      "citation_page": 23,
+      "volume": 1,
+      "source_document_id": "CA9-SUP-000003-PROP",
+      "source_page": 5
+    },
+    {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
       "excerpt_page": 1,
-      "citation_page": 5,
+      "citation_page": 24,
+      "volume": 2,
+      "source_document_id": "CA9-SUP-000003-VER",
+      "source_page": 1
+    },
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER2",
+      "excerpt_page": 2,
+      "citation_page": 25,
+      "volume": 2,
+      "source_document_id": "CA9-SUP-000003-VER",
+      "source_page": 2
+    },
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER2",
+      "excerpt_page": 3,
+      "citation_page": 26,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 1
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 2,
-      "citation_page": 6,
+      "excerpt_page": 4,
+      "citation_page": 27,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 2
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 3,
-      "citation_page": 7,
+      "excerpt_page": 5,
+      "citation_page": 28,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 3
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 4,
-      "citation_page": 8,
+      "excerpt_page": 6,
+      "citation_page": 29,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 4
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 5,
-      "citation_page": 9,
+      "excerpt_page": 7,
+      "citation_page": 30,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 5
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 6,
-      "citation_page": 10,
+      "excerpt_page": 8,
+      "citation_page": 31,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 6
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 7,
-      "citation_page": 11,
+      "excerpt_page": 9,
+      "citation_page": 32,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 7
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 8,
-      "citation_page": 12,
+      "excerpt_page": 10,
+      "citation_page": 33,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 8
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 9,
-      "citation_page": 13,
+      "excerpt_page": 11,
+      "citation_page": 34,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 9
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 10,
-      "citation_page": 14,
+      "excerpt_page": 12,
+      "citation_page": 35,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 10
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 11,
-      "citation_page": 15,
+      "excerpt_page": 13,
+      "citation_page": 36,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 11
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 12,
-      "citation_page": 16,
+      "excerpt_page": 14,
+      "citation_page": 37,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 12
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 13,
-      "citation_page": 17,
+      "excerpt_page": 15,
+      "citation_page": 38,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 13
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 14,
-      "citation_page": 18,
+      "excerpt_page": 16,
+      "citation_page": 39,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 14
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 15,
-      "citation_page": 19,
+      "excerpt_page": 17,
+      "citation_page": 40,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 15
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 16,
-      "citation_page": 20,
+      "excerpt_page": 18,
+      "citation_page": 41,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 16
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 17,
-      "citation_page": 21,
+      "excerpt_page": 19,
+      "citation_page": 42,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 17
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 18,
-      "citation_page": 22,
+      "excerpt_page": 20,
+      "citation_page": 43,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 18
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 19,
-      "citation_page": 23,
+      "excerpt_page": 21,
+      "citation_page": 44,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 19
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 20,
-      "citation_page": 24,
+      "excerpt_page": 22,
+      "citation_page": 45,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 20
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 21,
-      "citation_page": 25,
+      "excerpt_page": 23,
+      "citation_page": 46,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 21
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 22,
-      "citation_page": 26,
+      "excerpt_page": 24,
+      "citation_page": 47,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 22
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 23,
-      "citation_page": 27,
+      "excerpt_page": 25,
+      "citation_page": 48,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 23
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 24,
-      "citation_page": 28,
+      "excerpt_page": 26,
+      "citation_page": 49,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 24
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 25,
-      "citation_page": 29,
+      "excerpt_page": 27,
+      "citation_page": 50,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 25
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 26,
-      "citation_page": 30,
+      "excerpt_page": 28,
+      "citation_page": 51,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 26
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 27,
-      "citation_page": 31,
+      "excerpt_page": 29,
+      "citation_page": 52,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 27
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 28,
-      "citation_page": 32,
+      "excerpt_page": 30,
+      "citation_page": 53,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 28
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 29,
-      "citation_page": 33,
+      "excerpt_page": 31,
+      "citation_page": 54,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 29
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 30,
-      "citation_page": 34,
+      "excerpt_page": 32,
+      "citation_page": 55,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 30
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 31,
-      "citation_page": 35,
+      "excerpt_page": 33,
+      "citation_page": 56,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 31
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 32,
-      "citation_page": 36,
+      "excerpt_page": 34,
+      "citation_page": 57,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 32
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 33,
-      "citation_page": 37,
+      "excerpt_page": 35,
+      "citation_page": 58,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 33
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 34,
-      "citation_page": 38,
+      "excerpt_page": 36,
+      "citation_page": 59,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 34
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 35,
-      "citation_page": 39,
+      "excerpt_page": 37,
+      "citation_page": 60,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 35
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 36,
-      "citation_page": 40,
+      "excerpt_page": 38,
+      "citation_page": 61,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 36
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 37,
-      "citation_page": 41,
+      "excerpt_page": 39,
+      "citation_page": 62,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 37
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 38,
-      "citation_page": 42,
+      "excerpt_page": 40,
+      "citation_page": 63,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 38
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 39,
-      "citation_page": 43,
+      "excerpt_page": 41,
+      "citation_page": 64,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 39
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 40,
-      "citation_page": 44,
+      "excerpt_page": 42,
+      "citation_page": 65,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 40
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 41,
-      "citation_page": 45,
+      "excerpt_page": 43,
+      "citation_page": 66,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 41
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 42,
-      "citation_page": 46,
+      "excerpt_page": 44,
+      "citation_page": 67,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 42
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 43,
-      "citation_page": 47,
+      "excerpt_page": 45,
+      "citation_page": 68,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 43
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 44,
-      "citation_page": 48,
+      "excerpt_page": 46,
+      "citation_page": 69,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 44
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 45,
-      "citation_page": 49,
+      "excerpt_page": 47,
+      "citation_page": 70,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 45
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 46,
-      "citation_page": 50,
+      "excerpt_page": 48,
+      "citation_page": 71,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 46
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 47,
-      "citation_page": 51,
+      "excerpt_page": 49,
+      "citation_page": 72,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 47
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 48,
-      "citation_page": 52,
+      "excerpt_page": 50,
+      "citation_page": 73,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 48
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 49,
-      "citation_page": 53,
+      "excerpt_page": 51,
+      "citation_page": 74,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 49
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 50,
-      "citation_page": 54,
+      "excerpt_page": 52,
+      "citation_page": 75,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 50
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 51,
-      "citation_page": 55,
+      "excerpt_page": 53,
+      "citation_page": 76,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 51
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 52,
-      "citation_page": 56,
+      "excerpt_page": 54,
+      "citation_page": 77,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 52
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 53,
-      "citation_page": 57,
+      "excerpt_page": 55,
+      "citation_page": 78,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 53
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 54,
-      "citation_page": 58,
+      "excerpt_page": 56,
+      "citation_page": 79,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 54
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 55,
-      "citation_page": 59,
+      "excerpt_page": 57,
+      "citation_page": 80,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 55
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 56,
-      "citation_page": 60,
+      "excerpt_page": 58,
+      "citation_page": 81,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 56
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 57,
-      "citation_page": 61,
+      "excerpt_page": 59,
+      "citation_page": 82,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 57
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 58,
-      "citation_page": 62,
+      "excerpt_page": 60,
+      "citation_page": 83,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 58
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 59,
-      "citation_page": 63,
+      "excerpt_page": 61,
+      "citation_page": 84,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 59
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 60,
-      "citation_page": 64,
+      "excerpt_page": 62,
+      "citation_page": 85,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 60
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 61,
-      "citation_page": 65,
+      "excerpt_page": 63,
+      "citation_page": 86,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 61
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 62,
-      "citation_page": 66,
+      "excerpt_page": 64,
+      "citation_page": 87,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 62
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 63,
-      "citation_page": 67,
+      "excerpt_page": 65,
+      "citation_page": 88,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 63
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 64,
-      "citation_page": 68,
+      "excerpt_page": 66,
+      "citation_page": 89,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 64
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 65,
-      "citation_page": 69,
+      "excerpt_page": 67,
+      "citation_page": 90,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 65
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 66,
-      "citation_page": 70,
+      "excerpt_page": 68,
+      "citation_page": 91,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 66
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 67,
-      "citation_page": 71,
+      "excerpt_page": 69,
+      "citation_page": 92,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 67
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 68,
-      "citation_page": 72,
+      "excerpt_page": 70,
+      "citation_page": 93,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 68
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 69,
-      "citation_page": 73,
+      "excerpt_page": 71,
+      "citation_page": 94,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 69
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 70,
-      "citation_page": 74,
+      "excerpt_page": 72,
+      "citation_page": 95,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 70
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 71,
-      "citation_page": 75,
+      "excerpt_page": 73,
+      "citation_page": 96,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 71
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 72,
-      "citation_page": 76,
+      "excerpt_page": 74,
+      "citation_page": 97,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 72
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 73,
-      "citation_page": 77,
+      "excerpt_page": 75,
+      "citation_page": 98,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 73
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 74,
-      "citation_page": 78,
+      "excerpt_page": 76,
+      "citation_page": 99,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 74
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 75,
-      "citation_page": 79,
+      "excerpt_page": 77,
+      "citation_page": 100,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 75
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 76,
-      "citation_page": 80,
+      "excerpt_page": 78,
+      "citation_page": 101,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 76
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 77,
-      "citation_page": 81,
+      "excerpt_page": 79,
+      "citation_page": 102,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 77
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 78,
-      "citation_page": 82,
+      "excerpt_page": 80,
+      "citation_page": 103,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 78
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 79,
-      "citation_page": 83,
+      "excerpt_page": 81,
+      "citation_page": 104,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 79
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 80,
-      "citation_page": 84,
+      "excerpt_page": 82,
+      "citation_page": 105,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 80
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 81,
-      "citation_page": 85,
+      "excerpt_page": 83,
+      "citation_page": 106,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 81
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 82,
-      "citation_page": 86,
+      "excerpt_page": 84,
+      "citation_page": 107,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 82
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 83,
-      "citation_page": 87,
+      "excerpt_page": 85,
+      "citation_page": 108,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 83
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 84,
-      "citation_page": 88,
+      "excerpt_page": 86,
+      "citation_page": 109,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 84
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 85,
-      "citation_page": 89,
+      "excerpt_page": 87,
+      "citation_page": 110,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 85
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 86,
-      "citation_page": 90,
+      "excerpt_page": 88,
+      "citation_page": 111,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 86
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 87,
-      "citation_page": 91,
+      "excerpt_page": 89,
+      "citation_page": 112,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 87
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 88,
-      "citation_page": 92,
+      "excerpt_page": 90,
+      "citation_page": 113,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 88
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 89,
-      "citation_page": 93,
+      "excerpt_page": 91,
+      "citation_page": 114,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 89
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 90,
-      "citation_page": 94,
+      "excerpt_page": 92,
+      "citation_page": 115,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 90
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 91,
-      "citation_page": 95,
+      "excerpt_page": 93,
+      "citation_page": 116,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 91
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 92,
-      "citation_page": 96,
+      "excerpt_page": 94,
+      "citation_page": 117,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 92
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 93,
-      "citation_page": 97,
+      "excerpt_page": 95,
+      "citation_page": 118,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 93
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 94,
-      "citation_page": 98,
+      "excerpt_page": 96,
+      "citation_page": 119,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 94
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 95,
-      "citation_page": 99,
+      "excerpt_page": 97,
+      "citation_page": 120,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 95
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 96,
-      "citation_page": 100,
+      "excerpt_page": 98,
+      "citation_page": 121,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 96
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 97,
-      "citation_page": 101,
+      "excerpt_page": 99,
+      "citation_page": 122,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 97
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 98,
-      "citation_page": 102,
+      "excerpt_page": 100,
+      "citation_page": 123,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 98
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 99,
-      "citation_page": 103,
+      "excerpt_page": 101,
+      "citation_page": 124,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 99
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 100,
-      "citation_page": 104,
+      "excerpt_page": 102,
+      "citation_page": 125,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TRIAL",
       "source_page": 100
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 101,
-      "citation_page": 105,
-      "volume": 2,
-      "source_document_id": "CA9-SUP-000003-INSTR",
-      "source_page": 1
-    },
-    {
-      "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 102,
-      "citation_page": 106,
-      "volume": 2,
-      "source_document_id": "CA9-SUP-000003-INSTR",
-      "source_page": 2
-    },
-    {
-      "excerpt_document_id": "CA9-SUP-000003-ER2",
       "excerpt_page": 103,
-      "citation_page": 107,
+      "citation_page": 126,
       "volume": 2,
-      "source_document_id": "CA9-SUP-000003-INSTR",
-      "source_page": 3
+      "source_document_id": "CA9-SUP-000003-RESP",
+      "source_page": 1
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
       "excerpt_page": 104,
-      "citation_page": 108,
+      "citation_page": 127,
       "volume": 2,
-      "source_document_id": "CA9-SUP-000003-INSTR",
-      "source_page": 4
+      "source_document_id": "CA9-SUP-000003-RESP",
+      "source_page": 2
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
       "excerpt_page": 105,
-      "citation_page": 109,
+      "citation_page": 128,
       "volume": 2,
-      "source_document_id": "CA9-SUP-000003-INSTR",
-      "source_page": 5
+      "source_document_id": "CA9-SUP-000003-RESP",
+      "source_page": 3
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
       "excerpt_page": 106,
-      "citation_page": 110,
+      "citation_page": 129,
       "volume": 2,
-      "source_document_id": "CA9-SUP-000003-INSTR",
-      "source_page": 6
+      "source_document_id": "CA9-SUP-000003-RESP",
+      "source_page": 4
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
       "excerpt_page": 107,
-      "citation_page": 111,
+      "citation_page": 130,
       "volume": 2,
-      "source_document_id": "CA9-SUP-000003-INSTR",
-      "source_page": 7
+      "source_document_id": "CA9-SUP-000003-RESP",
+      "source_page": 5
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
       "excerpt_page": 108,
-      "citation_page": 112,
+      "citation_page": 131,
       "volume": 2,
-      "source_document_id": "CA9-SUP-000003-INSTR",
-      "source_page": 8
+      "source_document_id": "CA9-SUP-000003-PTO",
+      "source_page": 1
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
       "excerpt_page": 109,
-      "citation_page": 113,
+      "citation_page": 132,
       "volume": 2,
-      "source_document_id": "CA9-SUP-000003-CONF",
-      "source_page": 1
+      "source_document_id": "CA9-SUP-000003-PTO",
+      "source_page": 2
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
       "excerpt_page": 110,
-      "citation_page": 114,
+      "citation_page": 133,
       "volume": 2,
-      "source_document_id": "CA9-SUP-000003-CONF",
-      "source_page": 2
+      "source_document_id": "CA9-SUP-000003-PTO",
+      "source_page": 3
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
       "excerpt_page": 111,
-      "citation_page": 115,
+      "citation_page": 134,
       "volume": 2,
-      "source_document_id": "CA9-SUP-000003-CONF",
-      "source_page": 3
+      "source_document_id": "CA9-SUP-000003-PTO",
+      "source_page": 4
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
       "excerpt_page": 112,
-      "citation_page": 116,
+      "citation_page": 135,
       "volume": 2,
-      "source_document_id": "CA9-SUP-000003-CONF",
-      "source_page": 4
+      "source_document_id": "CA9-SUP-000003-PTO",
+      "source_page": 5
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
       "excerpt_page": 113,
-      "citation_page": 117,
+      "citation_page": 136,
       "volume": 2,
-      "source_document_id": "CA9-SUP-000003-CONF",
-      "source_page": 5
+      "source_document_id": "CA9-SUP-000003-PTO",
+      "source_page": 6
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
       "excerpt_page": 114,
-      "citation_page": 118,
+      "citation_page": 137,
       "volume": 2,
-      "source_document_id": "CA9-SUP-000003-CONF",
-      "source_page": 6
+      "source_document_id": "CA9-SUP-000003-POL",
+      "source_page": 1
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
       "excerpt_page": 115,
-      "citation_page": 119,
+      "citation_page": 138,
       "volume": 2,
-      "source_document_id": "CA9-SUP-000003-VER",
-      "source_page": 1
+      "source_document_id": "CA9-SUP-000003-POL",
+      "source_page": 2
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
       "excerpt_page": 116,
-      "citation_page": 120,
+      "citation_page": 139,
       "volume": 2,
-      "source_document_id": "CA9-SUP-000003-VER",
-      "source_page": 2
+      "source_document_id": "CA9-SUP-000003-POL",
+      "source_page": 3
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
       "excerpt_page": 117,
-      "citation_page": 121,
+      "citation_page": 140,
       "volume": 2,
-      "source_document_id": "CA9-SUP-000003-PTO",
-      "source_page": 1
+      "source_document_id": "CA9-SUP-000003-POL",
+      "source_page": 4
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
       "excerpt_page": 118,
-      "citation_page": 122,
+      "citation_page": 141,
       "volume": 2,
-      "source_document_id": "CA9-SUP-000003-PTO",
-      "source_page": 2
+      "source_document_id": "CA9-SUP-000003-POL",
+      "source_page": 5
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
       "excerpt_page": 119,
-      "citation_page": 123,
-      "volume": 2,
-      "source_document_id": "CA9-SUP-000003-PTO",
-      "source_page": 3
-    },
-    {
-      "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 120,
-      "citation_page": 124,
-      "volume": 2,
-      "source_document_id": "CA9-SUP-000003-PTO",
-      "source_page": 4
-    },
-    {
-      "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 121,
-      "citation_page": 125,
-      "volume": 2,
-      "source_document_id": "CA9-SUP-000003-PTO",
-      "source_page": 5
-    },
-    {
-      "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 122,
-      "citation_page": 126,
-      "volume": 2,
-      "source_document_id": "CA9-SUP-000003-PTO",
-      "source_page": 6
-    },
-    {
-      "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 123,
-      "citation_page": 127,
-      "volume": 2,
-      "source_document_id": "CA9-SUP-000003-PROP",
-      "source_page": 1
-    },
-    {
-      "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 124,
-      "citation_page": 128,
-      "volume": 2,
-      "source_document_id": "CA9-SUP-000003-PROP",
-      "source_page": 2
-    },
-    {
-      "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 125,
-      "citation_page": 129,
-      "volume": 2,
-      "source_document_id": "CA9-SUP-000003-PROP",
-      "source_page": 3
-    },
-    {
-      "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 126,
-      "citation_page": 130,
-      "volume": 2,
-      "source_document_id": "CA9-SUP-000003-PROP",
-      "source_page": 4
-    },
-    {
-      "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 127,
-      "citation_page": 131,
-      "volume": 2,
-      "source_document_id": "CA9-SUP-000003-PROP",
-      "source_page": 5
-    },
-    {
-      "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 128,
-      "citation_page": 132,
-      "volume": 2,
-      "source_document_id": "CA9-SUP-000003-RESP",
-      "source_page": 1
-    },
-    {
-      "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 129,
-      "citation_page": 133,
-      "volume": 2,
-      "source_document_id": "CA9-SUP-000003-RESP",
-      "source_page": 2
-    },
-    {
-      "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 130,
-      "citation_page": 134,
-      "volume": 2,
-      "source_document_id": "CA9-SUP-000003-RESP",
-      "source_page": 3
-    },
-    {
-      "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 131,
-      "citation_page": 135,
-      "volume": 2,
-      "source_document_id": "CA9-SUP-000003-RESP",
-      "source_page": 4
-    },
-    {
-      "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 132,
-      "citation_page": 136,
-      "volume": 2,
-      "source_document_id": "CA9-SUP-000003-RESP",
-      "source_page": 5
-    },
-    {
-      "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 133,
-      "citation_page": 137,
-      "volume": 2,
-      "source_document_id": "CA9-SUP-000003-MAIL",
-      "source_page": 1
-    },
-    {
-      "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 134,
-      "citation_page": 138,
-      "volume": 2,
-      "source_document_id": "CA9-SUP-000003-MAIL",
-      "source_page": 2
-    },
-    {
-      "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 135,
-      "citation_page": 139,
-      "volume": 2,
-      "source_document_id": "CA9-SUP-000003-MAIL",
-      "source_page": 3
-    },
-    {
-      "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 136,
-      "citation_page": 140,
-      "volume": 2,
-      "source_document_id": "CA9-SUP-000003-MAIL",
-      "source_page": 4
-    },
-    {
-      "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 137,
-      "citation_page": 141,
-      "volume": 2,
-      "source_document_id": "CA9-SUP-000003-MAIL",
-      "source_page": 5
-    },
-    {
-      "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 138,
       "citation_page": 142,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TIME",
@@ -4171,7 +4171,7 @@
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 139,
+      "excerpt_page": 120,
       "citation_page": 143,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TIME",
@@ -4179,7 +4179,7 @@
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 140,
+      "excerpt_page": 121,
       "citation_page": 144,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TIME",
@@ -4187,7 +4187,7 @@
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 141,
+      "excerpt_page": 122,
       "citation_page": 145,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TIME",
@@ -4195,7 +4195,7 @@
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 142,
+      "excerpt_page": 123,
       "citation_page": 146,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TIME",
@@ -4203,7 +4203,7 @@
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 143,
+      "excerpt_page": 124,
       "citation_page": 147,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TIME",
@@ -4211,219 +4211,219 @@
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 144,
+      "excerpt_page": 125,
       "citation_page": 148,
+      "volume": 2,
+      "source_document_id": "CA9-SUP-000003-MAIL",
+      "source_page": 1
+    },
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER2",
+      "excerpt_page": 126,
+      "citation_page": 149,
+      "volume": 2,
+      "source_document_id": "CA9-SUP-000003-MAIL",
+      "source_page": 2
+    },
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER2",
+      "excerpt_page": 127,
+      "citation_page": 150,
+      "volume": 2,
+      "source_document_id": "CA9-SUP-000003-MAIL",
+      "source_page": 3
+    },
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER2",
+      "excerpt_page": 128,
+      "citation_page": 151,
+      "volume": 2,
+      "source_document_id": "CA9-SUP-000003-MAIL",
+      "source_page": 4
+    },
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER2",
+      "excerpt_page": 129,
+      "citation_page": 152,
+      "volume": 2,
+      "source_document_id": "CA9-SUP-000003-MAIL",
+      "source_page": 5
+    },
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER2",
+      "excerpt_page": 130,
+      "citation_page": 153,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-STAFF",
       "source_page": 1
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 145,
-      "citation_page": 149,
+      "excerpt_page": 131,
+      "citation_page": 154,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-STAFF",
       "source_page": 2
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 146,
-      "citation_page": 150,
+      "excerpt_page": 132,
+      "citation_page": 155,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-STAFF",
       "source_page": 3
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 147,
-      "citation_page": 151,
+      "excerpt_page": 133,
+      "citation_page": 156,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-STAFF",
       "source_page": 4
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 148,
-      "citation_page": 152,
+      "excerpt_page": 134,
+      "citation_page": 157,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-STAFF",
       "source_page": 5
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 149,
-      "citation_page": 153,
+      "excerpt_page": 135,
+      "citation_page": 158,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-STAFF",
       "source_page": 6
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 150,
-      "citation_page": 154,
+      "excerpt_page": 136,
+      "citation_page": 159,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-STAFF",
       "source_page": 7
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 151,
-      "citation_page": 155,
+      "excerpt_page": 137,
+      "citation_page": 160,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-HR",
       "source_page": 1
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 152,
-      "citation_page": 156,
+      "excerpt_page": 138,
+      "citation_page": 161,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-HR",
       "source_page": 2
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 153,
-      "citation_page": 157,
+      "excerpt_page": 139,
+      "citation_page": 162,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-HR",
       "source_page": 3
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 154,
-      "citation_page": 158,
+      "excerpt_page": 140,
+      "citation_page": 163,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-HR",
       "source_page": 4
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 155,
-      "citation_page": 159,
+      "excerpt_page": 141,
+      "citation_page": 164,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-HR",
       "source_page": 5
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 156,
-      "citation_page": 160,
+      "excerpt_page": 142,
+      "citation_page": 165,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-HR",
       "source_page": 6
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 157,
-      "citation_page": 161,
+      "excerpt_page": 143,
+      "citation_page": 166,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TEMP",
       "source_page": 1
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 158,
-      "citation_page": 162,
+      "excerpt_page": 144,
+      "citation_page": 167,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TEMP",
       "source_page": 2
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 159,
-      "citation_page": 163,
+      "excerpt_page": 145,
+      "citation_page": 168,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TEMP",
       "source_page": 3
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 160,
-      "citation_page": 164,
+      "excerpt_page": 146,
+      "citation_page": 169,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-TEMP",
       "source_page": 4
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 161,
-      "citation_page": 165,
+      "excerpt_page": 147,
+      "citation_page": 170,
       "volume": 2,
       "source_document_id": "CA9-SUP-000003-NOA",
       "source_page": 1
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 162,
-      "citation_page": 166,
-      "volume": 2,
-      "source_document_id": "CA9-SUP-000003-TD",
-      "source_page": 1
-    },
-    {
-      "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 163,
-      "citation_page": 167,
-      "volume": 2,
-      "source_document_id": "CA9-SUP-000003-TD",
-      "source_page": 2
-    },
-    {
-      "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 164,
-      "citation_page": 168,
-      "volume": 2,
-      "source_document_id": "CA9-SUP-000003-TD",
-      "source_page": 3
-    },
-    {
-      "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 165,
-      "citation_page": 169,
-      "volume": 2,
-      "source_document_id": "CA9-SUP-000003-TD",
-      "source_page": 4
-    },
-    {
-      "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 166,
-      "citation_page": 170,
-      "volume": 2,
-      "source_document_id": "CA9-SUP-000003-POL",
-      "source_page": 1
-    },
-    {
-      "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 167,
+      "excerpt_page": 148,
       "citation_page": 171,
       "volume": 2,
-      "source_document_id": "CA9-SUP-000003-POL",
+      "source_document_id": "CA9-SUP-000003-TD",
+      "source_page": 1
+    },
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER2",
+      "excerpt_page": 149,
+      "citation_page": 172,
+      "volume": 2,
+      "source_document_id": "CA9-SUP-000003-TD",
       "source_page": 2
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 168,
-      "citation_page": 172,
+      "excerpt_page": 150,
+      "citation_page": 173,
       "volume": 2,
-      "source_document_id": "CA9-SUP-000003-POL",
+      "source_document_id": "CA9-SUP-000003-TD",
       "source_page": 3
     },
     {
       "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 169,
-      "citation_page": 173,
-      "volume": 2,
-      "source_document_id": "CA9-SUP-000003-POL",
-      "source_page": 4
-    },
-    {
-      "excerpt_document_id": "CA9-SUP-000003-ER2",
-      "excerpt_page": 170,
+      "excerpt_page": 151,
       "citation_page": 174,
       "volume": 2,
-      "source_document_id": "CA9-SUP-000003-POL",
-      "source_page": 5
+      "source_document_id": "CA9-SUP-000003-TD",
+      "source_page": 4
     }
   ],
   "authorities": [
@@ -6426,10 +6426,93 @@
     "reviewed": true,
     "basis": "Planned separate final judgment on sole FLSA claim July 17, 2026; notice August 10 (24 calendar days later, within 30-day FRAP 4(a)(1)(A) period; no federal party, planned no tolling motion). Final judgment under § 1291, original federal question under § 1331 and private retaliation remedy under 29 USC 216(b); District of Arizona. Trial instruction issue preserved by planned written and contemporaneous distinct objection under FRCP 51(c). Sources reviewed House OLRC 28 USC 1331/1291 and 29 USC 215/216; Cornell FRAP 4, FRCP 51/49/58/61. Recheck actual filed originals and no tolling motions at record/review stages; procedural validation is plan, not an existing release."
   },
-  "reviews": [],
-  "unresolved_blockers": [
-    "Official briefs gate and final full review not yet completed; unresolved blockers will be cleared only after actual review."
+  "reviews": [
+    {
+      "id": "chronology",
+      "status": "passed",
+      "reviewer": "ChatGPT record continuity review",
+      "basis": "Checked complaint-to-appeal chronology, trial dates and docket filing dates across the authored originals and prior record gate. No later event than the record-as-of date introduced. Review roles are performed by the same assistant, not independent human reviewers.",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "identity_amounts_units",
+      "status": "passed",
+      "reviewer": "ChatGPT record continuity review",
+      "basis": "Reviewed actor roles, employment dates, time/payroll evidence, amounts and units against the fact/assertion ledger and exact supporting document pages; competing factual inferences retained as disputed. Review roles are performed by the same assistant, not independent human reviewers.",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "knowledge_and_access",
+      "status": "passed",
+      "reviewer": "ChatGPT record continuity review",
+      "basis": "Checked the distinction between firsthand testimony, contemporaneous communications, business records and later argument. No hidden actual motive or private adjudicative conclusion treated as an established fact. Review roles are performed by the same assistant, not independent human reviewers.",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "docket_and_evidence",
+      "status": "passed",
+      "reviewer": "ChatGPT record continuity review",
+      "basis": "27 originals; 100-page trial transcript, two depositions, six exhibit sets; docket entries and evidence references checked through record gate. Lower order citation supplement preserved original ruling. All 174 excerpt source pages preserved and mapped. Review roles are performed by the same assistant, not independent human reviewers.",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "jurisdiction_and_timeliness",
+      "status": "passed",
+      "reviewer": "ChatGPT procedural review",
+      "basis": "Reviewed federal civil final judgment jurisdiction and notice filed 24 days after judgment; docket and briefing schedule checked. No interlocutory jurisdiction assumed. Review roles are performed by the same assistant, not independent human reviewers.",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "preservation_and_review_standard",
+      "status": "passed",
+      "reviewer": "ChatGPT legal research review",
+      "basis": "Reviewed actual objection, final charge conference and order; differentiated legal correctness, formulation/discretion, and prejudicial error standards. Preservation and harmlessness are argued, not predetermined. Review roles are performed by the same assistant, not independent human reviewers.",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "record_pinpoints",
+      "status": "passed",
+      "reviewer": "ChatGPT record continuity review",
+      "basis": "All 105 brief record reference rows checked against source-page quotes and actual brief page after rearrangement. 174 source mappings, 6 index pages, no duplicate or missing selected source pages. All brief citation occurrence offsets recomputed. Review roles are performed by the same assistant, not independent human reviewers.",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "legal_pinpoints_and_treatment",
+      "status": "passed",
+      "reviewer": "ChatGPT legal research review",
+      "basis": "12 verified authorities (five opinions and seven statutes/rules), 18 source snapshots including six treatment excerpts, 96 annotated occurrences and 27 document audits; actual briefs gate passed. Bounded treatment research through 2026-11-27; no comprehensive citator or blanket negative-treatment clearance. Review roles are performed by the same assistant, not independent human reviewers.",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "adversarial_balance",
+      "status": "passed",
+      "reviewer": "ChatGPT adversarial review",
+      "basis": "Read both principal briefs and reply. Opposing constructions of the governing standard, preservation and prejudice are presented with supporting record and legal citations; counterarguments remain available to the reviewing judges. Review roles are performed by the same assistant, not independent human reviewers.",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "no_predetermined_appellate_result",
+      "status": "passed",
+      "reviewer": "ChatGPT adversarial review",
+      "basis": "District verdict and judgment are fixed record facts. No preferred appellate winner, secret correct disposition, outcome probability, or panel vote prescribed. Review roles are performed by the same assistant, not independent human reviewers.",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "length_and_originality",
+      "status": "passed",
+      "reviewer": "ChatGPT record continuity review",
+      "basis": "27 original documents totaling 266 logical pages, independently authored content in prior batches, 174 excerpt pages and 6 index pages. Exact excerpt repetition is intentional; original document and brief gate checks passed. Review roles are performed by the same assistant, not independent human reviewers.",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "local_rule_compliance",
+      "status": "passed",
+      "reviewer": "ChatGPT procedural review",
+      "basis": "Reviewed Ninth Circuit FRAP and Circuit Rules June 1, 2026 edition, Rule 30-1.4–1.6 (https://cdn.ca9.uscourts.gov/datastore/uploads/frap-June%201%202026.pdf). Volume 1 includes appealed judgment, order, disputed instructions, conference and proposed instruction/objection; volume 2 groups trial material and exhibits, ending with notice and district docket; continuous citations and separate index. Reviewed FRAP 28, 31, 32 briefing structure and length. Simulation logical content pages omit physical PDF covers and actual ECF, font, corporate disclosure and filing certification checks; not certified as real-world filing compliant. Review roles are performed by the same assistant, not independent human reviewers.",
+      "checked_at": "2026-12-02"
+    }
   ],
+  "unresolved_blockers": [],
   "legal_uses": [
     {
       "id": "LU-1",
@@ -7894,7 +7977,7 @@
           {
             "id": "O18",
             "page": 9,
-            "offset": 748,
+            "offset": 746,
             "text": "Fed. R. Civ. P. 51(c), (d)(1)",
             "authority_id": "C51",
             "pin_id": "P1",
@@ -7921,7 +8004,7 @@
           {
             "id": "O21",
             "page": 11,
-            "offset": 857,
+            "offset": 856,
             "text": "Fed. R. Civ. P. 51(c), (d)(1)",
             "authority_id": "C51",
             "pin_id": "P1",
@@ -7966,7 +8049,7 @@
           {
             "id": "O26",
             "page": 13,
-            "offset": 742,
+            "offset": 740,
             "text": "Lambert v. Ackerley, 180 F.3d 997, 1007–08 (9th Cir. 1999) (en banc)",
             "authority_id": "LAMBERT",
             "pin_id": "P1",
@@ -7975,7 +8058,7 @@
           {
             "id": "O27",
             "page": 13,
-            "offset": 964,
+            "offset": 962,
             "text": "Kasten v. Saint-Gobain Performance Plastics Corp., 563 U.S. 1, 14 (2011)",
             "authority_id": "KASTEN",
             "pin_id": "P1",
@@ -7984,7 +8067,7 @@
           {
             "id": "O28",
             "page": 13,
-            "offset": 1386,
+            "offset": 1384,
             "text": "Rosenfield v. GlobalTranz Enters., Inc., 811 F.3d 282, 286–87 (9th Cir. 2015)",
             "authority_id": "ROSENFIELD",
             "pin_id": "P1",
@@ -8002,7 +8085,7 @@
           {
             "id": "O30",
             "page": 14,
-            "offset": 996,
+            "offset": 994,
             "text": "Kasten v. Saint-Gobain Performance Plastics Corp., 563 U.S. 1, 14 (2011)",
             "authority_id": "KASTEN",
             "pin_id": "P1",
@@ -8291,7 +8374,7 @@
           {
             "id": "O25",
             "page": 12,
-            "offset": 1411,
+            "offset": 1409,
             "text": "Gantt v. City of Los Angeles, 717 F.3d 702, 706–08 (9th Cir. 2013)",
             "authority_id": "GANTT",
             "pin_id": "P1",
@@ -8300,7 +8383,7 @@
           {
             "id": "O26",
             "page": 13,
-            "offset": 919,
+            "offset": 917,
             "text": "Kasten v. Saint-Gobain Performance Plastics Corp., 563 U.S. 1, 14 (2011)",
             "authority_id": "KASTEN",
             "pin_id": "P1",
@@ -8309,7 +8392,7 @@
           {
             "id": "O27",
             "page": 13,
-            "offset": 1297,
+            "offset": 1295,
             "text": "Gantt v. City of Los Angeles, 717 F.3d 702, 706–08 (9th Cir. 2013)",
             "authority_id": "GANTT",
             "pin_id": "P1",
@@ -8390,7 +8473,7 @@
           {
             "id": "O36",
             "page": 16,
-            "offset": 1084,
+            "offset": 1083,
             "text": "Kasten v. Saint-Gobain Performance Plastics Corp., 563 U.S. 1, 14 (2011)",
             "authority_id": "KASTEN",
             "pin_id": "P1",
@@ -8499,7 +8582,7 @@
           {
             "id": "O10",
             "page": 3,
-            "offset": 1032,
+            "offset": 1030,
             "text": "Gantt v. City of Los Angeles, 717 F.3d 702, 706–08 (9th Cir. 2013)",
             "authority_id": "GANTT",
             "pin_id": "P1",
@@ -8683,7 +8766,7 @@
     "findings": "Kasten majority adopts objective fair notice in content and context and leaves internal-recipient question open; Ninth en banc Lambert expressly includes internal complaints and withdraws 1998 panel. Need separately evaluate actual prejudice and both sides, and complete subsequent treatment before use. No assertion that all relevant authority cleared."
   },
   "production_progress": {
-    "status": "all_original_text_authored_pending_legal_audit",
+    "status": "semantic_review_complete_pending_official_review",
     "originals_authored": [
       "CA9-SUP-000003-CONF",
       "CA9-SUP-000003-ORDER",
@@ -8714,7 +8797,7 @@
       "CA9-SUP-000003-REPLY"
     ],
     "original_pages": 266,
-    "note": "All 27 originals and 180 excerpt/index pages authored, 12 reviewed legal authorities, 18 excerpt snapshots, 27 original citation audits. Lower order supplemented with legal reasoning and exact corresponding ER1 page updated before seal; no change to ruling, trial evidence or verdict. Briefs validation requested; seal pending.",
+    "note": "All originals authored and audited; official briefs gate passed. Pre-seal excerpt arrangement and citations revised, 12 semantic review checks completed, official review and seal requested; no final seal claimed until receipt.",
     "trial_draft": {
       "path": "factory/CA9-SUP-000003/v1/drafts/TRIAL-pages-001-032.md",
       "anchors_path": "factory/CA9-SUP-000003/v1/drafts/TRIAL-pages-001-032-anchors.json",
@@ -8747,8 +8830,8 @@
     },
     "excerpt_work": {
       "status": "assembled_complete",
-      "volume1_pages": 4,
-      "volume2_pages": 170,
+      "volume1_pages": 23,
+      "volume2_pages": 151,
       "index_pages": 6,
       "trial_preservation_page": 83,
       "instructions_page": 94,
@@ -8770,56 +8853,56 @@
           "pages": 3
         },
         {
-          "id": "CA9-SUP-000003-TRIAL",
-          "volume": 2,
-          "start": 5,
-          "end": 104,
-          "pages": 100
-        },
-        {
           "id": "CA9-SUP-000003-INSTR",
-          "volume": 2,
-          "start": 105,
-          "end": 112,
+          "volume": 1,
+          "start": 5,
+          "end": 12,
           "pages": 8
         },
         {
           "id": "CA9-SUP-000003-CONF",
-          "volume": 2,
-          "start": 113,
-          "end": 118,
-          "pages": 6
-        },
-        {
-          "id": "CA9-SUP-000003-VER",
-          "volume": 2,
-          "start": 119,
-          "end": 120,
-          "pages": 2
-        },
-        {
-          "id": "CA9-SUP-000003-PTO",
-          "volume": 2,
-          "start": 121,
-          "end": 126,
+          "volume": 1,
+          "start": 13,
+          "end": 18,
           "pages": 6
         },
         {
           "id": "CA9-SUP-000003-PROP",
-          "volume": 2,
-          "start": 127,
-          "end": 131,
+          "volume": 1,
+          "start": 19,
+          "end": 23,
           "pages": 5
+        },
+        {
+          "id": "CA9-SUP-000003-VER",
+          "volume": 2,
+          "start": 24,
+          "end": 25,
+          "pages": 2
+        },
+        {
+          "id": "CA9-SUP-000003-TRIAL",
+          "volume": 2,
+          "start": 26,
+          "end": 125,
+          "pages": 100
         },
         {
           "id": "CA9-SUP-000003-RESP",
           "volume": 2,
-          "start": 132,
-          "end": 136,
+          "start": 126,
+          "end": 130,
           "pages": 5
         },
         {
-          "id": "CA9-SUP-000003-MAIL",
+          "id": "CA9-SUP-000003-PTO",
+          "volume": 2,
+          "start": 131,
+          "end": 136,
+          "pages": 6
+        },
+        {
+          "id": "CA9-SUP-000003-POL",
           "volume": 2,
           "start": 137,
           "end": 141,
@@ -8833,53 +8916,53 @@
           "pages": 6
         },
         {
-          "id": "CA9-SUP-000003-STAFF",
+          "id": "CA9-SUP-000003-MAIL",
           "volume": 2,
           "start": 148,
-          "end": 154,
+          "end": 152,
+          "pages": 5
+        },
+        {
+          "id": "CA9-SUP-000003-STAFF",
+          "volume": 2,
+          "start": 153,
+          "end": 159,
           "pages": 7
         },
         {
           "id": "CA9-SUP-000003-HR",
           "volume": 2,
-          "start": 155,
-          "end": 160,
+          "start": 160,
+          "end": 165,
           "pages": 6
         },
         {
           "id": "CA9-SUP-000003-TEMP",
-          "volume": 2,
-          "start": 161,
-          "end": 164,
-          "pages": 4
-        },
-        {
-          "id": "CA9-SUP-000003-NOA",
-          "volume": 2,
-          "start": 165,
-          "end": 165,
-          "pages": 1
-        },
-        {
-          "id": "CA9-SUP-000003-TD",
           "volume": 2,
           "start": 166,
           "end": 169,
           "pages": 4
         },
         {
-          "id": "CA9-SUP-000003-POL",
+          "id": "CA9-SUP-000003-NOA",
           "volume": 2,
           "start": 170,
+          "end": 170,
+          "pages": 1
+        },
+        {
+          "id": "CA9-SUP-000003-TD",
+          "volume": 2,
+          "start": 171,
           "end": 174,
-          "pages": 5
+          "pages": 4
         }
       ],
-      "source_comparison": "All volume 2 page bodies exact after marker substitution; volume 1 built from judgment and order directly. No new evidence or omission within designated documents.",
+      "source_comparison": "All 174 previously verified page bodies preserved exactly, rearranged under Circuit Rule 30-1.4; all record references remapped and quote-checked; all citation occurrence offsets in briefs recalculated. Logical content pages only.",
       "duplicate_source_pages": []
     },
     "legal_review": {
-      "status": "citation_audit_complete_pending_official_validation",
+      "status": "semantic_review_complete_pending_official_review",
       "authorities": 12,
       "case_identity_verified": 5,
       "case_identity_job": "ec175220",
@@ -8887,7 +8970,7 @@
       "source_snapshots": 18,
       "limitations": "Bounded review of actual majority opinions and public web searches for direct history, negative treatment and later citations through 2026-11-27. CourtListener identity analysis verified all five case citations; full-text API temporarily throttled, retried. No comprehensive commercial citator or exhaustive coverage of every unpublished ruling. No materially contrary controlling authority identified in returned reviewed results; no claim of universal clearance.",
       "remaining": [
-        "Official briefs gate; full review checklist, record consistency, local rules and seal gates."
+        "Official review and seal gates"
       ],
       "audited_documents": 27,
       "citation_occurrences": 96,
@@ -8905,37 +8988,37 @@
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 4,
-      "cite": "2-ER-165",
+      "cite": "2-ER-170",
       "quote": "Dated August 10, 2026."
     },
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 4,
-      "cite": "2-ER-169",
+      "cite": "2-ER-174",
       "quote": "No motion altering, amending or seeking a new trial of the judgment is recorded through the notice date."
     },
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 5,
-      "cite": "2-ER-109",
+      "cite": "1-ER-9",
       "quote": "To qualify, a communication must expressly allege"
     },
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 5,
-      "cite": "2-ER-98",
+      "cite": "2-ER-119",
       "quote": "To qualify, a communication must expressly allege"
     },
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 5,
-      "cite": "2-ER-128",
+      "cite": "1-ER-20",
       "quote": "an express accusation that the employer acted unlawfully is not required"
     },
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 5,
-      "cite": "2-ER-117",
+      "cite": "1-ER-17",
       "quote": "We object to the added express allegation of illegality requirement, not to the fair-notice standard itself."
     },
     {
@@ -8947,109 +9030,109 @@
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 6,
-      "cite": "2-ER-122",
+      "cite": "2-ER-132",
       "quote": "The February 3 service ticket reflected four hours of work"
     },
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 6,
-      "cite": "2-ER-137",
-      "quote": "I want to make sure I am getting the overtime I am owed for the hours I actually work."
-    },
-    {
-      "document_id": "CA9-SUP-000003-OPEN",
-      "page": 7,
-      "cite": "2-ER-139",
-      "quote": "Received. The two-hour estimate may have been carried forward when the labor entry was approved."
-    },
-    {
-      "document_id": "CA9-SUP-000003-OPEN",
-      "page": 7,
-      "cite": "2-ER-146",
-      "quote": "Adjustment gross: $84.00."
-    },
-    {
-      "document_id": "CA9-SUP-000003-OPEN",
-      "page": 7,
       "cite": "2-ER-148",
-      "quote": "The number of incoming service orders is below the level assumed in the winter schedule."
+      "quote": "I want to make sure I am getting the overtime I am owed for the hours I actually work."
     },
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 7,
       "cite": "2-ER-150",
+      "quote": "Received. The two-hour estimate may have been carried forward when the labor entry was approved."
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 7,
+      "cite": "2-ER-146",
+      "quote": "Adjustment gross: $84.00."
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 7,
+      "cite": "2-ER-153",
+      "quote": "The number of incoming service orders is below the level assumed in the winter schedule."
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 7,
+      "cite": "2-ER-155",
       "quote": "Qualification field for M. Vardon: unverified."
     },
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 7,
-      "cite": "2-ER-151",
+      "cite": "2-ER-156",
       "quote": "She declined two optional Saturday assignments."
     },
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 7,
-      "cite": "2-ER-152",
+      "cite": "2-ER-157",
       "quote": "I propose eliminating Mira Vardon's regular technician position."
     },
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 8,
-      "cite": "2-ER-155",
+      "cite": "2-ER-160",
       "quote": "Before the reduction is implemented, please clarify the certification and coverage criteria."
     },
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 8,
-      "cite": "2-ER-156",
+      "cite": "2-ER-161",
       "quote": "I do not claim that Mira refused a required Saturday assignment."
     },
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 8,
-      "cite": "2-ER-157",
+      "cite": "2-ER-162",
       "quote": "No; entry remains unverified"
     },
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 8,
-      "cite": "2-ER-159",
+      "cite": "2-ER-164",
       "quote": "Your employment ends on March 15, 2024."
     },
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 8,
-      "cite": "2-ER-160",
+      "cite": "2-ER-165",
       "quote": "Immediate replacement hire: none."
     },
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 8,
-      "cite": "2-ER-161",
+      "cite": "2-ER-166",
       "quote": "A customer has requested an unexpected inspection order requiring extra diagnostic coverage over the next several shifts."
     },
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 8,
-      "cite": "2-ER-163",
+      "cite": "2-ER-168",
       "quote": "Status at April 26: assignment ended."
     },
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 9,
-      "cite": "2-ER-122",
+      "cite": "2-ER-132",
       "quote": "The February 3 service ticket reflected four hours of work"
     },
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 9,
-      "cite": "2-ER-128",
+      "cite": "1-ER-20",
       "quote": "an express accusation that the employer acted unlawfully is not required"
     },
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 9,
-      "cite": "2-ER-117",
+      "cite": "1-ER-17",
       "quote": "We object to the added express allegation of illegality requirement, not to the fair-notice standard itself."
     },
     {
@@ -9061,55 +9144,55 @@
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 9,
-      "cite": "2-ER-109",
+      "cite": "1-ER-9",
       "quote": "To qualify, a communication must expressly allege"
     },
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 9,
-      "cite": "2-ER-119",
+      "cite": "2-ER-24",
       "quote": "NO [X]"
     },
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 9,
-      "cite": "2-ER-120",
+      "cite": "2-ER-25",
       "quote": "The jury has answered Question 1 NO"
     },
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 11,
-      "cite": "2-ER-117",
+      "cite": "1-ER-17",
       "quote": "We object to the added express allegation of illegality requirement, not to the fair-notice standard itself."
     },
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 13,
-      "cite": "2-ER-109",
+      "cite": "1-ER-9",
       "quote": "To qualify, a communication must expressly allege"
     },
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 14,
-      "cite": "2-ER-109",
+      "cite": "1-ER-9",
       "quote": "To qualify, a communication must expressly allege"
     },
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 14,
-      "cite": "2-ER-128",
+      "cite": "1-ER-20",
       "quote": "an express accusation that the employer acted unlawfully is not required"
     },
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 15,
-      "cite": "2-ER-137",
+      "cite": "2-ER-148",
       "quote": "I want to make sure I am getting the overtime I am owed for the hours I actually work."
     },
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 15,
-      "cite": "2-ER-139",
+      "cite": "2-ER-150",
       "quote": "Received. The two-hour estimate may have been carried forward when the labor entry was approved."
     },
     {
@@ -9121,13 +9204,13 @@
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 16,
-      "cite": "2-ER-119",
+      "cite": "2-ER-24",
       "quote": "NO [X]"
     },
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 16,
-      "cite": "2-ER-120",
+      "cite": "2-ER-25",
       "quote": "The jury has answered Question 1 NO"
     },
     {
@@ -9139,43 +9222,43 @@
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 4,
-      "cite": "2-ER-165",
+      "cite": "2-ER-170",
       "quote": "Dated August 10, 2026."
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 4,
-      "cite": "2-ER-169",
+      "cite": "2-ER-174",
       "quote": "No motion altering, amending or seeking a new trial of the judgment is recorded through the notice date."
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 5,
-      "cite": "2-ER-122",
+      "cite": "2-ER-132",
       "quote": "The February 3 service ticket reflected four hours of work"
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 5,
-      "cite": "2-ER-172",
+      "cite": "2-ER-139",
       "quote": "No particular complaint form is required for a payroll correction."
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 5,
-      "cite": "2-ER-137",
+      "cite": "2-ER-148",
       "quote": "I want to make sure I am getting the overtime I am owed for the hours I actually work."
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 6,
-      "cite": "2-ER-138",
+      "cite": "2-ER-149",
       "quote": "Please send the service ticket number."
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 6,
-      "cite": "2-ER-139",
+      "cite": "2-ER-150",
       "quote": "Received. The two-hour estimate may have been carried forward when the labor entry was approved."
     },
     {
@@ -9187,133 +9270,133 @@
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 6,
-      "cite": "2-ER-22",
+      "cite": "2-ER-43",
       "quote": "With the amount for that week, yes."
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 6,
-      "cite": "2-ER-31",
+      "cite": "2-ER-52",
       "quote": "Yes. She believed she had worked those hours and wanted the entry corrected."
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 6,
-      "cite": "2-ER-33",
+      "cite": "2-ER-54",
       "quote": "Was the correction of a labor entry a matter HR routinely handled?"
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 6,
-      "cite": "2-ER-57",
+      "cite": "2-ER-78",
       "quote": "Did you understand that she was requesting overtime pay for those hours?"
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 7,
-      "cite": "2-ER-148",
+      "cite": "2-ER-153",
       "quote": "The number of incoming service orders is below the level assumed in the winter schedule."
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 7,
-      "cite": "2-ER-150",
+      "cite": "2-ER-155",
       "quote": "Qualification field for M. Vardon: unverified."
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 7,
-      "cite": "2-ER-151",
+      "cite": "2-ER-156",
       "quote": "She declined two optional Saturday assignments."
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 7,
-      "cite": "2-ER-152",
+      "cite": "2-ER-157",
       "quote": "I propose eliminating Mira Vardon's regular technician position."
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 7,
-      "cite": "2-ER-64",
+      "cite": "2-ER-85",
       "quote": "I considered flexible coverage and the certification comparison supplied by Planning."
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 8,
-      "cite": "2-ER-155",
+      "cite": "2-ER-160",
       "quote": "Before the reduction is implemented, please clarify the certification and coverage criteria."
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 8,
-      "cite": "2-ER-156",
+      "cite": "2-ER-161",
       "quote": "I do not claim that Mira refused a required Saturday assignment."
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 8,
-      "cite": "2-ER-157",
+      "cite": "2-ER-162",
       "quote": "No; entry remains unverified"
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 8,
-      "cite": "2-ER-159",
+      "cite": "2-ER-164",
       "quote": "Your employment ends on March 15, 2024."
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 8,
-      "cite": "2-ER-160",
+      "cite": "2-ER-165",
       "quote": "Immediate replacement hire: none."
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 8,
-      "cite": "2-ER-161",
+      "cite": "2-ER-166",
       "quote": "A customer has requested an unexpected inspection order requiring extra diagnostic coverage over the next several shifts."
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 8,
-      "cite": "2-ER-163",
+      "cite": "2-ER-168",
       "quote": "Status at April 26: assignment ended."
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 8,
-      "cite": "2-ER-66",
+      "cite": "2-ER-87",
       "quote": "No. The decision was about coverage and staffing."
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 9,
-      "cite": "2-ER-109",
+      "cite": "1-ER-9",
       "quote": "To qualify, a communication must expressly allege"
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 9,
-      "cite": "2-ER-112",
+      "cite": "1-ER-12",
       "quote": "If you answer Question 1 no, stop; do not answer Questions 2, 3 or 4."
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 9,
-      "cite": "2-ER-128",
+      "cite": "1-ER-20",
       "quote": "an express accusation that the employer acted unlawfully is not required"
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 9,
-      "cite": "2-ER-133",
+      "cite": "2-ER-127",
       "quote": "To qualify, a communication must expressly allege"
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 9,
-      "cite": "2-ER-117",
+      "cite": "1-ER-17",
       "quote": "We object to the added express allegation of illegality requirement, not to the fair-notice standard itself."
     },
     {
@@ -9325,31 +9408,31 @@
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 9,
-      "cite": "2-ER-91",
+      "cite": "2-ER-112",
       "quote": "An employee can report a payroll discrepancy without alleging that the employer has violated the wage law."
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 9,
-      "cite": "2-ER-93",
+      "cite": "2-ER-114",
       "quote": "The defendant's argument depends on treating the correction process as if it excludes an assertion of overtime rights."
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 9,
-      "cite": "2-ER-119",
+      "cite": "2-ER-24",
       "quote": "NO [X]"
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 9,
-      "cite": "2-ER-120",
+      "cite": "2-ER-25",
       "quote": "The jury has answered Question 1 NO"
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 11,
-      "cite": "2-ER-117",
+      "cite": "1-ER-17",
       "quote": "We object to the added express allegation of illegality requirement, not to the fair-notice standard itself."
     },
     {
@@ -9361,43 +9444,43 @@
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 12,
-      "cite": "2-ER-109",
+      "cite": "1-ER-9",
       "quote": "To qualify, a communication must expressly allege"
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 13,
-      "cite": "2-ER-109",
+      "cite": "1-ER-9",
       "quote": "To qualify, a communication must expressly allege"
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 15,
-      "cite": "2-ER-137",
+      "cite": "2-ER-148",
       "quote": "I want to make sure I am getting the overtime I am owed for the hours I actually work."
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 15,
-      "cite": "2-ER-31",
+      "cite": "2-ER-52",
       "quote": "Yes. She believed she had worked those hours and wanted the entry corrected."
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 15,
-      "cite": "2-ER-57",
+      "cite": "2-ER-78",
       "quote": "Did you understand that she was requesting overtime pay for those hours?"
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 15,
-      "cite": "2-ER-138",
+      "cite": "2-ER-149",
       "quote": "Please send the service ticket number."
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 15,
-      "cite": "2-ER-139",
+      "cite": "2-ER-150",
       "quote": "Received. The two-hour estimate may have been carried forward when the labor entry was approved."
     },
     {
@@ -9409,49 +9492,49 @@
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 15,
-      "cite": "2-ER-172",
+      "cite": "2-ER-139",
       "quote": "No particular complaint form is required for a payroll correction."
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 15,
-      "cite": "2-ER-22",
+      "cite": "2-ER-43",
       "quote": "With the amount for that week, yes."
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 16,
-      "cite": "2-ER-109",
+      "cite": "1-ER-9",
       "quote": "To qualify, a communication must expressly allege"
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 16,
-      "cite": "2-ER-93",
+      "cite": "2-ER-114",
       "quote": "The defendant's argument depends on treating the correction process as if it excludes an assertion of overtime rights."
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 16,
-      "cite": "2-ER-119",
+      "cite": "2-ER-24",
       "quote": "NO [X]"
     },
     {
       "document_id": "CA9-SUP-000003-ANSWER",
       "page": 16,
-      "cite": "2-ER-120",
+      "cite": "2-ER-25",
       "quote": "The jury has answered Question 1 NO"
     },
     {
       "document_id": "CA9-SUP-000003-REPLY",
       "page": 3,
-      "cite": "2-ER-109",
+      "cite": "1-ER-9",
       "quote": "To qualify, a communication must expressly allege"
     },
     {
       "document_id": "CA9-SUP-000003-REPLY",
       "page": 3,
-      "cite": "2-ER-117",
+      "cite": "1-ER-17",
       "quote": "We object to the added express allegation of illegality requirement, not to the fair-notice standard itself."
     },
     {
@@ -9463,25 +9546,25 @@
     {
       "document_id": "CA9-SUP-000003-REPLY",
       "page": 4,
-      "cite": "2-ER-137",
+      "cite": "2-ER-148",
       "quote": "I want to make sure I am getting the overtime I am owed for the hours I actually work."
     },
     {
       "document_id": "CA9-SUP-000003-REPLY",
       "page": 4,
-      "cite": "2-ER-128",
+      "cite": "1-ER-20",
       "quote": "an express accusation that the employer acted unlawfully is not required"
     },
     {
       "document_id": "CA9-SUP-000003-REPLY",
       "page": 5,
-      "cite": "2-ER-138",
+      "cite": "2-ER-149",
       "quote": "Please send the service ticket number."
     },
     {
       "document_id": "CA9-SUP-000003-REPLY",
       "page": 5,
-      "cite": "2-ER-139",
+      "cite": "2-ER-150",
       "quote": "Received. The two-hour estimate may have been carried forward when the labor entry was approved."
     },
     {
@@ -9493,37 +9576,37 @@
     {
       "document_id": "CA9-SUP-000003-REPLY",
       "page": 5,
-      "cite": "2-ER-31",
+      "cite": "2-ER-52",
       "quote": "Yes. She believed she had worked those hours and wanted the entry corrected."
     },
     {
       "document_id": "CA9-SUP-000003-REPLY",
       "page": 5,
-      "cite": "2-ER-57",
+      "cite": "2-ER-78",
       "quote": "Did you understand that she was requesting overtime pay for those hours?"
     },
     {
       "document_id": "CA9-SUP-000003-REPLY",
       "page": 6,
-      "cite": "2-ER-91",
+      "cite": "2-ER-112",
       "quote": "An employee can report a payroll discrepancy without alleging that the employer has violated the wage law."
     },
     {
       "document_id": "CA9-SUP-000003-REPLY",
       "page": 6,
-      "cite": "2-ER-93",
+      "cite": "2-ER-114",
       "quote": "The defendant's argument depends on treating the correction process as if it excludes an assertion of overtime rights."
     },
     {
       "document_id": "CA9-SUP-000003-REPLY",
       "page": 6,
-      "cite": "2-ER-119",
+      "cite": "2-ER-24",
       "quote": "NO [X]"
     },
     {
       "document_id": "CA9-SUP-000003-REPLY",
       "page": 6,
-      "cite": "2-ER-120",
+      "cite": "2-ER-25",
       "quote": "The jury has answered Question 1 NO"
     }
   ]

@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "request_id": "SUPREQ-20261202-319",
+  "action": "seal",
+  "job_id": "CA9-SUP-000003",
+  "expected_status": "reviewed",
+  "stage": "review",
+  "note": "Seal only after successful official final review."
+}

@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "request_id": "SUPREQ-20261202-318",
+  "action": "advance",
+  "job_id": "CA9-SUP-000003",
+  "expected_status": "working",
+  "stage": "review",
+  "note": "Final semantic review and local-rule excerpt rearrangement; all remapped record and authority citations checked."
+}
