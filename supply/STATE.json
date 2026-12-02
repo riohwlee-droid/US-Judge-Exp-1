@@ -349,6 +349,11 @@
           "action": "progress",
           "note": "Authored six-page separate Rule 103 offer-of-proof transcript and four-page definitive evidentiary order (10 logical pages). Matched exact preservation and ruling anchors; identified selected source passages, foundation examination, proposed instruction, distinct Rule 407 purposes and independent Rule 403 analysis. Proffer Exhibit 6 retained but excluded from jury evidence. Seventeen originals / 98 pages; full trial transcript and record gate pending.",
           "revision": 104
+        },
+        {
+          "action": "progress",
+          "note": "Authored six-page final jury instructions, two-page returned special verdict, one-page separate final judgment and one-page notice of appeal (10 logical pages). Verified sequential verdict logic, agreed charge, unanswered questions distinguished from findings, and July 24 to August 12 filing interval (19 days). Twenty-one originals / 108 pages; full trial transcript, dockets, appellate materials and record gate pending.",
+          "revision": 104
         }
       ]
     }
@@ -745,6 +750,14 @@
     "SUPREQ-20261203-327": {
       "request_id": "SUPREQ-20261203-327",
       "request_sha256": "85fcd7ac5c2193de17f4e6f36e21b19345556351461c08afcd5403f897346d57",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000004",
+      "job_status": "working",
+      "stage_index": 1
+    },
+    "SUPREQ-20261203-328": {
+      "request_id": "SUPREQ-20261203-328",
+      "request_sha256": "7c75974cea7525d11d4e579e2f8b280bf79b24738dcd0241362ff62a967285e6",
       "status": "accepted",
       "job_id": "CA9-SUP-000004",
       "job_status": "working",
