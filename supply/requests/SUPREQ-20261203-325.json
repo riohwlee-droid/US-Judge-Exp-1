@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "request_id": "SUPREQ-20261203-325",
+  "action": "progress",
+  "job_id": "CA9-SUP-000004",
+  "expected_status": "working",
+  "note": "Authored two 14-page discovery deposition transcripts (28 pages total), with 16 source assertion anchors and two provenance records. Distinguish direct observations, document-based testimony and uncertainty; neither transcript treated as admitted wholesale. Twelve originals / 75 pages; record gate pending."
+}
