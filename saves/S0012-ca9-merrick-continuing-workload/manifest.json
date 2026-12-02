@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "S0012-ca9-merrick-continuing-workload",
+  "parent": "S0011-ca9-merrick-workload-consult",
+  "parent_manifest_sha256": "1d30593f3d0f88f2cdb94ee283093e0080ccbad18d648ac7abd2f67f4e2d93c9",
+  "base_revision": 90,
+  "revision": 92,
+  "state_path": "saves/S0012-ca9-merrick-continuing-workload/state.json",
+  "events_path": "saves/S0012-ca9-merrick-continuing-workload/events.json",
+  "state_digest": "cd68e46e76e23dc507e76759c208aa3ce36a0a8d50f94b26138bc736e6096874",
+  "events_digest": "8a0ad0a40634144fc72155a43cb74511bfa397f9ac0ef4acdefa79beadd24668"
+}

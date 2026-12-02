@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checkpoint": "S0011-ca9-merrick-workload-consult",
-  "revision": 90,
-  "manifest_sha256": "1d30593f3d0f88f2cdb94ee283093e0080ccbad18d648ac7abd2f67f4e2d93c9"
+  "checkpoint": "S0012-ca9-merrick-continuing-workload",
+  "revision": 92,
+  "manifest_sha256": "a60e7b78482fa5dab4d4a9c7c5797f238cc48af836a52e95e97c3710d0f6f516"
 }

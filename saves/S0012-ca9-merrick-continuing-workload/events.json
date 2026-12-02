@@ -1,0 +1,34 @@
+[
+  {
+    "id": "EV-20261207-CA9-CONTINUING-WORKLOAD-DOC",
+    "type": "document.register",
+    "payload": {
+      "document": {
+        "id": "CA9-26-001-MERRICK-CONTINUING-WORKLOAD-01",
+        "case_id": "CA9-26-001",
+        "title": "Merrick–Whitmore continuing assignment consultation",
+        "kind": "correspondence",
+        "path": "records/CA9-26-001/chambers/MERRICK-CONTINUING-WORKLOAD-01-v1.md",
+        "sha256": "161a928297ff1bec824c661c6e7bc9c3ac491c2fa8e37c028494e979d324363c",
+        "pages": 1,
+        "page_system": "stable_logical_pages",
+        "access": "judge",
+        "status": "internal",
+        "filed_at": "2026-12-07T17:00:00-08:00",
+        "supersedes": null,
+        "citations": []
+      }
+    }
+  },
+  {
+    "id": "EV-20261207-CA9-CONTINUING-WORKLOAD-LOG",
+    "type": "ca9.interaction",
+    "payload": {
+      "actor_id": "J-CA9-PLAYER",
+      "other_id": "J-CA9-28",
+      "document_id": "CA9-26-001-MERRICK-CONTINUING-WORKLOAD-01",
+      "category": "correspondence",
+      "summary": "Whitmore expressed a continuing preference for ordinary case assignments across future sittings. Merrick supported communicating availability to the Clerk's Office subject to normal review, random assignment and workload; no clerk communication, assignment or calendar change made."
+    }
+  }
+]

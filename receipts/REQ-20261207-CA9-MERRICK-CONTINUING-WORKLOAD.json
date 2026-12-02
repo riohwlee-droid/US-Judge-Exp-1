@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "request_id": "REQ-20261207-CA9-MERRICK-CONTINUING-WORKLOAD",
+  "request_sha256": "f088d7280692fa486015a1e482651f8b7800d7b870381ac6d0cd025e7b102b7a",
+  "status": "accepted",
+  "checkpoint": "S0012-ca9-merrick-continuing-workload",
+  "revision": 92
+}
