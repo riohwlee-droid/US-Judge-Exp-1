@@ -1488,7 +1488,47 @@
       "entry_text": "7. 2026-11-20 — Appellant reply brief. Record ID CA9-SUP-000003-REPLY."
     }
   ],
-  "assertions": [],
+  "assertions": [
+    {
+      "id": "A001",
+      "document_id": "CA9-SUP-000003-VER",
+      "page": 2,
+      "quote": "The jury has answered Question 1 NO and, in accordance with the instructions, has not answered Questions 2–4.",
+      "fact_id": "F24",
+      "speaker_id": "Y",
+      "asserted_value": "defense verdict on retaliation claim",
+      "unit": "verdict",
+      "mode": "canonical",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A002",
+      "document_id": "CA9-SUP-000003-JUD",
+      "page": 1,
+      "quote": "FINAL JUDGMENT — JULY 17, 2026",
+      "fact_id": "F25",
+      "speaker_id": "J",
+      "asserted_value": "2026-07-17",
+      "unit": "date",
+      "mode": "canonical",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A003",
+      "document_id": "CA9-SUP-000003-NOA",
+      "page": 1,
+      "quote": "Dated August 10, 2026.",
+      "fact_id": "F26",
+      "speaker_id": "PC",
+      "asserted_value": "2026-08-10",
+      "unit": "date",
+      "mode": "canonical",
+      "dispute_basis": "",
+      "record_cites": []
+    }
+  ],
   "evidence": [],
   "excerpts": [],
   "authorities": [],
@@ -1561,5 +1601,17 @@
       "https://www.courtlistener.com/opinion/7077905/lambert-v-ackerley/"
     ],
     "findings": "Kasten majority adopts objective fair notice in content and context and leaves internal-recipient question open; Ninth en banc Lambert expressly includes internal complaints and withdraws 1998 panel. Need separately evaluate actual prejudice and both sides, and complete subsequent treatment before use. No assertion that all relevant authority cleared."
+  },
+  "production_progress": {
+    "status": "partial_originals",
+    "originals_authored": [
+      "CA9-SUP-000003-CONF",
+      "CA9-SUP-000003-ORDER",
+      "CA9-SUP-000003-VER",
+      "CA9-SUP-000003-JUD",
+      "CA9-SUP-000003-NOA"
+    ],
+    "original_pages": 13,
+    "note": "Five original procedural documents authored. Charge-conference transcript and order support exact preservation/ruling anchors. No formal record validation or seal yet; later substantive authorities, charge, transcripts, exhibits, docket, briefs and all audits remain incomplete."
   }
 }
