@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "request_id": "REQ-20261202-CA9-CRIMINAL-CLERK-TASKS",
+  "base_checkpoint": "S0007-ca9-additional-calendar",
+  "base_revision": 75,
+  "checkpoint": "S0008-ca9-criminal-clerk-tasks",
+  "events": [
+    {
+      "id": "EV-20261202-CA9-CRIMINAL-TASK-ELENA",
+      "type": "task.assign",
+      "payload": {
+        "task_id": "TASK-CA9-SUP-000001-ELENA-01",
+        "case_id": "CA9-SUP-000001",
+        "assignee_id": "CH-J-CA9-PLAYER-LC1",
+        "assigning_judge_id": "J-CA9-PLAYER",
+        "task_kind": "bench_memo",
+        "due_at": "2026-12-11T17:00:00-08:00",
+        "instructions": "Prepare a confidential English-language neutral bench memorandum on the criminal appeal CA9-SUP-000001. Address jurisdiction and preserved sufficiency challenge, appellate standard of review, Rule 29 motions and order, scope of the single charged April 7 statement under 18 USC 1001(a)(2), proof of falsity, knowledge/willfulness, materiality and the surrounding interview context. Analyze both sides' arguments, competing reasonable inferences under the applicable standard, possible dispositions including remedy if insufficiency is established, and proposed oral argument questions. Incorporate Ivy's record review and Tessa's legal research when actually completed; note disagreements and gaps, including uncertainty about current custody without inferring actual surrender or release status. Use actual record pinpoints, verified research packet and legal cutoff per LEGAL_RESEARCH.md. No new evidence, judicial vote, or predetermined outcome. Preserve existing civil bench memo due December 7."
+      }
+    },
+    {
+      "id": "EV-20261202-CA9-CRIMINAL-TASK-IVY",
+      "type": "task.assign",
+      "payload": {
+        "task_id": "TASK-CA9-SUP-000001-IVY-01",
+        "case_id": "CA9-SUP-000001",
+        "assignee_id": "CH-J-CA9-PLAYER-LC2",
+        "assigning_judge_id": "J-CA9-PLAYER",
+        "task_kind": "record_check",
+        "due_at": "2026-12-07T17:00:00-08:00",
+        "instructions": "Prepare a confidential English trial-record verification report for CA9-SUP-000001. Compare indexed excerpts to lower originals; examine the 95-page trial transcript, indictment, joint stipulations, exhibits, entire recorded interview and surrounding exchange, witness testimony, jury instructions, verdict, Rule 29 motions/order, judgment and sentencing record. Verify material brief record references with precise logical page and ER pinpoints; separate stipulated facts, testimony, inferences and disputed interpretation. Check the charged statement and preservation against record, distinguish actual sentence from unknown custody/surrender status. Identify any missing records or citation mismatches; no independent factual investigation or credibility finding. Supply completed report to Elena within Whitmore chambers only."
+      }
+    },
+    {
+      "id": "EV-20261202-CA9-CRIMINAL-TASK-TESSA",
+      "type": "task.assign",
+      "payload": {
+        "task_id": "TASK-CA9-SUP-000001-TESSA-01",
+        "case_id": "CA9-SUP-000001",
+        "assignee_id": "CH-J-CA9-PLAYER-LC3",
+        "assigning_judge_id": "J-CA9-PLAYER",
+        "task_kind": "research",
+        "due_at": "2026-12-09T17:00:00-08:00",
+        "instructions": "Prepare a confidential English criminal law research memorandum on CA9-SUP-000001. Research 18 USC 1001(a)(2), charged false statement in context, falsity, ambiguity, knowledge and willfulness, materiality, preserved Rule 29 sufficiency review and available appellate remedies. Verify cited and material additional contrary or distinguishing Supreme Court and Ninth Circuit authorities, proposition-specific binding force, actual source texts and pinpoints, subsequent treatment up to campaign cutoff 2026-11-27, under LEGAL_RESEARCH.md including CourtListener and official sources; attach verified research packet and disclose limitations. No independent merits decision or unsupported authorities. Complete existing civil research due December 3 first; furnish completed criminal research to Elena within chambers only."
+      }
+    }
+  ]
+}
