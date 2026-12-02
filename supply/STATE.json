@@ -257,6 +257,11 @@
           "action": "advance",
           "note": "Lower record gate accepted; request official validation of 174 mapped excerpt pages, index and appellate docket.",
           "revision": 104
+        },
+        {
+          "action": "progress",
+          "note": "Authored 18-page opening brief and verified visible record references against the completed excerpts; 25 authored originals/240 pages. Conventional case and rule citations entered subject to final source/treatment audits and annotations. Answer and reply still pending; no legal validation or seal claimed.",
+          "revision": 104
         }
       ]
     },
@@ -563,6 +568,14 @@
     "SUPREQ-20261202-313": {
       "request_id": "SUPREQ-20261202-313",
       "request_sha256": "e4b3f339dd4af15fa61f1ff3f123f9f1a65f5543b7a85a0160c39e0583bbfcb8",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000003",
+      "job_status": "working",
+      "stage_index": 3
+    },
+    "SUPREQ-20261202-314": {
+      "request_id": "SUPREQ-20261202-314",
+      "request_sha256": "7a6d905cd9e8b76203ae0ca7d8fdbc9cd04a51511f956733f078157ec8578087",
       "status": "accepted",
       "job_id": "CA9-SUP-000003",
       "job_status": "working",
