@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "request_id": "SUPREQ-20261202-302",
+  "action": "advance",
+  "job_id": "CA9-SUP-000003",
+  "expected_status": "working",
+  "stage": "world",
+  "note": "Validate authored canonical actors, chronology, facts and access separation; no completed procedure or seal claimed."
+}

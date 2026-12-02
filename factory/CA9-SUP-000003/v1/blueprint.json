@@ -1,0 +1,793 @@
+{
+  "schema_version": 1,
+  "case_id": "CA9-SUP-000003",
+  "version": "v1",
+  "purpose": "production",
+  "fictional": true,
+  "court_id": "CA9",
+  "track": "civil_trial",
+  "appeal_shape": "single_represented_appeal",
+  "title": "Mira L. Vardon v. Sonoran Relay Systems, Inc.",
+  "origin_district": "AZ",
+  "calendar_location": "Phoenix",
+  "jurisdiction_basis": "28 U.S.C. §§ 1331 and 1291; federal statutory employment claim, final district court judgment following civil jury trial; precise statutory jurisdiction and timeliness review required before procedure validation.",
+  "legal_cutoff": "2026-11-27",
+  "record_as_of": "2026-11-27T10:00:00-07:00",
+  "actors": [
+    {
+      "id": "P",
+      "name": "Mira L. Vardon",
+      "role": "plaintiff",
+      "fictional": true
+    },
+    {
+      "id": "D",
+      "name": "Sonoran Relay Systems, Inc.",
+      "role": "defendant corporation",
+      "fictional": true
+    },
+    {
+      "id": "PC",
+      "name": "Clara J. Bexley",
+      "role": "plaintiff counsel",
+      "fictional": true
+    },
+    {
+      "id": "DC",
+      "name": "Nolan F. Ives",
+      "role": "defense counsel",
+      "fictional": true
+    },
+    {
+      "id": "J",
+      "name": "Hon. Selene R. Aldwyn",
+      "role": "district judge",
+      "fictional": true
+    },
+    {
+      "id": "K",
+      "name": "Jonas E. Venn",
+      "role": "district deputy clerk",
+      "fictional": true
+    },
+    {
+      "id": "AC",
+      "name": "Talia N. Cress",
+      "role": "appellate deputy clerk",
+      "fictional": true
+    },
+    {
+      "id": "W1",
+      "name": "Gareth N. Vale",
+      "role": "operations manager",
+      "fictional": true
+    },
+    {
+      "id": "W2",
+      "name": "Rowan E. Mercer",
+      "role": "human resources analyst",
+      "fictional": true
+    },
+    {
+      "id": "W3",
+      "name": "Nadia T. Finch",
+      "role": "shift supervisor",
+      "fictional": true
+    },
+    {
+      "id": "W4",
+      "name": "Celia M. Arden",
+      "role": "former technician",
+      "fictional": true
+    },
+    {
+      "id": "W5",
+      "name": "Hugo P. Wren",
+      "role": "records custodian",
+      "fictional": true
+    },
+    {
+      "id": "R",
+      "name": "Maris F. Kett",
+      "role": "court reporter",
+      "fictional": true
+    },
+    {
+      "id": "Y",
+      "name": "Jury in Vardon civil action",
+      "role": "jury",
+      "fictional": true
+    },
+    {
+      "id": "W6",
+      "name": "Ada J. Brier",
+      "role": "maintenance planner",
+      "fictional": true
+    }
+  ],
+  "timeline": [
+    {
+      "id": "T01",
+      "at": "2023-01-09T09:00:00-07:00",
+      "description": "Vardon begins employment at defendant's fictional Phoenix equipment-service facility as hourly diagnostic technician.",
+      "actor_ids": [
+        "P",
+        "D",
+        "W1",
+        "W2"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T02",
+      "at": "2024-01-08T09:00:00-07:00",
+      "description": "Operations issues winter dispatch roster with a regular five-day eight-hour schedule and voluntary Saturday callout roster; supervisor retains discretion to schedule required callouts.",
+      "actor_ids": [
+        "D",
+        "W1",
+        "W3",
+        "P",
+        "W4",
+        "W6"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T03",
+      "at": "2024-02-03T09:00:00-07:00",
+      "description": "Technician attends Saturday callout and remains at facility 4 hours; service ticket documents work, payroll records reflect 2 hours.",
+      "actor_ids": [
+        "P",
+        "W3",
+        "W5",
+        "D"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T04",
+      "at": "2024-02-12T09:00:00-07:00",
+      "description": "Vardon sends written inquiry to HR describing unpaid time and asking for overtime correction; analyst acknowledges receipt and routes it to manager.",
+      "actor_ids": [
+        "P",
+        "W2",
+        "W1"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T05",
+      "at": "2024-02-16T09:00:00-07:00",
+      "description": "Payroll adjustment adds missing two hours at overtime rate; HR responds without admission of broader deficiency.",
+      "actor_ids": [
+        "W2",
+        "P",
+        "D"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T06",
+      "at": "2024-02-20T09:00:00-07:00",
+      "description": "Manager discusses declining service volume with planner and requests comparison of technician staffing and skill coverage. No individual termination decision at this meeting.",
+      "actor_ids": [
+        "W1",
+        "W6",
+        "D"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T07",
+      "at": "2024-03-01T09:00:00-07:00",
+      "description": "Manager receives planner spreadsheet comparing work-order volume, certifications and availability; one certification field for Vardon is left unverified.",
+      "actor_ids": [
+        "W1",
+        "W6",
+        "D"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T08",
+      "at": "2024-03-04T09:00:00-07:00",
+      "description": "Supervisor tells manager Vardon can perform relevant diagnostics but has declined two optional Saturday assignments; supervisor distinguishes voluntary from compulsory callouts.",
+      "actor_ids": [
+        "W3",
+        "W1",
+        "D"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T09",
+      "at": "2024-03-07T09:00:00-07:00",
+      "description": "Manager sends HR draft recommendation to eliminate Vardon's position, citing reduced volume, flexible coverage and certification spreadsheet.",
+      "actor_ids": [
+        "W1",
+        "W2",
+        "D"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T10",
+      "at": "2024-03-11T09:00:00-07:00",
+      "description": "HR requests clarification of certification and coverage criteria; manager supplies incomplete updated comparison and distinguishes voluntary callouts from mandatory coverage.",
+      "actor_ids": [
+        "W1",
+        "W2",
+        "W6",
+        "D"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T11",
+      "at": "2024-03-15T09:00:00-07:00",
+      "description": "Vardon receives notice of position elimination; employment ends that day. No replacement hired immediately.",
+      "actor_ids": [
+        "P",
+        "D",
+        "W1",
+        "W2"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T12",
+      "at": "2024-04-22T09:00:00-07:00",
+      "description": "Defendant uses temporary agency worker for several shifts to address an unexpected service order; parties later dispute relevance to claimed reduction.",
+      "actor_ids": [
+        "D",
+        "W1",
+        "W6",
+        "W5"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T13",
+      "at": "2024-07-12T09:00:00-07:00",
+      "description": "Vardon commences represented federal civil retaliation action. Defendant denies retaliatory motive. No standalone wage claim pursued because adjustment was made.",
+      "actor_ids": [
+        "P",
+        "PC",
+        "D",
+        "DC",
+        "K"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T14",
+      "at": "2024-08-09T09:00:00-07:00",
+      "description": "Defendant files answer admitting employment, complaint receipt, and termination; disputes causation and damages.",
+      "actor_ids": [
+        "D",
+        "DC",
+        "P",
+        "PC",
+        "K"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T15",
+      "at": "2026-07-13T09:00:00-07:00",
+      "description": "Civil jury trial opens; parties present testimony and admitted exhibits on complaint knowledge, staffing reduction and disputed comparative criteria.",
+      "actor_ids": [
+        "P",
+        "PC",
+        "D",
+        "DC",
+        "J",
+        "Y",
+        "W1",
+        "W2",
+        "W3",
+        "W4",
+        "W5",
+        "W6",
+        "R"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T16",
+      "at": "2026-07-16T09:00:00-07:00",
+      "description": "Trial concludes; defense verdict entered after jury answers special interrogatories on the claim. Preservation and legal review of instructions and motions remains to be documented in actual procedural stage.",
+      "actor_ids": [
+        "P",
+        "PC",
+        "D",
+        "DC",
+        "J",
+        "Y",
+        "R"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T17",
+      "at": "2026-07-17T09:00:00-07:00",
+      "description": "Separate final judgment entered for defendant on sole claim.",
+      "actor_ids": [
+        "J",
+        "K",
+        "P",
+        "D",
+        "PC",
+        "DC"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T18",
+      "at": "2026-08-10T09:00:00-07:00",
+      "description": "Plaintiff files notice of appeal; ordinary deadline and preservation to be verified with complete docket.",
+      "actor_ids": [
+        "P",
+        "PC",
+        "K",
+        "D",
+        "DC"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T19",
+      "at": "2026-09-30T09:00:00-07:00",
+      "description": "Appellant files opening brief and excerpts after briefing order.",
+      "actor_ids": [
+        "P",
+        "PC",
+        "AC",
+        "D",
+        "DC"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T20",
+      "at": "2026-10-30T09:00:00-07:00",
+      "description": "Appellee files answering brief.",
+      "actor_ids": [
+        "D",
+        "DC",
+        "AC",
+        "P",
+        "PC"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T21",
+      "at": "2026-11-20T09:00:00-07:00",
+      "description": "Appellant files reply brief; represented appeal fully briefed.",
+      "actor_ids": [
+        "P",
+        "PC",
+        "AC",
+        "D",
+        "DC"
+      ],
+      "time_precision": "date_only"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "subject_id": "P",
+      "event_id": "T01",
+      "field": "job",
+      "value": "diagnostic technician",
+      "unit": "job title",
+      "known_by": [
+        "P",
+        "D",
+        "W1",
+        "W2"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F02",
+      "subject_id": "P",
+      "event_id": "T01",
+      "field": "hourly wage",
+      "value": "28.00",
+      "unit": "USD/hour",
+      "known_by": [
+        "P",
+        "D",
+        "W2"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F03",
+      "subject_id": "D",
+      "event_id": "T02",
+      "field": "regular weekly scheduled hours",
+      "value": "40",
+      "unit": "hours/week",
+      "known_by": [
+        "P",
+        "D",
+        "W1",
+        "W3",
+        "W4",
+        "W6"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F04",
+      "subject_id": "D",
+      "event_id": "T02",
+      "field": "Saturday assignment practice",
+      "value": "volunteer first; supervisor may assign required coverage",
+      "unit": "policy",
+      "known_by": [
+        "P",
+        "D",
+        "W1",
+        "W3",
+        "W4",
+        "W6"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F05",
+      "subject_id": "P",
+      "event_id": "T03",
+      "field": "callout work",
+      "value": "4",
+      "unit": "hours",
+      "known_by": [
+        "P",
+        "W3",
+        "W5",
+        "D"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F06",
+      "subject_id": "P",
+      "event_id": "T03",
+      "field": "callout paid time",
+      "value": "2",
+      "unit": "hours",
+      "known_by": [
+        "P",
+        "W5",
+        "D",
+        "W2"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F07",
+      "subject_id": "P",
+      "event_id": "T04",
+      "field": "complaint subject",
+      "value": "unpaid Saturday hours and overtime",
+      "unit": "subject",
+      "known_by": [
+        "P",
+        "W2",
+        "W1",
+        "D"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F08",
+      "subject_id": "W1",
+      "event_id": "T04",
+      "field": "knowledge",
+      "value": "received forwarded overtime inquiry",
+      "unit": "knowledge",
+      "known_by": [
+        "W1",
+        "W2"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F09",
+      "subject_id": "P",
+      "event_id": "T05",
+      "field": "adjusted overtime",
+      "value": "2",
+      "unit": "hours",
+      "known_by": [
+        "P",
+        "W2",
+        "D"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F10",
+      "subject_id": "P",
+      "event_id": "T05",
+      "field": "adjustment gross",
+      "value": "84.00",
+      "unit": "USD",
+      "known_by": [
+        "P",
+        "W2",
+        "D"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F11",
+      "subject_id": "W1",
+      "event_id": "T06",
+      "field": "staffing discussion",
+      "value": "review technician coverage following declining service volume",
+      "unit": "subject",
+      "known_by": [
+        "W1",
+        "W6",
+        "D"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F12",
+      "subject_id": "W1",
+      "event_id": "T06",
+      "field": "individual termination decision",
+      "value": "none at meeting",
+      "unit": "decision",
+      "known_by": [
+        "W1",
+        "W6"
+      ],
+      "visibility": "world_only"
+    },
+    {
+      "id": "F13",
+      "subject_id": "P",
+      "event_id": "T07",
+      "field": "certification field",
+      "value": "unverified",
+      "unit": "spreadsheet entry",
+      "known_by": [
+        "W1",
+        "W6",
+        "D"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F14",
+      "subject_id": "D",
+      "event_id": "T07",
+      "field": "staffing comparison",
+      "value": "three technicians compared; proposed reduction of one position",
+      "unit": "recommendation",
+      "known_by": [
+        "W1",
+        "W6",
+        "D"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F15",
+      "subject_id": "P",
+      "event_id": "T08",
+      "field": "optional assignments declined",
+      "value": "2",
+      "unit": "count",
+      "known_by": [
+        "P",
+        "W3",
+        "W1",
+        "D"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F16",
+      "subject_id": "W3",
+      "event_id": "T08",
+      "field": "qualification assessment",
+      "value": "able to perform relevant diagnostics",
+      "unit": "assessment",
+      "known_by": [
+        "W3",
+        "W1",
+        "D"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F17",
+      "subject_id": "P",
+      "event_id": "T09",
+      "field": "draft recommendation",
+      "value": "eliminate position",
+      "unit": "recommendation",
+      "known_by": [
+        "W1",
+        "W2",
+        "D"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F18",
+      "subject_id": "W1",
+      "event_id": "T09",
+      "field": "stated reasons",
+      "value": "volume, flexible coverage, certification comparison",
+      "unit": "reason",
+      "known_by": [
+        "W1",
+        "W2",
+        "D"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F19",
+      "subject_id": "W2",
+      "event_id": "T10",
+      "field": "HR request",
+      "value": "clarify certification and coverage criteria",
+      "unit": "request",
+      "known_by": [
+        "W1",
+        "W2",
+        "W6",
+        "D"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F20",
+      "subject_id": "P",
+      "event_id": "T11",
+      "field": "employment termination",
+      "value": "2024-03-15",
+      "unit": "date",
+      "known_by": [
+        "P",
+        "D",
+        "W1",
+        "W2"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F21",
+      "subject_id": "D",
+      "event_id": "T11",
+      "field": "immediate replacement",
+      "value": "none",
+      "unit": "staffing",
+      "known_by": [
+        "W1",
+        "W2",
+        "D"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F22",
+      "subject_id": "D",
+      "event_id": "T12",
+      "field": "temporary staffing",
+      "value": "temporary agency shifts for unexpected order",
+      "unit": "staffing",
+      "known_by": [
+        "D",
+        "W1",
+        "W6",
+        "W5"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F23",
+      "subject_id": "P",
+      "event_id": "T13",
+      "field": "claim",
+      "value": "retaliation for internal overtime complaint",
+      "unit": "claim",
+      "known_by": [
+        "P",
+        "PC",
+        "D",
+        "DC",
+        "K"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F24",
+      "subject_id": "Y",
+      "event_id": "T16",
+      "field": "trial result",
+      "value": "defense verdict on retaliation claim",
+      "unit": "verdict",
+      "known_by": [
+        "P",
+        "PC",
+        "D",
+        "DC",
+        "J",
+        "Y",
+        "R"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F25",
+      "subject_id": "J",
+      "event_id": "T17",
+      "field": "final judgment date",
+      "value": "2026-07-17",
+      "unit": "date",
+      "known_by": [
+        "J",
+        "K",
+        "P",
+        "D",
+        "PC",
+        "DC"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F26",
+      "subject_id": "P",
+      "event_id": "T18",
+      "field": "notice of appeal date",
+      "value": "2026-08-10",
+      "unit": "date",
+      "known_by": [
+        "P",
+        "PC",
+        "K",
+        "D",
+        "DC"
+      ],
+      "visibility": "record_possible"
+    }
+  ],
+  "issues": [],
+  "documents": [],
+  "docket": [],
+  "assertions": [],
+  "evidence": [],
+  "excerpts": [],
+  "authorities": [],
+  "arguments": [],
+  "timeliness_review": {
+    "reviewed": false,
+    "basis": "Pending primary-source rule review and original docket preparation."
+  },
+  "reviews": [],
+  "unresolved_blockers": [
+    "Governing statute, preservation and trial/appellate review standards require primary-source research before procedure validation.",
+    "Original trial documents, exhibits, complete adversarial briefs and excerpt index not yet authored.",
+    "Citation, factual continuity and full seal review pending."
+  ],
+  "legal_uses": [],
+  "research": {
+    "schema_version": 1,
+    "cutoff": "2026-11-27",
+    "authority_reviews": [],
+    "document_audits": [],
+    "issue_searches": []
+  }
+}

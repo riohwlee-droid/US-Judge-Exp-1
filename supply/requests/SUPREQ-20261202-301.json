@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "request_id": "SUPREQ-20261202-301",
+  "action": "start",
+  "job_id": "CA9-SUP-000003",
+  "expected_status": "queued",
+  "note": "Begin oldest queued civil trial package; world authored, subsequent original record and legal review pending."
+}
