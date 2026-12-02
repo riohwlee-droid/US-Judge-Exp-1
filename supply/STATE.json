@@ -179,9 +179,9 @@
       "track": "civil_trial",
       "origin_district": "AZ",
       "legal_cutoff": "2026-11-27",
-      "status": "queued",
-      "stage_index": -1,
-      "attempt": 0,
+      "status": "working",
+      "stage_index": 0,
+      "attempt": 1,
       "blueprint_path": "factory/CA9-SUP-000003/v1/blueprint.json",
       "release_path": null,
       "release_digest": null,
@@ -192,6 +192,16 @@
           "action": "request",
           "note": "automatic stock replenishment",
           "revision": 38
+        },
+        {
+          "action": "start",
+          "note": "Begin oldest queued civil trial package; world authored, subsequent original record and legal review pending.",
+          "revision": 104
+        },
+        {
+          "action": "advance",
+          "note": "Validate authored canonical actors, chronology, facts and access separation; no completed procedure or seal claimed.",
+          "revision": 104
         }
       ]
     },
@@ -398,6 +408,22 @@
       "job_id": "CA9-SUP-000002",
       "job_status": "sealed",
       "stage_index": 5
+    },
+    "SUPREQ-20261202-301": {
+      "request_id": "SUPREQ-20261202-301",
+      "request_sha256": "a212d20d010143b22ca04890ebcb2ae7e509ddcbbf44009bb64881d94a0dc85a",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000003",
+      "job_status": "working",
+      "stage_index": -1
+    },
+    "SUPREQ-20261202-302": {
+      "request_id": "SUPREQ-20261202-302",
+      "request_sha256": "d2427423f7d35d3c3d82e2af888b850306f9e5256ef7552b1c01bd6e822d2ada",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000003",
+      "job_status": "working",
+      "stage_index": 0
     }
   },
   "as_of_checkpoint": "S0015-ca9-dec14-calendar-status",
