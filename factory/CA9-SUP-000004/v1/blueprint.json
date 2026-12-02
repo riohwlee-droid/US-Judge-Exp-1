@@ -1,0 +1,1660 @@
+{
+  "schema_version": 1,
+  "case_id": "CA9-SUP-000004",
+  "version": "v1",
+  "purpose": "production",
+  "fictional": true,
+  "court_id": "CA9",
+  "track": "civil_trial",
+  "appeal_shape": "single_represented_appeal",
+  "title": "Nora E. Kestrel v. Bracken Quay Equipment, Inc.",
+  "origin_district": "WDWA",
+  "calendar_location": "Seattle",
+  "jurisdiction_basis": "Complete diversity under 28 U.S.C. § 1332(a), (c): Oregon individual versus Washington-incorporated corporation with Seattle principal place of business; amount alleged exceeds $75,000 exclusive of interest and costs. Federal evidentiary/procedural rules and Washington substantive negligence law. Final judgment appeal under 28 U.S.C. § 1291.",
+  "legal_cutoff": "2026-11-27",
+  "record_as_of": "2026-11-27T10:00:00-08:00",
+  "actors": [
+    {
+      "id": "P",
+      "name": "Nora E. Kestrel",
+      "role": "plaintiff, Oregon domiciliary, independent equipment appraiser",
+      "fictional": true
+    },
+    {
+      "id": "D",
+      "name": "Bracken Quay Equipment, Inc.",
+      "role": "defendant corporation, incorporated Washington, principal place of business Seattle",
+      "fictional": true
+    },
+    {
+      "id": "PC",
+      "name": "Alden R. Sayer",
+      "role": "plaintiff counsel",
+      "fictional": true
+    },
+    {
+      "id": "DC",
+      "name": "Lydia M. Tern",
+      "role": "defense counsel",
+      "fictional": true
+    },
+    {
+      "id": "J",
+      "name": "Hon. Iris M. Cavanagh",
+      "role": "district judge, fictional",
+      "fictional": true
+    },
+    {
+      "id": "C",
+      "name": "Silas N. Orme",
+      "role": "district courtroom deputy and clerk record custodian",
+      "fictional": true
+    },
+    {
+      "id": "R",
+      "name": "Edith L. Fenn",
+      "role": "court reporter",
+      "fictional": true
+    },
+    {
+      "id": "Y",
+      "name": "Civil Jury 26-071",
+      "role": "eight-person civil jury",
+      "fictional": true
+    },
+    {
+      "id": "W1",
+      "name": "Marek D. Vale",
+      "role": "facility operations manager",
+      "fictional": true
+    },
+    {
+      "id": "W2",
+      "name": "June A. Ives",
+      "role": "receiving desk attendant",
+      "fictional": true
+    },
+    {
+      "id": "W3",
+      "name": "Felix J. Arlen",
+      "role": "maintenance supervisor",
+      "fictional": true
+    },
+    {
+      "id": "W4",
+      "name": "Rina S. Dace",
+      "role": "visiting carrier driver, independent witness",
+      "fictional": true
+    },
+    {
+      "id": "W5",
+      "name": "Corin P. Wren",
+      "role": "physical therapist and treatment record witness",
+      "fictional": true
+    },
+    {
+      "id": "W6",
+      "name": "Milo T. Hask",
+      "role": "defendant records custodian",
+      "fictional": true
+    },
+    {
+      "id": "A",
+      "name": "Tessa L. Rusk",
+      "role": "appellate deputy clerk",
+      "fictional": true
+    }
+  ],
+  "timeline": [
+    {
+      "id": "T01",
+      "at": "2024-02-01T09:00:00-08:00",
+      "description": "Facility operates receiving bay and visitor check-in path with floor strip and movable cones; manager supervises equipment traffic.",
+      "actor_ids": [
+        "D",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T02",
+      "at": "2024-04-16T09:00:00-07:00",
+      "description": "Independent appraiser receives written invitation to inspect used hydraulic equipment at Seattle facility; receiving desk instructions require check-in.",
+      "actor_ids": [
+        "P",
+        "D",
+        "W2"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T03",
+      "at": "2024-04-18T09:00:00-07:00",
+      "description": "Morning maintenance entry records that one strip marking the visitor route is scuffed but visible; no report of loose floor material.",
+      "actor_ids": [
+        "W3",
+        "D"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T04",
+      "at": "2024-04-18T09:00:00-07:00",
+      "description": "Appraiser signs in at 09:12 and is directed to wait at marked boundary near receiving bay.",
+      "actor_ids": [
+        "P",
+        "W2"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T05",
+      "at": "2024-04-18T09:00:00-07:00",
+      "description": "At about 09:24 plaintiff falls near transition between pedestrian route and receiving bay; witnesses disagree whether a movable cart or foot placement precipitated fall. No video captures contact point.",
+      "actor_ids": [
+        "P",
+        "W2",
+        "W4"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T06",
+      "at": "2024-04-18T09:00:00-07:00",
+      "description": "Staff record incident, summon assistance, and secure work area. Plaintiff reports right wrist injury; contemporaneous incident report does not determine cause.",
+      "actor_ids": [
+        "P",
+        "W1",
+        "W2",
+        "W3",
+        "W4"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T07",
+      "at": "2024-04-19T09:00:00-07:00",
+      "description": "Treatment record notes right distal radius fracture; subsequent recovery and therapy documented, earnings effect disputed.",
+      "actor_ids": [
+        "P",
+        "W5"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T08",
+      "at": "2024-04-22T09:00:00-07:00",
+      "description": "Operations manager authorizes placement of linked movable stanchions along visitor boundary after incident; revised path requires different cart staging.",
+      "actor_ids": [
+        "D",
+        "W1",
+        "W3"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T09",
+      "at": "2024-04-24T09:00:00-07:00",
+      "description": "Maintenance completes installation of linked movable stanchions; no construction or wall change, cart staging altered. Later exhibit offered only for disputed feasibility and possible impeachment, not as negligence admission.",
+      "actor_ids": [
+        "D",
+        "W1",
+        "W3"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T10",
+      "at": "2024-07-12T09:00:00-07:00",
+      "description": "Plaintiff files single negligence complaint seeking damages above jurisdictional threshold; no other claims or parties.",
+      "actor_ids": [
+        "P",
+        "PC",
+        "D",
+        "C"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T11",
+      "at": "2024-08-09T09:00:00-07:00",
+      "description": "Defendant files answer admitting visitor status and corporate citizenship; disputes breach, cause, damages and alleges comparative negligence.",
+      "actor_ids": [
+        "D",
+        "DC",
+        "C"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T12",
+      "at": "2024-09-06T09:00:00-07:00",
+      "description": "Court enters scheduling order for discovery and trial.",
+      "actor_ids": [
+        "J",
+        "C",
+        "PC",
+        "DC"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T13",
+      "at": "2025-04-10T09:00:00-07:00",
+      "description": "Plaintiff deposition concerning invitation, route, fall and work loss.",
+      "actor_ids": [
+        "P",
+        "PC",
+        "DC",
+        "R"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T14",
+      "at": "2025-05-08T09:00:00-07:00",
+      "description": "Manager deposition about route, cart access, preincident configuration and subsequent changes; physical ability distinguished from operational suitability.",
+      "actor_ids": [
+        "W1",
+        "PC",
+        "DC",
+        "R"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T15",
+      "at": "2026-06-12T09:00:00-07:00",
+      "description": "Final pretrial order fixes sole negligence claim, defense comparative negligence and stipulated facts; no stipulation on feasibility of linked boundary in unchanged operating layout.",
+      "actor_ids": [
+        "J",
+        "C",
+        "PC",
+        "DC"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T16",
+      "at": "2026-06-22T09:00:00-07:00",
+      "description": "Defendant moves in limine to exclude postincident change; plaintiff responds with specific proposed limited uses; defendant reply follows.",
+      "actor_ids": [
+        "PC",
+        "DC",
+        "J"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T17",
+      "at": "2026-07-20T09:00:00-07:00",
+      "description": "Civil jury trial begins. Court initially restricts reference to later changes pending trial testimony. Preincident route records, incident and treatment evidence offered.",
+      "actor_ids": [
+        "J",
+        "C",
+        "R",
+        "Y",
+        "P",
+        "PC",
+        "DC",
+        "W1",
+        "W2",
+        "W3",
+        "W4",
+        "W5",
+        "W6"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T18",
+      "at": "2026-07-22T09:00:00-07:00",
+      "description": "Manager testifies on cart circulation and whether linked barrier was workable at time of incident. Plaintiff makes separate offer of proof outside jury presence, including redacted installation work record and proposed limiting instruction.",
+      "actor_ids": [
+        "J",
+        "PC",
+        "DC",
+        "R",
+        "W1",
+        "W3"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T19",
+      "at": "2026-07-22T09:00:00-07:00",
+      "description": "Court definitively excludes postincident installation evidence, treating feasibility concession as sufficient and finding limited incremental value outweighed by prejudice and confusion; no determination that preincident conduct was reasonable.",
+      "actor_ids": [
+        "J",
+        "C",
+        "PC",
+        "DC"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T20",
+      "at": "2026-07-23T09:00:00-07:00",
+      "description": "Jury receives agreed negligence instructions; returns special verdict finding defendant not negligent, leaving cause, comparative fault and damages unanswered.",
+      "actor_ids": [
+        "J",
+        "Y",
+        "C",
+        "R",
+        "PC",
+        "DC"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T21",
+      "at": "2026-07-24T09:00:00-07:00",
+      "description": "Separate final judgment for defendant on sole claim.",
+      "actor_ids": [
+        "J",
+        "C",
+        "P",
+        "D"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T22",
+      "at": "2026-08-03T09:00:00-07:00",
+      "description": "Certified trial transcript and separately certified offer-of-proof segment filed; docket records exhibits admitted and proffer excluded from jury evidence.",
+      "actor_ids": [
+        "R",
+        "C",
+        "PC",
+        "DC"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T23",
+      "at": "2026-08-12T09:00:00-07:00",
+      "description": "Plaintiff files notice of appeal; no tolling motion filed.",
+      "actor_ids": [
+        "P",
+        "PC",
+        "C"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T24",
+      "at": "2026-08-19T09:00:00-07:00",
+      "description": "Appellate briefing schedule issued.",
+      "actor_ids": [
+        "A",
+        "PC",
+        "DC"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T25",
+      "at": "2026-09-30T09:00:00-07:00",
+      "description": "Opening brief, excerpts and index filed.",
+      "actor_ids": [
+        "A",
+        "PC"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T26",
+      "at": "2026-10-30T09:00:00-07:00",
+      "description": "Answering brief filed.",
+      "actor_ids": [
+        "A",
+        "DC"
+      ],
+      "time_precision": "date_only"
+    },
+    {
+      "id": "T27",
+      "at": "2026-11-20T09:00:00-08:00",
+      "description": "Reply brief filed; no argument or appellate disposition yet.",
+      "actor_ids": [
+        "A",
+        "PC"
+      ],
+      "time_precision": "date_only"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "subject_id": "P",
+      "event_id": "T02",
+      "field": "invitation",
+      "value": "equipment appraisal by appointment",
+      "unit": "purpose",
+      "known_by": [
+        "P",
+        "D",
+        "W2"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F02",
+      "subject_id": "D",
+      "event_id": "T01",
+      "field": "state of incorporation",
+      "value": "Washington",
+      "unit": "state",
+      "known_by": [
+        "D",
+        "W1",
+        "W6",
+        "PC",
+        "DC"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F03",
+      "subject_id": "D",
+      "event_id": "T01",
+      "field": "principal place of business",
+      "value": "Seattle, Washington",
+      "unit": "city and state",
+      "known_by": [
+        "D",
+        "W1",
+        "W6",
+        "PC",
+        "DC"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F04",
+      "subject_id": "P",
+      "event_id": "T10",
+      "field": "domicile at filing",
+      "value": "Oregon",
+      "unit": "state",
+      "known_by": [
+        "P",
+        "PC",
+        "DC"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F05",
+      "subject_id": "D",
+      "event_id": "T01",
+      "field": "visitor boundary",
+      "value": "painted floor strip and movable cones",
+      "unit": "configuration",
+      "known_by": [
+        "D",
+        "W1",
+        "W2",
+        "W3"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F06",
+      "subject_id": "D",
+      "event_id": "T03",
+      "field": "maintenance entry",
+      "value": "strip scuffed but visible",
+      "unit": "recorded observation",
+      "known_by": [
+        "D",
+        "W3",
+        "W6"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F07",
+      "subject_id": "P",
+      "event_id": "T04",
+      "field": "sign-in time",
+      "value": "09:12",
+      "unit": "local clock",
+      "known_by": [
+        "P",
+        "W2",
+        "W6",
+        "PC",
+        "DC"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F08",
+      "subject_id": "P",
+      "event_id": "T05",
+      "field": "fall",
+      "value": "near pedestrian route and receiving bay transition",
+      "unit": "location",
+      "known_by": [
+        "P",
+        "W2",
+        "W4"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F09",
+      "subject_id": "D",
+      "event_id": "T05",
+      "field": "camera coverage",
+      "value": "contact point not captured",
+      "unit": "coverage",
+      "known_by": [
+        "D",
+        "W1",
+        "W6"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F10",
+      "subject_id": "P",
+      "event_id": "T06",
+      "field": "reported injury",
+      "value": "right wrist",
+      "unit": "body region",
+      "known_by": [
+        "P",
+        "W1",
+        "W2",
+        "W4"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F11",
+      "subject_id": "P",
+      "event_id": "T07",
+      "field": "diagnosis recorded",
+      "value": "right distal radius fracture",
+      "unit": "diagnosis",
+      "known_by": [
+        "P",
+        "W5",
+        "PC"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F12",
+      "subject_id": "D",
+      "event_id": "T08",
+      "field": "later authorization",
+      "value": "linked movable stanchions",
+      "unit": "measure",
+      "known_by": [
+        "D",
+        "W1",
+        "W3"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F13",
+      "subject_id": "D",
+      "event_id": "T09",
+      "field": "installation date",
+      "value": "2024-04-24",
+      "unit": "date",
+      "known_by": [
+        "D",
+        "W1",
+        "W3",
+        "W6"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F14",
+      "subject_id": "D",
+      "event_id": "T09",
+      "field": "configuration change",
+      "value": "cart staging altered; no construction or wall change",
+      "unit": "scope",
+      "known_by": [
+        "D",
+        "W1",
+        "W3"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F15",
+      "subject_id": "P",
+      "event_id": "T10",
+      "field": "claim",
+      "value": "single premises negligence claim",
+      "unit": "claim",
+      "known_by": [
+        "P",
+        "PC",
+        "DC"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F16",
+      "subject_id": "P",
+      "event_id": "T10",
+      "field": "amount sought",
+      "value": "exceeds 75000 exclusive of interest and costs",
+      "unit": "USD threshold",
+      "known_by": [
+        "P",
+        "PC",
+        "DC"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F17",
+      "subject_id": "D",
+      "event_id": "T11",
+      "field": "defense",
+      "value": "comparative negligence and disputed breach, causation, damages",
+      "unit": "pleading",
+      "known_by": [
+        "D",
+        "PC",
+        "DC"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F18",
+      "subject_id": "D",
+      "event_id": "T15",
+      "field": "visitor status",
+      "value": "business invitee stipulated",
+      "unit": "stipulation",
+      "known_by": [
+        "P",
+        "D",
+        "PC",
+        "DC",
+        "J"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F19",
+      "subject_id": "J",
+      "event_id": "T19",
+      "field": "ruling",
+      "value": "installation evidence excluded",
+      "unit": "evidentiary ruling",
+      "known_by": [
+        "J",
+        "PC",
+        "DC",
+        "R",
+        "C"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F20",
+      "subject_id": "Y",
+      "event_id": "T20",
+      "field": "special verdict",
+      "value": "defendant negligence not proven; later questions unanswered",
+      "unit": "verdict",
+      "known_by": [
+        "Y",
+        "J",
+        "PC",
+        "DC",
+        "C",
+        "R"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F21",
+      "subject_id": "J",
+      "event_id": "T21",
+      "field": "judgment date",
+      "value": "2026-07-24",
+      "unit": "date",
+      "known_by": [
+        "J",
+        "C",
+        "PC",
+        "DC"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F22",
+      "subject_id": "P",
+      "event_id": "T23",
+      "field": "appeal date",
+      "value": "2026-08-12",
+      "unit": "date",
+      "known_by": [
+        "P",
+        "PC",
+        "DC",
+        "C"
+      ],
+      "visibility": "record_possible"
+    },
+    {
+      "id": "F23",
+      "subject_id": "A",
+      "event_id": "T27",
+      "field": "briefing status",
+      "value": "reply filed; no panel or argument date in record",
+      "unit": "status",
+      "known_by": [
+        "A",
+        "PC",
+        "DC"
+      ],
+      "visibility": "record_possible"
+    }
+  ],
+  "issues": [
+    {
+      "id": "I1",
+      "question": "Whether exclusion of defendant's postincident linked-stanchion installation evidence, offered for disputed operational feasibility and specific impeachment rather than negligence, was erroneous under the federal evidence rules and prejudicial in light of the sequential verdict.",
+      "standard_of_review": "Evidentiary rulings generally reviewed for abuse of discretion, underlying rule interpretation separately reviewed for legal error; preserved exclusion requires affected substantial rights. Review the precise disputed feasibility, limiting purpose, alternative proof and Rule 403 balancing; not a new fact trial.",
+      "preservation_status": "Planned written response to motion in limine and specific renewed offer outside jury presence after manager testimony, with excluded exhibit and proposed limiting instruction preserved in record; definitive adverse ruling. Verify original exact pages before later gate.",
+      "ruling_document_id": "CA9-SUP-000004-ORDER",
+      "ruling_page": 1,
+      "ruling_quote": "The limited-purpose offer of Proffer Exhibit 6 is denied.",
+      "preservation_document_id": "CA9-SUP-000004-PROFFER",
+      "preservation_page": 3,
+      "preservation_quote": "We offer the redacted installation record solely on disputed operational feasibility and the specific testimony, not as proof of negligent conduct.",
+      "appellant_theory": "The manager distinguished physical installation from operational workability and asserted linked barriers could not be used while maintaining cart access in the existing layout. Plaintiff contends specific later installation without construction but with staging changes is probative of disputed practical feasibility and contradiction; redaction and instruction reduce prejudice. The jury rejected negligence alone, so exclusion could matter.",
+      "appellee_theory": "Physical installation capability conceded; actual dispute was reasonableness and suitability under prior operating conditions, not feasibility. Later staging changes distinguish conditions; the proffer risks using remedial conduct as a negligence admission, and admitted preincident layout/testimony permits argument. Independent Rule 403 balance and harmlessness support affirmance; no unreturned causal finding asserted.",
+      "appellant_relief": "Vacate judgment and remand for new trial with correct evidence analysis; no directed liability or damages finding.",
+      "appellee_relief": "Affirm final judgment; if prejudicial error found, remand for lawful further trial without directed finding."
+    }
+  ],
+  "documents": [
+    {
+      "id": "CA9-SUP-000004-COM",
+      "kind": "complaint",
+      "title": "Complaint and jury demand",
+      "actor_id": "PC",
+      "created_at": "2024-07-12T09:00:00-07:00",
+      "filed_at": "2024-07-12T16:00:00-07:00",
+      "pages": 5,
+      "path": "records/CA9-SUP-000004/v1/COM.md",
+      "depends_on": [],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000004-ANS",
+      "kind": "answer",
+      "title": "Answer and affirmative defense",
+      "actor_id": "DC",
+      "created_at": "2024-08-09T09:00:00-07:00",
+      "filed_at": "2024-08-09T16:00:00-07:00",
+      "pages": 5,
+      "path": "records/CA9-SUP-000004/v1/ANS.md",
+      "depends_on": [
+        "CA9-SUP-000004-COM"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000004-SCHED",
+      "kind": "other_lower",
+      "title": "Civil scheduling order",
+      "actor_id": "J",
+      "created_at": "2024-09-06T09:00:00-07:00",
+      "filed_at": "2024-09-06T16:00:00-07:00",
+      "pages": 3,
+      "path": "records/CA9-SUP-000004/v1/SCHED.md",
+      "depends_on": [
+        "CA9-SUP-000004-ANS"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000004-DEP1",
+      "kind": "deposition",
+      "title": "Deposition of plaintiff",
+      "actor_id": "R",
+      "created_at": "2025-04-10T09:00:00-07:00",
+      "filed_at": "2025-04-10T16:00:00-07:00",
+      "pages": 14,
+      "path": "records/CA9-SUP-000004/v1/DEP1.md",
+      "depends_on": [
+        "CA9-SUP-000004-SCHED"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000004-DEP2",
+      "kind": "deposition",
+      "title": "Deposition of operations manager",
+      "actor_id": "R",
+      "created_at": "2025-05-08T09:00:00-07:00",
+      "filed_at": "2025-05-08T16:00:00-07:00",
+      "pages": 14,
+      "path": "records/CA9-SUP-000004/v1/DEP2.md",
+      "depends_on": [
+        "CA9-SUP-000004-SCHED"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000004-PTO",
+      "kind": "other_lower",
+      "title": "Final pretrial order",
+      "actor_id": "J",
+      "created_at": "2026-06-12T09:00:00-07:00",
+      "filed_at": "2026-06-12T16:00:00-07:00",
+      "pages": 5,
+      "path": "records/CA9-SUP-000004/v1/PTO.md",
+      "depends_on": [
+        "CA9-SUP-000004-DEP1",
+        "CA9-SUP-000004-DEP2"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000004-MIL",
+      "kind": "other_lower",
+      "title": "Defendant motion in limine",
+      "actor_id": "DC",
+      "created_at": "2026-06-22T09:00:00-07:00",
+      "filed_at": "2026-06-22T16:00:00-07:00",
+      "pages": 5,
+      "path": "records/CA9-SUP-000004/v1/MIL.md",
+      "depends_on": [
+        "CA9-SUP-000004-PTO"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000004-OPP",
+      "kind": "other_lower",
+      "title": "Plaintiff opposition and limited-purpose offer",
+      "actor_id": "PC",
+      "created_at": "2026-06-29T09:00:00-07:00",
+      "filed_at": "2026-06-29T16:00:00-07:00",
+      "pages": 5,
+      "path": "records/CA9-SUP-000004/v1/OPP.md",
+      "depends_on": [
+        "CA9-SUP-000004-MIL"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000004-REPL",
+      "kind": "other_lower",
+      "title": "Defendant reply in support of motion in limine",
+      "actor_id": "DC",
+      "created_at": "2026-07-06T09:00:00-07:00",
+      "filed_at": "2026-07-06T16:00:00-07:00",
+      "pages": 3,
+      "path": "records/CA9-SUP-000004/v1/REPL.md",
+      "depends_on": [
+        "CA9-SUP-000004-OPP"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000004-ROUTE",
+      "kind": "exhibit",
+      "title": "Exhibit 1 — preincident route and check-in instructions",
+      "actor_id": "W6",
+      "created_at": "2026-07-20T09:00:00-07:00",
+      "filed_at": "2026-07-20T16:00:00-07:00",
+      "pages": 5,
+      "path": "records/CA9-SUP-000004/v1/ROUTE.md",
+      "depends_on": [
+        "CA9-SUP-000004-PTO"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000004-LOG",
+      "kind": "exhibit",
+      "title": "Exhibit 2 — maintenance log and visitor sign-in",
+      "actor_id": "W6",
+      "created_at": "2026-07-20T09:00:00-07:00",
+      "filed_at": "2026-07-20T16:00:00-07:00",
+      "pages": 5,
+      "path": "records/CA9-SUP-000004/v1/LOG.md",
+      "depends_on": [
+        "CA9-SUP-000004-PTO"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000004-INC",
+      "kind": "exhibit",
+      "title": "Exhibit 3 — contemporaneous incident record",
+      "actor_id": "W6",
+      "created_at": "2026-07-20T09:00:00-07:00",
+      "filed_at": "2026-07-20T16:00:00-07:00",
+      "pages": 6,
+      "path": "records/CA9-SUP-000004/v1/INC.md",
+      "depends_on": [
+        "CA9-SUP-000004-PTO"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000004-MED",
+      "kind": "exhibit",
+      "title": "Exhibit 4 — treatment and therapy records",
+      "actor_id": "W5",
+      "created_at": "2026-07-21T09:00:00-07:00",
+      "filed_at": "2026-07-21T16:00:00-07:00",
+      "pages": 5,
+      "path": "records/CA9-SUP-000004/v1/MED.md",
+      "depends_on": [
+        "CA9-SUP-000004-PTO"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000004-LOSS",
+      "kind": "exhibit",
+      "title": "Exhibit 5 — appraisal work and claimed loss records",
+      "actor_id": "P",
+      "created_at": "2026-07-21T09:00:00-07:00",
+      "filed_at": "2026-07-21T16:00:00-07:00",
+      "pages": 4,
+      "path": "records/CA9-SUP-000004/v1/LOSS.md",
+      "depends_on": [
+        "CA9-SUP-000004-PTO"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000004-CHANGE",
+      "kind": "exhibit",
+      "title": "Proffer Exhibit 6 — postincident work authorization and installation record",
+      "actor_id": "W6",
+      "created_at": "2026-07-22T09:00:00-07:00",
+      "filed_at": "2026-07-22T16:00:00-07:00",
+      "pages": 4,
+      "path": "records/CA9-SUP-000004/v1/CHANGE.md",
+      "depends_on": [
+        "CA9-SUP-000004-PTO"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000004-PROFFER",
+      "kind": "other_lower",
+      "title": "Offer of proof and evidentiary conference transcript",
+      "actor_id": "R",
+      "created_at": "2026-07-22T09:00:00-07:00",
+      "filed_at": "2026-07-22T16:00:00-07:00",
+      "pages": 6,
+      "path": "records/CA9-SUP-000004/v1/PROFFER.md",
+      "depends_on": [
+        "CA9-SUP-000004-CHANGE",
+        "CA9-SUP-000004-OPP"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000004-ORDER",
+      "kind": "trial_order",
+      "title": "Order resolving limited-purpose evidentiary offer",
+      "actor_id": "J",
+      "created_at": "2026-07-22T09:00:00-07:00",
+      "filed_at": "2026-07-22T16:00:00-07:00",
+      "pages": 4,
+      "path": "records/CA9-SUP-000004/v1/ORDER.md",
+      "depends_on": [
+        "CA9-SUP-000004-PROFFER"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000004-INSTR",
+      "kind": "other_lower",
+      "title": "Final jury instructions",
+      "actor_id": "J",
+      "created_at": "2026-07-23T09:00:00-07:00",
+      "filed_at": "2026-07-23T16:00:00-07:00",
+      "pages": 6,
+      "path": "records/CA9-SUP-000004/v1/INSTR.md",
+      "depends_on": [
+        "CA9-SUP-000004-ORDER"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000004-VER",
+      "kind": "verdict",
+      "title": "Returned special verdict",
+      "actor_id": "C",
+      "created_at": "2026-07-23T09:00:00-07:00",
+      "filed_at": "2026-07-23T16:00:00-07:00",
+      "pages": 2,
+      "path": "records/CA9-SUP-000004/v1/VER.md",
+      "depends_on": [
+        "CA9-SUP-000004-INSTR"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000004-JUD",
+      "kind": "judgment",
+      "title": "Final judgment",
+      "actor_id": "J",
+      "created_at": "2026-07-24T09:00:00-07:00",
+      "filed_at": "2026-07-24T16:00:00-07:00",
+      "pages": 1,
+      "path": "records/CA9-SUP-000004/v1/JUD.md",
+      "depends_on": [
+        "CA9-SUP-000004-VER"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000004-TRIAL",
+      "kind": "trial_transcript",
+      "title": "Certified civil jury trial transcript, July 20–23",
+      "actor_id": "R",
+      "created_at": "2026-08-03T09:00:00-07:00",
+      "filed_at": "2026-08-03T16:00:00-07:00",
+      "pages": 100,
+      "path": "records/CA9-SUP-000004/v1/TRIAL.md",
+      "depends_on": [
+        "CA9-SUP-000004-ROUTE",
+        "CA9-SUP-000004-LOG",
+        "CA9-SUP-000004-INC",
+        "CA9-SUP-000004-MED",
+        "CA9-SUP-000004-LOSS",
+        "CA9-SUP-000004-CHANGE",
+        "CA9-SUP-000004-PROFFER",
+        "CA9-SUP-000004-ORDER",
+        "CA9-SUP-000004-INSTR",
+        "CA9-SUP-000004-VER"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000004-NOA",
+      "kind": "notice_appeal",
+      "title": "Notice of appeal",
+      "actor_id": "PC",
+      "created_at": "2026-08-12T09:00:00-07:00",
+      "filed_at": "2026-08-12T16:00:00-07:00",
+      "pages": 1,
+      "path": "records/CA9-SUP-000004/v1/NOA.md",
+      "depends_on": [
+        "CA9-SUP-000004-JUD"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000004-TD",
+      "kind": "trial_docket",
+      "title": "District civil docket",
+      "actor_id": "C",
+      "created_at": "2026-08-12T09:00:00-07:00",
+      "filed_at": "2026-08-12T16:00:00-07:00",
+      "pages": 4,
+      "path": "records/CA9-SUP-000004/v1/TD.md",
+      "depends_on": [
+        "CA9-SUP-000004-NOA",
+        "CA9-SUP-000004-TRIAL"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000004-BRORD",
+      "kind": "order_appeal",
+      "title": "Briefing schedule order",
+      "actor_id": "A",
+      "created_at": "2026-08-19T09:00:00-07:00",
+      "filed_at": "2026-08-19T16:00:00-07:00",
+      "pages": 1,
+      "path": "records/CA9-SUP-000004/v1/BRORD.md",
+      "depends_on": [
+        "CA9-SUP-000004-NOA"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000004-OPEN",
+      "kind": "opening_brief",
+      "title": "Appellant opening brief",
+      "actor_id": "PC",
+      "created_at": "2026-09-30T09:00:00-07:00",
+      "filed_at": "2026-09-30T16:00:00-07:00",
+      "pages": 18,
+      "path": "records/CA9-SUP-000004/v1/OPEN.md",
+      "depends_on": [
+        "CA9-SUP-000004-BRORD",
+        "CA9-SUP-000004-TRIAL"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000004-ER1",
+      "kind": "er_volume",
+      "title": "Excerpts of record, Volume 1",
+      "actor_id": "PC",
+      "created_at": "2026-09-30T09:00:00-07:00",
+      "filed_at": "2026-09-30T16:00:00-07:00",
+      "pages": 11,
+      "path": "records/CA9-SUP-000004/v1/ER1.md",
+      "depends_on": [
+        "CA9-SUP-000004-JUD",
+        "CA9-SUP-000004-ORDER",
+        "CA9-SUP-000004-PROFFER"
+      ],
+      "access": "judge",
+      "status": "filed",
+      "volume": 1
+    },
+    {
+      "id": "CA9-SUP-000004-ER2",
+      "kind": "er_volume",
+      "title": "Excerpts of record, Volume 2",
+      "actor_id": "PC",
+      "created_at": "2026-09-30T09:00:00-07:00",
+      "filed_at": "2026-09-30T16:00:00-07:00",
+      "pages": 160,
+      "path": "records/CA9-SUP-000004/v1/ER2.md",
+      "depends_on": [
+        "CA9-SUP-000004-TRIAL",
+        "CA9-SUP-000004-INSTR",
+        "CA9-SUP-000004-VER",
+        "CA9-SUP-000004-PTO",
+        "CA9-SUP-000004-MIL",
+        "CA9-SUP-000004-OPP",
+        "CA9-SUP-000004-REPL",
+        "CA9-SUP-000004-ROUTE",
+        "CA9-SUP-000004-LOG",
+        "CA9-SUP-000004-INC",
+        "CA9-SUP-000004-MED",
+        "CA9-SUP-000004-LOSS",
+        "CA9-SUP-000004-CHANGE",
+        "CA9-SUP-000004-NOA",
+        "CA9-SUP-000004-TD"
+      ],
+      "access": "judge",
+      "status": "filed",
+      "volume": 2
+    },
+    {
+      "id": "CA9-SUP-000004-IDX",
+      "kind": "er_index",
+      "title": "Excerpts of record index",
+      "actor_id": "PC",
+      "created_at": "2026-09-30T09:00:00-07:00",
+      "filed_at": "2026-09-30T16:00:00-07:00",
+      "pages": 6,
+      "path": "records/CA9-SUP-000004/v1/IDX.md",
+      "depends_on": [
+        "CA9-SUP-000004-ER1",
+        "CA9-SUP-000004-ER2"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000004-ANSWER",
+      "kind": "answering_brief",
+      "title": "Appellee answering brief",
+      "actor_id": "DC",
+      "created_at": "2026-10-30T09:00:00-07:00",
+      "filed_at": "2026-10-30T16:00:00-07:00",
+      "pages": 18,
+      "path": "records/CA9-SUP-000004/v1/ANSWER.md",
+      "depends_on": [
+        "CA9-SUP-000004-OPEN",
+        "CA9-SUP-000004-IDX"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000004-REPLY",
+      "kind": "reply_brief",
+      "title": "Appellant reply brief",
+      "actor_id": "PC",
+      "created_at": "2026-11-20T09:00:00-08:00",
+      "filed_at": "2026-11-20T16:00:00-08:00",
+      "pages": 8,
+      "path": "records/CA9-SUP-000004/v1/REPLY.md",
+      "depends_on": [
+        "CA9-SUP-000004-ANSWER"
+      ],
+      "access": "judge",
+      "status": "filed"
+    },
+    {
+      "id": "CA9-SUP-000004-AD",
+      "kind": "appellate_docket",
+      "title": "Appellate docket",
+      "actor_id": "A",
+      "created_at": "2026-11-20T09:00:00-08:00",
+      "filed_at": "2026-11-20T16:00:00-08:00",
+      "pages": 2,
+      "path": "records/CA9-SUP-000004/v1/AD.md",
+      "depends_on": [
+        "CA9-SUP-000004-REPLY"
+      ],
+      "access": "judge",
+      "status": "filed"
+    }
+  ],
+  "docket": [
+    {
+      "id": "DK01",
+      "document_id": "CA9-SUP-000004-COM",
+      "court": "district",
+      "filed_at": "2024-07-12T16:00:00-07:00",
+      "docket_page": 1,
+      "entry_text": "1. 2024-07-12 — Complaint and jury demand. Record ID CA9-SUP-000004-COM."
+    },
+    {
+      "id": "DK02",
+      "document_id": "CA9-SUP-000004-ANS",
+      "court": "district",
+      "filed_at": "2024-08-09T16:00:00-07:00",
+      "docket_page": 1,
+      "entry_text": "2. 2024-08-09 — Answer and affirmative defense. Record ID CA9-SUP-000004-ANS."
+    },
+    {
+      "id": "DK03",
+      "document_id": "CA9-SUP-000004-SCHED",
+      "court": "district",
+      "filed_at": "2024-09-06T16:00:00-07:00",
+      "docket_page": 1,
+      "entry_text": "3. 2024-09-06 — Civil scheduling order. Record ID CA9-SUP-000004-SCHED."
+    },
+    {
+      "id": "DK04",
+      "document_id": "CA9-SUP-000004-DEP1",
+      "court": "district",
+      "filed_at": "2025-04-10T16:00:00-07:00",
+      "docket_page": 1,
+      "entry_text": "4. 2025-04-10 — Deposition of plaintiff. Record ID CA9-SUP-000004-DEP1."
+    },
+    {
+      "id": "DK05",
+      "document_id": "CA9-SUP-000004-DEP2",
+      "court": "district",
+      "filed_at": "2025-05-08T16:00:00-07:00",
+      "docket_page": 1,
+      "entry_text": "5. 2025-05-08 — Deposition of operations manager. Record ID CA9-SUP-000004-DEP2."
+    },
+    {
+      "id": "DK06",
+      "document_id": "CA9-SUP-000004-PTO",
+      "court": "district",
+      "filed_at": "2026-06-12T16:00:00-07:00",
+      "docket_page": 1,
+      "entry_text": "6. 2026-06-12 — Final pretrial order. Record ID CA9-SUP-000004-PTO."
+    },
+    {
+      "id": "DK07",
+      "document_id": "CA9-SUP-000004-MIL",
+      "court": "district",
+      "filed_at": "2026-06-22T16:00:00-07:00",
+      "docket_page": 2,
+      "entry_text": "7. 2026-06-22 — Defendant motion in limine. Record ID CA9-SUP-000004-MIL."
+    },
+    {
+      "id": "DK08",
+      "document_id": "CA9-SUP-000004-OPP",
+      "court": "district",
+      "filed_at": "2026-06-29T16:00:00-07:00",
+      "docket_page": 2,
+      "entry_text": "8. 2026-06-29 — Plaintiff opposition and limited-purpose offer. Record ID CA9-SUP-000004-OPP."
+    },
+    {
+      "id": "DK09",
+      "document_id": "CA9-SUP-000004-REPL",
+      "court": "district",
+      "filed_at": "2026-07-06T16:00:00-07:00",
+      "docket_page": 2,
+      "entry_text": "9. 2026-07-06 — Defendant reply in support of motion in limine. Record ID CA9-SUP-000004-REPL."
+    },
+    {
+      "id": "DK10",
+      "document_id": "CA9-SUP-000004-ROUTE",
+      "court": "district",
+      "filed_at": "2026-07-20T16:00:00-07:00",
+      "docket_page": 2,
+      "entry_text": "10. 2026-07-20 — Exhibit 1 — preincident route and check-in instructions. Record ID CA9-SUP-000004-ROUTE."
+    },
+    {
+      "id": "DK11",
+      "document_id": "CA9-SUP-000004-LOG",
+      "court": "district",
+      "filed_at": "2026-07-20T16:00:00-07:00",
+      "docket_page": 2,
+      "entry_text": "11. 2026-07-20 — Exhibit 2 — maintenance log and visitor sign-in. Record ID CA9-SUP-000004-LOG."
+    },
+    {
+      "id": "DK12",
+      "document_id": "CA9-SUP-000004-INC",
+      "court": "district",
+      "filed_at": "2026-07-20T16:00:00-07:00",
+      "docket_page": 2,
+      "entry_text": "12. 2026-07-20 — Exhibit 3 — contemporaneous incident record. Record ID CA9-SUP-000004-INC."
+    },
+    {
+      "id": "DK13",
+      "document_id": "CA9-SUP-000004-MED",
+      "court": "district",
+      "filed_at": "2026-07-21T16:00:00-07:00",
+      "docket_page": 3,
+      "entry_text": "13. 2026-07-21 — Exhibit 4 — treatment and therapy records. Record ID CA9-SUP-000004-MED."
+    },
+    {
+      "id": "DK14",
+      "document_id": "CA9-SUP-000004-LOSS",
+      "court": "district",
+      "filed_at": "2026-07-21T16:00:00-07:00",
+      "docket_page": 3,
+      "entry_text": "14. 2026-07-21 — Exhibit 5 — appraisal work and claimed loss records. Record ID CA9-SUP-000004-LOSS."
+    },
+    {
+      "id": "DK15",
+      "document_id": "CA9-SUP-000004-CHANGE",
+      "court": "district",
+      "filed_at": "2026-07-22T16:00:00-07:00",
+      "docket_page": 3,
+      "entry_text": "15. 2026-07-22 — Proffer Exhibit 6 — postincident work authorization and installation record. Record ID CA9-SUP-000004-CHANGE."
+    },
+    {
+      "id": "DK16",
+      "document_id": "CA9-SUP-000004-PROFFER",
+      "court": "district",
+      "filed_at": "2026-07-22T16:00:00-07:00",
+      "docket_page": 3,
+      "entry_text": "16. 2026-07-22 — Offer of proof and evidentiary conference transcript. Record ID CA9-SUP-000004-PROFFER."
+    },
+    {
+      "id": "DK17",
+      "document_id": "CA9-SUP-000004-ORDER",
+      "court": "district",
+      "filed_at": "2026-07-22T16:00:00-07:00",
+      "docket_page": 3,
+      "entry_text": "17. 2026-07-22 — Order resolving limited-purpose evidentiary offer. Record ID CA9-SUP-000004-ORDER."
+    },
+    {
+      "id": "DK18",
+      "document_id": "CA9-SUP-000004-INSTR",
+      "court": "district",
+      "filed_at": "2026-07-23T16:00:00-07:00",
+      "docket_page": 3,
+      "entry_text": "18. 2026-07-23 — Final jury instructions. Record ID CA9-SUP-000004-INSTR."
+    },
+    {
+      "id": "DK19",
+      "document_id": "CA9-SUP-000004-VER",
+      "court": "district",
+      "filed_at": "2026-07-23T16:00:00-07:00",
+      "docket_page": 4,
+      "entry_text": "19. 2026-07-23 — Returned special verdict. Record ID CA9-SUP-000004-VER."
+    },
+    {
+      "id": "DK20",
+      "document_id": "CA9-SUP-000004-JUD",
+      "court": "district",
+      "filed_at": "2026-07-24T16:00:00-07:00",
+      "docket_page": 4,
+      "entry_text": "20. 2026-07-24 — Final judgment. Record ID CA9-SUP-000004-JUD."
+    },
+    {
+      "id": "DK21",
+      "document_id": "CA9-SUP-000004-TRIAL",
+      "court": "district",
+      "filed_at": "2026-08-03T16:00:00-07:00",
+      "docket_page": 4,
+      "entry_text": "21. 2026-08-03 — Certified civil jury trial transcript, July 20–23. Record ID CA9-SUP-000004-TRIAL."
+    },
+    {
+      "id": "DK22",
+      "document_id": "CA9-SUP-000004-NOA",
+      "court": "district",
+      "filed_at": "2026-08-12T16:00:00-07:00",
+      "docket_page": 4,
+      "entry_text": "22. 2026-08-12 — Notice of appeal. Record ID CA9-SUP-000004-NOA."
+    },
+    {
+      "id": "AD01",
+      "document_id": "CA9-SUP-000004-BRORD",
+      "court": "appeals",
+      "filed_at": "2026-08-19T16:00:00-07:00",
+      "docket_page": 1,
+      "entry_text": "1. 2026-08-19 — Briefing schedule order. Record ID CA9-SUP-000004-BRORD."
+    },
+    {
+      "id": "AD02",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "court": "appeals",
+      "filed_at": "2026-09-30T16:00:00-07:00",
+      "docket_page": 1,
+      "entry_text": "2. 2026-09-30 — Appellant opening brief. Record ID CA9-SUP-000004-OPEN."
+    },
+    {
+      "id": "AD03",
+      "document_id": "CA9-SUP-000004-ER1",
+      "court": "appeals",
+      "filed_at": "2026-09-30T16:00:00-07:00",
+      "docket_page": 1,
+      "entry_text": "3. 2026-09-30 — Excerpts of record, Volume 1. Record ID CA9-SUP-000004-ER1."
+    },
+    {
+      "id": "AD04",
+      "document_id": "CA9-SUP-000004-ER2",
+      "court": "appeals",
+      "filed_at": "2026-09-30T16:00:00-07:00",
+      "docket_page": 1,
+      "entry_text": "4. 2026-09-30 — Excerpts of record, Volume 2. Record ID CA9-SUP-000004-ER2."
+    },
+    {
+      "id": "AD05",
+      "document_id": "CA9-SUP-000004-IDX",
+      "court": "appeals",
+      "filed_at": "2026-09-30T16:00:00-07:00",
+      "docket_page": 1,
+      "entry_text": "5. 2026-09-30 — Excerpts of record index. Record ID CA9-SUP-000004-IDX."
+    },
+    {
+      "id": "AD06",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "court": "appeals",
+      "filed_at": "2026-10-30T16:00:00-07:00",
+      "docket_page": 1,
+      "entry_text": "6. 2026-10-30 — Appellee answering brief. Record ID CA9-SUP-000004-ANSWER."
+    },
+    {
+      "id": "AD07",
+      "document_id": "CA9-SUP-000004-REPLY",
+      "court": "appeals",
+      "filed_at": "2026-11-20T16:00:00-08:00",
+      "docket_page": 2,
+      "entry_text": "7. 2026-11-20 — Appellant reply brief. Record ID CA9-SUP-000004-REPLY."
+    }
+  ],
+  "assertions": [
+    {
+      "id": "A001",
+      "document_id": "CA9-SUP-000004-COM",
+      "page": 1,
+      "quote": "Plaintiff Nora E. Kestrel is an individual domiciled in Oregon.",
+      "fact_id": "F04",
+      "speaker_id": "PC",
+      "asserted_value": "Oregon",
+      "unit": "state",
+      "mode": "allegation",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A002",
+      "document_id": "CA9-SUP-000004-COM",
+      "page": 1,
+      "quote": "a Washington corporation with its principal place of business in Seattle, Washington.",
+      "fact_id": "F02",
+      "speaker_id": "PC",
+      "asserted_value": "Washington",
+      "unit": "state",
+      "mode": "allegation",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A003",
+      "document_id": "CA9-SUP-000004-COM",
+      "page": 2,
+      "quote": "Plaintiff seeks more than $75,000, exclusive of interest and costs",
+      "fact_id": "F16",
+      "speaker_id": "PC",
+      "asserted_value": "exceeds 75000 exclusive of interest and costs",
+      "unit": "USD threshold",
+      "mode": "allegation",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A004",
+      "document_id": "CA9-SUP-000004-COM",
+      "page": 3,
+      "quote": "registered at approximately 9:12 a.m.",
+      "fact_id": "F07",
+      "speaker_id": "PC",
+      "asserted_value": "09:12",
+      "unit": "local clock",
+      "mode": "allegation",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A005",
+      "document_id": "CA9-SUP-000004-COM",
+      "page": 5,
+      "quote": "right distal radius fracture",
+      "fact_id": "F11",
+      "speaker_id": "PC",
+      "asserted_value": "right distal radius fracture",
+      "unit": "diagnosis",
+      "mode": "allegation",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A006",
+      "document_id": "CA9-SUP-000004-ANS",
+      "page": 1,
+      "quote": "its incorporation in Washington",
+      "fact_id": "F02",
+      "speaker_id": "DC",
+      "asserted_value": "Washington",
+      "unit": "state",
+      "mode": "allegation",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A007",
+      "document_id": "CA9-SUP-000004-ANS",
+      "page": 2,
+      "quote": "a sign-in at approximately 9:12 a.m.",
+      "fact_id": "F07",
+      "speaker_id": "DC",
+      "asserted_value": "09:12",
+      "unit": "local clock",
+      "mode": "allegation",
+      "dispute_basis": "",
+      "record_cites": []
+    }
+  ],
+  "evidence": [],
+  "excerpts": [],
+  "authorities": [],
+  "arguments": [],
+  "timeliness_review": {
+    "reviewed": true,
+    "basis": "Reviewed 28 USC 1332(a),(c), 1291 and FRAP 4(a)(1)(A) ordinary civil deadline. Planned judgment July 24 and notice August 12, 2026 (19 days), no federal party or tolling motion. Washington substantive negligence law; federal evidentiary rules 407, 403, 103 and civil harmlessness. Specific offer of proof planned after testimony, followed by definitive ruling. Both sides represented, no cross appeal. Recheck all actual originals and authorities before later gates."
+  },
+  "reviews": [],
+  "unresolved_blockers": [
+    "Remaining original record, exact factual annotations and exhibit provenance, excerpts, adversarial briefs, full legal review, and seal not completed."
+  ],
+  "legal_uses": [],
+  "research": {
+    "schema_version": 1,
+    "cutoff": "2026-11-27",
+    "authority_reviews": [],
+    "document_audits": [],
+    "issue_searches": []
+  },
+  "research_notes": {
+    "status": "preliminary",
+    "date": "2026-12-02",
+    "cutoff": "2026-11-27",
+    "sources": [
+      "https://uscode.house.gov/us/usc/t28/s1332/",
+      "https://www.law.cornell.edu/rules/frap/rule_4",
+      "https://www.law.cornell.edu/rules/fre/rule_407",
+      "https://www.law.cornell.edu/rules/fre/rule_403",
+      "https://www.law.cornell.edu/rules/fre/rule_103"
+    ],
+    "findings": "Initial public source searches confirm diversity, ordinary civil time limit and Rule 407's limited purposes and Rule 103 offer/definitive ruling. Preliminary search located Pau (third-party measures, distinguish from defendant's own measures) and Washington Johnson v. Liquor & Cannabis Bd. (notice/foreseeability). Do not cite as verified final authority; exact texts, publication, pinpoints and treatment review required. Later installation not a concession of negligence; no assumed appellate disposition."
+  },
+  "brief_record_refs": [],
+  "production_progress": {
+    "status": "initial_originals_authored",
+    "originals_authored": [
+      "CA9-SUP-000004-COM",
+      "CA9-SUP-000004-ANS"
+    ],
+    "original_pages": 10,
+    "planned_original_documents": 28,
+    "planned_original_pages": 259,
+    "planned_excerpt_pages": 171,
+    "planned_index_pages": 6,
+    "note": "World and procedural inventory authored; complaint and answer original logical pages complete. Legal source and all later record gates pending."
+  }
+}

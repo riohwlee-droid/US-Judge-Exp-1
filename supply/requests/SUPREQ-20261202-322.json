@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "request_id": "SUPREQ-20261202-322",
+  "action": "advance",
+  "job_id": "CA9-SUP-000004",
+  "expected_status": "working",
+  "note": "Planned represented diversity appeal, jurisdiction, preservation, docket and document dependencies; full legal research pending.",
+  "stage": "procedure"
+}

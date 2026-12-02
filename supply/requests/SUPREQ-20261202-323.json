@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "request_id": "SUPREQ-20261202-323",
+  "action": "progress",
+  "job_id": "CA9-SUP-000004",
+  "expected_status": "working",
+  "note": "Completed 10 original logical pages of complaint and answer; remaining original record, legal research, briefs and release pending."
+}

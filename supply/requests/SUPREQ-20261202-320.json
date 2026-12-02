@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "request_id": "SUPREQ-20261202-320",
+  "action": "start",
+  "job_id": "CA9-SUP-000004",
+  "expected_status": "queued",
+  "note": "Begin oldest queued civil trial job; retain district and legal cutoff."
+}
