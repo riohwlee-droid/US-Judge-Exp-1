@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "request_id": "SUPREQ-20261202-313",
+  "action": "advance",
+  "job_id": "CA9-SUP-000003",
+  "expected_status": "working",
+  "stage": "excerpts",
+  "note": "Lower record gate accepted; request official validation of 174 mapped excerpt pages, index and appellate docket."
+}
