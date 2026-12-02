@@ -329,6 +329,11 @@
           "action": "progress",
           "note": "Completed 10 original logical pages of complaint and answer; remaining original record, legal research, briefs and release pending.",
           "revision": 104
+        },
+        {
+          "action": "progress",
+          "note": "Authored eight originals, 37 logical pages, including two pretrial orders and six exhibit sets. Registered source assertions and provenance; admission not yet established by authored trial. 10 originals/47 pages complete; no record gate requested.",
+          "revision": 104
         }
       ]
     }
@@ -693,6 +698,14 @@
     "SUPREQ-20261202-323": {
       "request_id": "SUPREQ-20261202-323",
       "request_sha256": "4ae46a23073fbe77b265d81d0d70dbe95e053d6a4d72ee2f1df8ce478cfb99ae",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000004",
+      "job_status": "working",
+      "stage_index": 1
+    },
+    "SUPREQ-20261202-324": {
+      "request_id": "SUPREQ-20261202-324",
+      "request_sha256": "740179a03ca227a368b94f7790c771bd7b5bc4a14ca47ba8609089ca7e6745a4",
       "status": "accepted",
       "job_id": "CA9-SUP-000004",
       "job_status": "working",
