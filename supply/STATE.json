@@ -180,7 +180,7 @@
       "origin_district": "AZ",
       "legal_cutoff": "2026-11-27",
       "status": "working",
-      "stage_index": 0,
+      "stage_index": 1,
       "attempt": 1,
       "blueprint_path": "factory/CA9-SUP-000003/v1/blueprint.json",
       "release_path": null,
@@ -201,6 +201,11 @@
         {
           "action": "advance",
           "note": "Validate authored canonical actors, chronology, facts and access separation; no completed procedure or seal claimed.",
+          "revision": 104
+        },
+        {
+          "action": "advance",
+          "note": "Actual procedure plan with distinct opposing appellate theories, jurisdiction/timeliness review, document dependency/docket inventory and page budgets. Original record and legal-treatment audits remain pending.",
           "revision": 104
         }
       ]
@@ -424,6 +429,14 @@
       "job_id": "CA9-SUP-000003",
       "job_status": "working",
       "stage_index": 0
+    },
+    "SUPREQ-20261202-303": {
+      "request_id": "SUPREQ-20261202-303",
+      "request_sha256": "6dbe4050ad5a98518bc61866bc06373116e03bd1e8a19b7fe6ed4ab1dcd751c1",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000003",
+      "job_status": "working",
+      "stage_index": 1
     }
   },
   "as_of_checkpoint": "S0015-ca9-dec14-calendar-status",
