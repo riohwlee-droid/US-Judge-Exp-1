@@ -589,4 +589,4 @@ MR. SAYER: We will do so.
 MS. TERN: Yes, Your Honor.
 THE COURT: We are in recess until tomorrow.
 (The proceedings of July 20, 2026 concluded.)
-[End of day one. Continuation begins at logical page 30; reporter's certification will appear only upon completion of all proceedings.]
+[End of day one. Continuation begins at logical page 31; reporter's certification will appear only upon completion of all proceedings.]
