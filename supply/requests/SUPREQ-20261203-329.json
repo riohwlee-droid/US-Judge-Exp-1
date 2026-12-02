@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "request_id": "SUPREQ-20261203-329",
+  "action": "progress",
+  "job_id": "CA9-SUP-000004",
+  "expected_status": "working",
+  "note": "Authored 30 contiguous logical pages of incomplete trial transcript (6721 whitespace-delimited words including page markers): day-one selection of eight jurors, openings, stipulations, custodian testimony and admission of Exhibits 1–3, plaintiff testimony, beginning of receiving attendant direct and overnight recess. Draft stored separately; not certified or counted as complete. Twenty-one completed originals / 108 pages unchanged; trial draft continuation required."
+}

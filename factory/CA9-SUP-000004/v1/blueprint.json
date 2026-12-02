@@ -2351,6 +2351,16 @@
     "planned_original_pages": 259,
     "planned_excerpt_pages": 171,
     "planned_index_pages": 6,
-    "note": "Authored six-page final jury instructions, two-page returned special verdict, one-page separate final judgment and one-page notice of appeal (10 logical pages). Verified sequential verdict logic, agreed charge, unanswered questions distinguished from findings, and July 24 to August 12 filing interval (19 days). Twenty-one originals / 108 pages; full trial transcript, dockets, appellate materials and record gate pending. Full trial transcript must reproduce or expressly incorporate the final charge, special-verdict stop directions, confirmed unanimity and the preserved jury-present testimony quoted in PROFFER. No appellate disposition selected."
+    "note": "Authored 30 contiguous logical pages of incomplete trial transcript (6721 whitespace-delimited words including page markers): day-one selection of eight jurors, openings, stipulations, custodian testimony and admission of Exhibits 1–3, plaintiff testimony, beginning of receiving attendant direct and overnight recess. Draft stored separately; not certified or counted as complete. Twenty-one completed originals / 108 pages unchanged; trial draft continuation required.",
+    "trial_draft": {
+      "path": "factory/CA9-SUP-000004/v1/TRIAL-draft.md",
+      "pages_authored": 30,
+      "planned_pages": 100,
+      "complete": false,
+      "words": 6721,
+      "day_one_complete": true,
+      "next_page": 31,
+      "next_scene": "July 21, 2026, resume June A. Ives direct examination; independent witness, medical and work loss evidence; July 22 manager exchange must match PROFFER page 2 verbatim; final charge and verdict July 23."
+    }
   }
 }
