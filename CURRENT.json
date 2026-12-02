@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checkpoint": "S0014-ca9-clerk-scheduling-request",
-  "revision": 101,
-  "manifest_sha256": "7018c8c60f6fab821e844baea00a332807b6083d77c2b910f7311cbc761e3167"
+  "checkpoint": "S0015-ca9-dec14-calendar-status",
+  "revision": 104,
+  "manifest_sha256": "619e61b6fcff316fc03ce204379bc7103692ef204401ae5a7557549dfe66673d"
 }

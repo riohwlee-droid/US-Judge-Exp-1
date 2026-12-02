@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checkpoint": "S0014-ca9-clerk-scheduling-request",
-  "revision": 101,
+  "checkpoint": "S0015-ca9-dec14-calendar-status",
+  "revision": 104,
   "campaign_status": "active",
   "inventory": {
     "cutoff": "2026-11-27",

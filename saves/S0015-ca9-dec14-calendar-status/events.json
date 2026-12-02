@@ -1,0 +1,49 @@
+[
+  {
+    "id": "EV-20261214-CA9-TIME",
+    "type": "time.advance",
+    "payload": {
+      "user_authorized": true,
+      "minutes": 4320
+    }
+  },
+  {
+    "id": "EV-20261214-CA9-CALENDAR-STATUS-DOC",
+    "type": "document.register",
+    "payload": {
+      "document": {
+        "id": "CA9-26-001-CLERK-CALENDAR-STATUS-01",
+        "case_id": "CA9-26-001",
+        "title": "Clerk — December 14 calendar status report",
+        "kind": "correspondence",
+        "path": "records/CA9-26-001/chambers/CLERK-CALENDAR-STATUS-01-v1.md",
+        "sha256": "cbf3efa33e70c25f7abaef9e76c4e1dd27db4752a4dc691a2813d3a7a2cbad98",
+        "pages": 3,
+        "page_system": "stable_logical_pages",
+        "access": "judge",
+        "status": "internal",
+        "filed_at": "2026-12-14T17:00:00-08:00",
+        "supersedes": null,
+        "author_id": "U-CLERK-03",
+        "citations": [
+          {
+            "document_id": "CA9-26-001-CLERK-SCHEDULING-REQUEST-01",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-CLERK-SCHEDULING-REQUEST-01",
+            "page": 2
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "EV-20261214-CA9-CALENDAR-STATUS-DONE",
+    "type": "task.complete",
+    "payload": {
+      "task_id": "TASK-CA9-26-001-CLERK-CALENDAR-01",
+      "output_document_id": "CA9-26-001-CLERK-CALENDAR-STATUS-01"
+    }
+  }
+]

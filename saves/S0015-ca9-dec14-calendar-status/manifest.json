@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "S0015-ca9-dec14-calendar-status",
+  "parent": "S0014-ca9-clerk-scheduling-request",
+  "parent_manifest_sha256": "7018c8c60f6fab821e844baea00a332807b6083d77c2b910f7311cbc761e3167",
+  "base_revision": 101,
+  "revision": 104,
+  "state_path": "saves/S0015-ca9-dec14-calendar-status/state.json",
+  "events_path": "saves/S0015-ca9-dec14-calendar-status/events.json",
+  "state_digest": "aa2e11afc14d7f35ab364ae3d9f467748869c076463c22e5d3f2b2c697f0640b",
+  "events_digest": "adeb29aeba5ed9736b1642da56b066c48ed80302d3f5c828a92ea862b0ba5918"
+}
