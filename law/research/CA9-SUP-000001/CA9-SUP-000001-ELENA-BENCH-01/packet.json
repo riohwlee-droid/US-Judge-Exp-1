@@ -1,0 +1,1622 @@
+{
+  "schema_version": 1,
+  "case_id": "CA9-SUP-000001",
+  "document_id": "CA9-SUP-000001-ELENA-BENCH-01",
+  "document_sha256": "server_computed",
+  "authorities": [
+    {
+      "id": "CRJUR",
+      "origin": "real",
+      "authority_type": "statute",
+      "citation": "18 U.S.C. § 3231",
+      "court": "federal_law",
+      "decided_at": "1948-09-01",
+      "verified_at": "2026-12-02",
+      "url": "https://uscode.house.gov/us/usc/t18/s3231/",
+      "source_path": "law/research/CA9-SUP-000001/CA9-SUP-000001-ELENA-BENCH-01/CRJUR.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "House OLRC text and source credit June 25 1948; current text through Public Law 119-149 November 23 2026; no subsequent change listed.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "House OLRC text and source credit June 25 1948; current text through Public Law 119-149 November 23 2026; no subsequent change listed.",
+        "checked_at": "2026-12-02",
+        "method": "Public primary source and bounded searches"
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "section 3231",
+          "quote": "of all offenses against the laws of the United States",
+          "proposition": "Federal district court jurisdiction of federal offenses."
+        }
+      ]
+    },
+    {
+      "id": "JUR",
+      "origin": "real",
+      "authority_type": "statute",
+      "citation": "28 U.S.C. § 1291",
+      "court": "federal_law",
+      "decided_at": "1982-10-01",
+      "verified_at": "2026-12-02",
+      "url": "https://uscode.house.gov/us/usc/t28/s1291/",
+      "source_path": "law/research/CA9-SUP-000001/CA9-SUP-000001-ELENA-BENCH-01/JUR.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "Official House text through Public Law 119-149 November 23 2026; 1982 amendment and effective date previously reviewed for civil appeal; ordinary criminal final judgment.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "Official House text through Public Law 119-149 November 23 2026; 1982 amendment and effective date previously reviewed for civil appeal; ordinary criminal final judgment.",
+        "checked_at": "2026-12-02",
+        "method": "Public primary source and bounded searches"
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "section 1291",
+          "quote": "shall have jurisdiction of appeals from all final decisions of the district courts of the United States",
+          "proposition": "Final district court judgment jurisdiction."
+        }
+      ]
+    },
+    {
+      "id": "AP4",
+      "origin": "real",
+      "authority_type": "rule",
+      "citation": "Fed. R. App. P. 4(b)(1)(A)",
+      "court": "federal_law",
+      "decided_at": "2009-12-01",
+      "verified_at": "2026-12-02",
+      "url": "https://www.law.cornell.edu/rules/frap/rule_4",
+      "source_path": "law/research/CA9-SUP-000001/CA9-SUP-000001-ELENA-BENCH-01/AP4.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "Current Rule 4 text and existing verified criminal intake; 2009 time-computation amendment changed ten days to fourteen; no relevant later amendment identified.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "Current Rule 4 text and existing verified criminal intake; 2009 time-computation amendment changed ten days to fourteen; no relevant later amendment identified.",
+        "checked_at": "2026-12-02",
+        "method": "Public primary source and bounded searches"
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "Rule 4(b)(1)(A)",
+          "quote": "within 14 days after the later of",
+          "proposition": "Ordinary defendant criminal notice of appeal deadline is fourteen days after later triggering event."
+        }
+      ]
+    },
+    {
+      "id": "R29",
+      "origin": "real",
+      "authority_type": "rule",
+      "citation": "Fed. R. Crim. P. 29(c)(1)",
+      "court": "federal_law",
+      "decided_at": "2009-12-01",
+      "url": "https://www.law.cornell.edu/rules/frcrmp/rule_29",
+      "verified_at": "2026-11-28",
+      "source_path": "law/research/CA9-SUP-000001/CA9-SUP-000001-ELENA-BENCH-01/R29.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "Original opinion text or statute/rule checked in public source; CourtListener identity query 1102beab for cases. Narrow proposition only; subsequent treatment review pending.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "Initial original and identity checks; later treatment not yet fully recorded.",
+        "checked_at": "2026-11-28",
+        "method": "CourtListener citation lookup and actual public opinion or rule text; source URL recorded."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "Rule 29(c)(1)",
+          "quote": "within 14 days after a guilty verdict or after the court discharges the jury, whichever is later",
+          "proposition": "Renewed acquittal motion within 14 days of verdict/discharge."
+        }
+      ]
+    },
+    {
+      "id": "MUS",
+      "origin": "real",
+      "authority_type": "case",
+      "citation": "Musacchio v. United States, 577 U.S. 237, 243 (2016)",
+      "court": "scotus",
+      "decided_at": "2016-01-25",
+      "url": "https://www.law.cornell.edu/supremecourt/text/14-1095",
+      "verified_at": "2026-11-28",
+      "source_path": "law/research/CA9-SUP-000001/CA9-SUP-000001-ELENA-BENCH-01/MUS.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "Original opinion text or statute/rule checked in public source; CourtListener identity query 1102beab for cases. Narrow proposition only; subsequent treatment review pending.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "Initial original and identity checks; later treatment not yet fully recorded.",
+        "checked_at": "2026-11-28",
+        "method": "CourtListener citation lookup and actual public opinion or rule text; source URL recorded."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "243",
+          "quote": "any rational trier of fact could have found the essential elements of the crime beyond a reasonable doubt",
+          "proposition": "Sufficiency review asks whether a rational factfinder could find the statutory elements beyond reasonable doubt, favorably to prosecution."
+        }
+      ],
+      "lookup_cluster_id": 3171723
+    },
+    {
+      "id": "STAT",
+      "origin": "real",
+      "authority_type": "statute",
+      "citation": "18 U.S.C. § 1001(a)(2)",
+      "court": "federal_law",
+      "decided_at": "1996-10-11",
+      "url": "https://uscode.house.gov/us/usc/t18/s1001/",
+      "verified_at": "2026-11-28",
+      "source_path": "law/research/CA9-SUP-000001/CA9-SUP-000001-ELENA-BENCH-01/STAT.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "Original opinion text or statute/rule checked in public source; CourtListener identity query 1102beab for cases. Narrow proposition only; subsequent treatment review pending.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "Initial original and identity checks; later treatment not yet fully recorded.",
+        "checked_at": "2026-11-28",
+        "method": "CourtListener citation lookup and actual public opinion or rule text; source URL recorded."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "subsection (a)(2)",
+          "quote": "makes any materially false, fictitious, or fraudulent statement or representation",
+          "proposition": "The charged subsection requires a materially false representation made knowingly and willfully in a federal matter."
+        }
+      ]
+    },
+    {
+      "id": "CAMP",
+      "origin": "real",
+      "authority_type": "case",
+      "citation": "United States v. Camper, 384 F.3d 1073, 1076–77 (9th Cir. 2004)",
+      "court": "ca9",
+      "decided_at": "2004-09-22",
+      "url": "https://www.courtlistener.com/opinion/787910/united-states-v-demond-jamal-camper/",
+      "verified_at": "2026-11-28",
+      "source_path": "law/research/CA9-SUP-000001/CA9-SUP-000001-ELENA-BENCH-01/CAMP.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "Original opinion text or statute/rule checked in public source; CourtListener identity query 1102beab for cases. Narrow proposition only; subsequent treatment review pending.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "Initial original and identity checks; later treatment not yet fully recorded.",
+        "checked_at": "2026-11-28",
+        "method": "CourtListener citation lookup and actual public opinion or rule text; source URL recorded."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "1076–77",
+          "quote": "Ordinarily, the finder of fact decides which of the plausible interpretations of an ambiguous question the defendant apprehended and responded to.",
+          "proposition": "Some ambiguity need not preclude a conviction if evidence supports the defendant's actual understanding and knowing false response."
+        }
+      ],
+      "lookup_cluster_id": 787910
+    },
+    {
+      "id": "JIANG",
+      "origin": "real",
+      "authority_type": "case",
+      "citation": "United States v. Jiang, 476 F.3d 1026, 1029–31 (9th Cir. 2007)",
+      "court": "ca9",
+      "decided_at": "2007-01-25",
+      "url": "https://www.courtlistener.com/opinion/796823/united-states-v-qing-chang-jiang-aka-frank-jiang/",
+      "verified_at": "2026-11-28",
+      "source_path": "law/research/CA9-SUP-000001/CA9-SUP-000001-ELENA-BENCH-01/JIANG.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "Original opinion text or statute/rule checked in public source; CourtListener identity query 1102beab for cases. Narrow proposition only; subsequent treatment review pending.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "Initial original and identity checks; later treatment not yet fully recorded.",
+        "checked_at": "2026-11-28",
+        "method": "CourtListener citation lookup and actual public opinion or rule text; source URL recorded."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "1029–31",
+          "quote": "extrinsic evidence relevant to [the defendant’s] understanding of the questions posed",
+          "proposition": "In sufficiency review of false statements, actual context and extrinsic evidence bearing on defendant's understanding matter; reversal on particular insufficient record."
+        }
+      ],
+      "lookup_cluster_id": 796823
+    },
+    {
+      "id": "CHAR",
+      "origin": "real",
+      "authority_type": "case",
+      "citation": "United States v. Charley, 1 F.4th 637, 643–45 (9th Cir. 2021)",
+      "court": "ca9",
+      "decided_at": "2021-06-11",
+      "url": "https://www.courtlistener.com/opinion/4891025/united-states-v-seraphina-charley/",
+      "verified_at": "2026-11-28",
+      "source_path": "law/research/CA9-SUP-000001/CA9-SUP-000001-ELENA-BENCH-01/CHAR.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "Original opinion text or statute/rule checked in public source; CourtListener identity query 1102beab for cases. Narrow proposition only; subsequent treatment review pending.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "Initial original and identity checks; later treatment not yet fully recorded.",
+        "checked_at": "2026-11-28",
+        "method": "CourtListener citation lookup and actual public opinion or rule text; source URL recorded."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "644–45",
+          "quote": "the jury is entitled to make common sense inferences from the proven facts",
+          "proposition": "Circumstantial evidence can establish knowledge of unlawfulness under the instruction applied in Charley; the statutory mens rea tension is not resolved categorically."
+        }
+      ],
+      "lookup_cluster_id": 4891025
+    },
+    {
+      "id": "GAUD",
+      "origin": "real",
+      "authority_type": "case",
+      "citation": "United States v. Gaudin, 515 U.S. 506, 522–23 (1995)",
+      "court": "scotus",
+      "decided_at": "1995-06-19",
+      "url": "https://www.law.cornell.edu/supremecourt/text/515/506",
+      "verified_at": "2026-11-28",
+      "source_path": "law/research/CA9-SUP-000001/CA9-SUP-000001-ELENA-BENCH-01/GAUD.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "Original opinion text or statute/rule checked in public source; CourtListener identity query 1102beab for cases. Narrow proposition only; subsequent treatment review pending.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "Initial original and identity checks; later treatment not yet fully recorded.",
+        "checked_at": "2026-11-28",
+        "method": "CourtListener citation lookup and actual public opinion or rule text; source URL recorded."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "522–23",
+          "quote": "The trial judge's refusal to allow the jury to pass on the \"materiality\" of Gaudin's false statements infringed that right.",
+          "proposition": "Jury, not judge, must decide materiality as an element beyond reasonable doubt."
+        }
+      ],
+      "lookup_cluster_id": 117958
+    },
+    {
+      "id": "PETER",
+      "origin": "real",
+      "authority_type": "case",
+      "citation": "United States v. Peterson, 538 F.3d 1064, 1072 (9th Cir. 2008)",
+      "court": "ca9",
+      "decided_at": "2008-08-13",
+      "url": "https://www.courtlistener.com/opinion/1443107/united-states-v-peterson/",
+      "verified_at": "2026-11-28",
+      "source_path": "law/research/CA9-SUP-000001/CA9-SUP-000001-ELENA-BENCH-01/PETER.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "Original opinion text or statute/rule checked in public source; CourtListener identity query 1102beab for cases. Narrow proposition only; subsequent treatment review pending.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "Initial original and identity checks; later treatment not yet fully recorded.",
+        "checked_at": "2026-11-28",
+        "method": "CourtListener citation lookup and actual public opinion or rule text; source URL recorded."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "1072",
+          "quote": "has a natural tendency to influence, or was capable of influencing, the decision of the decisionmaking body to which it was addressed",
+          "proposition": "Objective materiality capability standard, not actual influence; Peterson considered plain error in instruction and sufficiency in its context."
+        }
+      ],
+      "lookup_cluster_id": 1443107
+    },
+    {
+      "id": "BURKS",
+      "origin": "real",
+      "authority_type": "case",
+      "citation": "Burks v. United States, 437 U.S. 1, 18 (1978)",
+      "court": "scotus",
+      "decided_at": "1978-06-14",
+      "verified_at": "2026-12-02",
+      "url": "https://www.law.cornell.edu/supremecourt/text/437/1",
+      "source_path": "law/research/CA9-SUP-000001/CA9-SUP-000001-ELENA-BENCH-01/BURKS.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "Supreme Court majority reversed and remanded; distinguish trial error and the all-admitted-evidence rule of Lockhart; no exclusion challenge here.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "Supreme Court majority reversed and remanded; distinguish trial error and the all-admitted-evidence rule of Lockhart; no exclusion challenge here.",
+        "checked_at": "2026-12-02",
+        "method": "Public primary source and bounded searches"
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "18",
+          "quote": "the direction of a judgment of acquittal",
+          "proposition": "Reversal solely for legally insufficient evidence requires acquittal, not a second opportunity to prove guilt."
+        }
+      ]
+    }
+  ],
+  "uses": [
+    {
+      "id": "LU-1",
+      "document_id": "CA9-SUP-000001-ELENA-BENCH-01",
+      "page": 2,
+      "authority_id": "CRJUR",
+      "pin_id": "P1",
+      "quote": "18 U.S.C. § 3231",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "House OLRC text and source credit June 25 1948; current text through Public Law 119-149 November 23 2026; no subsequent change listed.; narrow proposition applied to the disputed record without predetermining the vote."
+    },
+    {
+      "id": "LU-2",
+      "document_id": "CA9-SUP-000001-ELENA-BENCH-01",
+      "page": 2,
+      "authority_id": "JUR",
+      "pin_id": "P1",
+      "quote": "28 U.S.C. § 1291",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Official House text through Public Law 119-149 November 23 2026; 1982 amendment and effective date previously reviewed for civil appeal; ordinary criminal final judgment.; narrow proposition applied to the disputed record without predetermining the vote."
+    },
+    {
+      "id": "LU-3",
+      "document_id": "CA9-SUP-000001-ELENA-BENCH-01",
+      "page": 2,
+      "authority_id": "AP4",
+      "pin_id": "P1",
+      "quote": "Fed. R. App. P. 4(b)(1)(A)",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Current Rule 4 text and existing verified criminal intake; 2009 time-computation amendment changed ten days to fourteen; no relevant later amendment identified.; narrow proposition applied to the disputed record without predetermining the vote."
+    },
+    {
+      "id": "LU-4",
+      "document_id": "CA9-SUP-000001-ELENA-BENCH-01",
+      "page": 2,
+      "authority_id": "R29",
+      "pin_id": "P1",
+      "quote": "Fed. R. Crim. P. 29(c)(1)",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Rule 29(c)(1) text and 2009 Committee Note confirm 14-day period including weekends and holidays; no subsequent change to that interval identified in reviewed current rule.; narrow proposition applied to the disputed record without predetermining the vote."
+    },
+    {
+      "id": "LU-5",
+      "document_id": "CA9-SUP-000001-ELENA-BENCH-01",
+      "page": 2,
+      "authority_id": "MUS",
+      "pin_id": "P1",
+      "quote": "Musacchio v. United States, 577 U.S. 237, 243 (2016)",
+      "use": "support",
+      "claimed_weight": "binding",
+      "analysis": "Unanimous opinion Jan 25 2016; affirmed Fifth Circuit; quoted Jackson standard and held statutory rather than erroneous heightened instruction elements govern. Later Sixth Circuit Blue (Jan 23 2026) applies the same standard; no displacement found in limited exact-reporter search.; narrow proposition applied to the disputed record without predetermining the vote."
+    },
+    {
+      "id": "LU-6",
+      "document_id": "CA9-SUP-000001-ELENA-BENCH-01",
+      "page": 4,
+      "authority_id": "STAT",
+      "pin_id": "P1",
+      "quote": "18 U.S.C. § 1001(a)(2)",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "1996 amendment makes materiality express. Current Office of Law Revision Counsel text effective through Public Law 119-142 (Nov. 10, 2026); 2004 and 2006 amendments concern penalties/exceptions rather than this charged (a)(2) language.; narrow proposition applied to the disputed record without predetermining the vote."
+    },
+    {
+      "id": "LU-7",
+      "document_id": "CA9-SUP-000001-ELENA-BENCH-01",
+      "page": 4,
+      "authority_id": "CAMP",
+      "pin_id": "P1",
+      "quote": "United States v. Camper, 384 F.3d 1073, 1076–77 (9th Cir. 2004)",
+      "use": "support",
+      "claimed_weight": "binding",
+      "analysis": "Published Sept 22 2004; affirmance on stipulated evidence of understanding. Jiang (2007) distinguishes insufficiency in materially different context; Atalig limits jurisdiction discussion, not this falsity proposition. No contrary treatment of the pin found in targeted search.; narrow proposition applied to the disputed record without predetermining the vote."
+    },
+    {
+      "id": "LU-8",
+      "document_id": "CA9-SUP-000001-ELENA-BENCH-01",
+      "page": 4,
+      "authority_id": "JIANG",
+      "pin_id": "P1",
+      "quote": "United States v. Jiang, 476 F.3d 1026, 1029–31 (9th Cir. 2007)",
+      "use": "support",
+      "claimed_weight": "binding",
+      "analysis": "Amended Jan 25 2007 (original Jan 10); published reversal on context/falsity; Atalig (2007) notes its agency-jurisdiction discussion did not resolve 1996 amendment. Lee (2018 memorandum) distinguishes evidentiary facts, not overruling. The pin does not impose an absolute recording requirement.; narrow proposition applied to the disputed record without predetermining the vote."
+    },
+    {
+      "id": "LU-9",
+      "document_id": "CA9-SUP-000001-ELENA-BENCH-01",
+      "page": 5,
+      "authority_id": "CHAR",
+      "pin_id": "P1",
+      "quote": "United States v. Charley, 1 F.4th 637, 643–45 (9th Cir. 2021)",
+      "use": "support",
+      "claimed_weight": "binding",
+      "analysis": "Published June 11 2021: affirmed false-statement count; vacated two different assault counts and remanded for resentencing. Government conceded the willfulness instruction standard, which the panel applied. Current model instruction 24.10 references Charley for circumstantial proof of knowledge of unlawfulness; do not characterize the footnote as a new categorical holding about all instructions. Primrose expressly discusses and leaves open the statutory tension; the new treatment excerpt is reviewed.; narrow proposition applied to the disputed record without predetermining the vote."
+    },
+    {
+      "id": "LU-10",
+      "document_id": "CA9-SUP-000001-ELENA-BENCH-01",
+      "page": 6,
+      "authority_id": "GAUD",
+      "pin_id": "P1",
+      "quote": "United States v. Gaudin, 515 U.S. 506, 522–23 (1995)",
+      "use": "support",
+      "claimed_weight": "binding",
+      "analysis": "Supreme Court June 19 1995 affirmed; jury determines materiality as element. Neder (1999) allows harmless-error review of omitted element; does not displace the jury allocation. This appeal does not allege omission or demand structural reversal.; narrow proposition applied to the disputed record without predetermining the vote."
+    },
+    {
+      "id": "LU-11",
+      "document_id": "CA9-SUP-000001-ELENA-BENCH-01",
+      "page": 6,
+      "authority_id": "PETER",
+      "pin_id": "P1",
+      "quote": "United States v. Peterson, 538 F.3d 1064, 1072 (9th Cir. 2008)",
+      "use": "support",
+      "claimed_weight": "binding",
+      "analysis": "Published Ninth Circuit opinion; the common-law materiality standard is directly explained. Current Ninth Circuit model instruction 24.10 cites Peterson for this exact proposition. No contrary treatment of that standard found in targeted search.; narrow proposition applied to the disputed record without predetermining the vote."
+    },
+    {
+      "id": "LU-12",
+      "document_id": "CA9-SUP-000001-ELENA-BENCH-01",
+      "page": 7,
+      "authority_id": "BURKS",
+      "pin_id": "P1",
+      "quote": "Burks v. United States, 437 U.S. 1, 18 (1978)",
+      "use": "support",
+      "claimed_weight": "binding",
+      "analysis": "Supreme Court majority reversed and remanded; distinguish trial error and the all-admitted-evidence rule of Lockhart; no exclusion challenge here.; narrow proposition applied to the disputed record without predetermining the vote."
+    }
+  ],
+  "no_authority_reason": "",
+  "research": {
+    "schema_version": 1,
+    "cutoff": "2026-11-27",
+    "authority_reviews": [
+      {
+        "id": "CRJUR",
+        "authority_id": "CRJUR",
+        "citation": "18 U.S.C. § 3231",
+        "decision_date": "1948-09-01",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-02",
+        "reviewer": "Elena West (simulated clerk), using same-cutoff sealed review plus current refresh",
+        "identity_status": "verified",
+        "identity_basis": "House OLRC text and source credit June 25 1948; current text through Public Law 119-149 November 23 2026; no subsequent change listed.",
+        "scope_note": "House OLRC text and source credit June 25 1948; current text through Public Law 119-149 November 23 2026; no subsequent change listed.. Bounded source and citation checks at the campaign cutoff, not a comprehensive citator. Current CourtListener searches hit HTTP 429; prior sealed checks are preserved. No post-cutoff merits law used.",
+        "source_kind": "other_reviewed",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "law/research/CA9-SUP-000001/CA9-SUP-000001-ELENA-BENCH-01/CRJUR.txt",
+          "sha256": "server_computed",
+          "url": "https://uscode.house.gov/us/usc/t18/s3231/"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "section 3231",
+            "proposition": "Federal district court jurisdiction of federal offenses.",
+            "character": "text",
+            "status": "usable_limited",
+            "weight": "text",
+            "reasoning": "House OLRC text and source credit June 25 1948; current text through Public Law 119-149 November 23 2026; no subsequent change listed.",
+            "applicability": "Federal district court jurisdiction of federal offenses.",
+            "limitation": "Bounded source and citation checks at the campaign cutoff, not a comprehensive citator. Current CourtListener searches hit HTTP 429; prior sealed checks are preserved. No post-cutoff merits law used."
+          }
+        ],
+        "searches": [
+          {
+            "id": "CRJUR-version_history",
+            "kind": "version_history",
+            "provider": "Public primary-source and web review",
+            "query": "Read https://uscode.house.gov/us/usc/t18/s3231/ including rule/statute version and amendment notes",
+            "scope": "House OLRC text and source credit June 25 1948; current text through Public Law 119-149 November 23 2026; no subsequent change listed.",
+            "limitations": "Bounded source and citation checks at the campaign cutoff, not a comprehensive citator. Current CourtListener searches hit HTTP 429; prior sealed checks are preserved. No post-cutoff merits law used.",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "coverage": "bounded",
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "CRJUR-amendments",
+            "kind": "amendments",
+            "provider": "Public primary-source and web review",
+            "query": "Read https://uscode.house.gov/us/usc/t18/s3231/ including rule/statute version and amendment notes",
+            "scope": "House OLRC text and source credit June 25 1948; current text through Public Law 119-149 November 23 2026; no subsequent change listed.",
+            "limitations": "Bounded source and citation checks at the campaign cutoff, not a comprehensive citator. Current CourtListener searches hit HTTP 429; prior sealed checks are preserved. No post-cutoff merits law used.",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "coverage": "bounded",
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "version_basis": "House OLRC text and source credit June 25 1948; current text through Public Law 119-149 November 23 2026; no subsequent change listed.",
+        "jurisdiction_basis": "Federal criminal direct appeal within the Ninth Circuit.",
+        "effective_from": "1948-09-01",
+        "effective_to": null
+      },
+      {
+        "id": "JUR",
+        "authority_id": "JUR",
+        "citation": "28 U.S.C. § 1291",
+        "decision_date": "1982-10-01",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-02",
+        "reviewer": "Elena West (simulated clerk), using same-cutoff sealed review plus current refresh",
+        "identity_status": "verified",
+        "identity_basis": "Official House text through Public Law 119-149 November 23 2026; 1982 amendment and effective date previously reviewed for civil appeal; ordinary criminal final judgment.",
+        "scope_note": "Official House text through Public Law 119-149 November 23 2026; 1982 amendment and effective date previously reviewed for civil appeal; ordinary criminal final judgment.. Bounded source and citation checks at the campaign cutoff, not a comprehensive citator. Current CourtListener searches hit HTTP 429; prior sealed checks are preserved. No post-cutoff merits law used.",
+        "source_kind": "other_reviewed",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "law/research/CA9-SUP-000001/CA9-SUP-000001-ELENA-BENCH-01/JUR.txt",
+          "sha256": "server_computed",
+          "url": "https://uscode.house.gov/us/usc/t28/s1291/"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "section 1291",
+            "proposition": "Final district court judgment jurisdiction.",
+            "character": "text",
+            "status": "usable_limited",
+            "weight": "text",
+            "reasoning": "Official House text through Public Law 119-149 November 23 2026; 1982 amendment and effective date previously reviewed for civil appeal; ordinary criminal final judgment.",
+            "applicability": "Final district court judgment jurisdiction.",
+            "limitation": "Bounded source and citation checks at the campaign cutoff, not a comprehensive citator. Current CourtListener searches hit HTTP 429; prior sealed checks are preserved. No post-cutoff merits law used."
+          }
+        ],
+        "searches": [
+          {
+            "id": "JUR-version_history",
+            "kind": "version_history",
+            "provider": "Public primary-source and web review",
+            "query": "Read https://uscode.house.gov/us/usc/t28/s1291/ including rule/statute version and amendment notes",
+            "scope": "Official House text through Public Law 119-149 November 23 2026; 1982 amendment and effective date previously reviewed for civil appeal; ordinary criminal final judgment.",
+            "limitations": "Bounded source and citation checks at the campaign cutoff, not a comprehensive citator. Current CourtListener searches hit HTTP 429; prior sealed checks are preserved. No post-cutoff merits law used.",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "coverage": "bounded",
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "JUR-amendments",
+            "kind": "amendments",
+            "provider": "Public primary-source and web review",
+            "query": "Read https://uscode.house.gov/us/usc/t28/s1291/ including rule/statute version and amendment notes",
+            "scope": "Official House text through Public Law 119-149 November 23 2026; 1982 amendment and effective date previously reviewed for civil appeal; ordinary criminal final judgment.",
+            "limitations": "Bounded source and citation checks at the campaign cutoff, not a comprehensive citator. Current CourtListener searches hit HTTP 429; prior sealed checks are preserved. No post-cutoff merits law used.",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "coverage": "bounded",
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "version_basis": "Official House text through Public Law 119-149 November 23 2026; 1982 amendment and effective date previously reviewed for civil appeal; ordinary criminal final judgment.",
+        "jurisdiction_basis": "Federal criminal direct appeal within the Ninth Circuit.",
+        "effective_from": "1982-10-01",
+        "effective_to": null
+      },
+      {
+        "id": "AP4",
+        "authority_id": "AP4",
+        "citation": "Fed. R. App. P. 4(b)(1)(A)",
+        "decision_date": "2009-12-01",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-02",
+        "reviewer": "Elena West (simulated clerk), using same-cutoff sealed review plus current refresh",
+        "identity_status": "verified",
+        "identity_basis": "Current Rule 4 text and existing verified criminal intake; 2009 time-computation amendment changed ten days to fourteen; no relevant later amendment identified.",
+        "scope_note": "Current Rule 4 text and existing verified criminal intake; 2009 time-computation amendment changed ten days to fourteen; no relevant later amendment identified.. Bounded source and citation checks at the campaign cutoff, not a comprehensive citator. Current CourtListener searches hit HTTP 429; prior sealed checks are preserved. No post-cutoff merits law used.",
+        "source_kind": "other_reviewed",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "law/research/CA9-SUP-000001/CA9-SUP-000001-ELENA-BENCH-01/AP4.txt",
+          "sha256": "server_computed",
+          "url": "https://www.law.cornell.edu/rules/frap/rule_4"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "Rule 4(b)(1)(A)",
+            "proposition": "Ordinary defendant criminal notice of appeal deadline is fourteen days after later triggering event.",
+            "character": "text",
+            "status": "usable_limited",
+            "weight": "text",
+            "reasoning": "Current Rule 4 text and existing verified criminal intake; 2009 time-computation amendment changed ten days to fourteen; no relevant later amendment identified.",
+            "applicability": "Ordinary defendant criminal notice of appeal deadline is fourteen days after later triggering event.",
+            "limitation": "Bounded source and citation checks at the campaign cutoff, not a comprehensive citator. Current CourtListener searches hit HTTP 429; prior sealed checks are preserved. No post-cutoff merits law used."
+          }
+        ],
+        "searches": [
+          {
+            "id": "AP4-version_history",
+            "kind": "version_history",
+            "provider": "Public primary-source and web review",
+            "query": "Read https://www.law.cornell.edu/rules/frap/rule_4 including rule/statute version and amendment notes",
+            "scope": "Current Rule 4 text and existing verified criminal intake; 2009 time-computation amendment changed ten days to fourteen; no relevant later amendment identified.",
+            "limitations": "Bounded source and citation checks at the campaign cutoff, not a comprehensive citator. Current CourtListener searches hit HTTP 429; prior sealed checks are preserved. No post-cutoff merits law used.",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "coverage": "bounded",
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "AP4-amendments",
+            "kind": "amendments",
+            "provider": "Public primary-source and web review",
+            "query": "Read https://www.law.cornell.edu/rules/frap/rule_4 including rule/statute version and amendment notes",
+            "scope": "Current Rule 4 text and existing verified criminal intake; 2009 time-computation amendment changed ten days to fourteen; no relevant later amendment identified.",
+            "limitations": "Bounded source and citation checks at the campaign cutoff, not a comprehensive citator. Current CourtListener searches hit HTTP 429; prior sealed checks are preserved. No post-cutoff merits law used.",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "coverage": "bounded",
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "version_basis": "Current Rule 4 text and existing verified criminal intake; 2009 time-computation amendment changed ten days to fourteen; no relevant later amendment identified.",
+        "jurisdiction_basis": "Federal criminal direct appeal within the Ninth Circuit.",
+        "effective_from": "2009-12-01",
+        "effective_to": null
+      },
+      {
+        "id": "R29",
+        "authority_id": "R29",
+        "citation": "Fed. R. Crim. P. 29(c)(1)",
+        "decision_date": "2009-12-01",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-11-28",
+        "reviewer": "Elena West (simulated clerk), using same-cutoff sealed review plus current refresh",
+        "identity_status": "verified",
+        "identity_basis": "Current primary rule text and amendment notes read.",
+        "scope_note": "Rule 29(c)(1) text and 2009 Committee Note confirm 14-day period including weekends and holidays; no subsequent change to that interval identified in reviewed current rule.. Bounded source and citation checks at the campaign cutoff, not a comprehensive citator. Current CourtListener searches hit HTTP 429; prior sealed checks are preserved. No post-cutoff merits law used.",
+        "source_kind": "official",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "law/research/CA9-SUP-000001/CA9-SUP-000001-ELENA-BENCH-01/R29.txt",
+          "sha256": "server_computed",
+          "url": "https://www.law.cornell.edu/rules/frcrmp/rule_29"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "Rule 29(c)(1)",
+            "proposition": "Renewed acquittal motion within 14 days of verdict/discharge.",
+            "character": "text",
+            "status": "usable_limited",
+            "weight": "text",
+            "reasoning": "Rule 29(c)(1) text and 2009 Committee Note confirm 14-day period including weekends and holidays; no subsequent change to that interval identified in reviewed current rule.",
+            "applicability": "Used only for the proposition quoted and its evidentiary or procedural context, not as a predetermined result.",
+            "limitation": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage."
+          }
+        ],
+        "searches": [
+          {
+            "id": "R29-version_history",
+            "kind": "version_history",
+            "provider": "Public web search and reviewed opinion/rule sources; CourtListener identity lookup where available",
+            "query": "Fed. R. Crim. P. 29(c)(1) current text and amendment history",
+            "scope": "Rule 29(c)(1) text and 2009 Committee Note confirm 14-day period including weekends and holidays; no subsequent change to that interval identified in reviewed current rule. Sources consulted: https://www.law.cornell.edu/rules/frcrmp/rule_29",
+            "limitations": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage.",
+            "coverage": "bounded",
+            "searched_at": "2026-11-28",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "R29-amendments",
+            "kind": "amendments",
+            "provider": "Public web search and reviewed opinion/rule sources; CourtListener identity lookup where available",
+            "query": "Fed. R. Crim. P. 29(c)(1) current text and amendment history",
+            "scope": "Rule 29(c)(1) text and 2009 Committee Note confirm 14-day period including weekends and holidays; no subsequent change to that interval identified in reviewed current rule. Sources consulted: https://www.law.cornell.edu/rules/frcrmp/rule_29",
+            "limitations": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage.",
+            "coverage": "bounded",
+            "searched_at": "2026-11-28",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "version_basis": "Rule 29(c)(1) text and 2009 Committee Note confirm 14-day period including weekends and holidays; no subsequent change to that interval identified in reviewed current rule.",
+        "jurisdiction_basis": "Federal criminal proceeding in United States district court within Ninth Circuit.",
+        "effective_from": "2009-12-01",
+        "effective_to": null
+      },
+      {
+        "id": "MUS",
+        "authority_id": "MUS",
+        "citation": "Musacchio v. United States, 577 U.S. 237, 243 (2016)",
+        "decision_date": "2016-01-25",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-11-28",
+        "reviewer": "Elena West (simulated clerk), using same-cutoff sealed review plus current refresh",
+        "identity_status": "verified",
+        "identity_basis": "Full opinion and reporter identity cross-checked with public text and CourtListener citation lookup job 1102beab; Unanimous opinion Jan 25 2016; affirmed Fifth Circuit; quoted Jackson standard and held statutory rather than erroneous heightened instruction elements govern. Later Sixth Circuit Blue (Jan 23 2026) applies the same standard; no displacement found in limited exact-reporter search.",
+        "scope_note": "Unanimous opinion Jan 25 2016; affirmed Fifth Circuit; quoted Jackson standard and held statutory rather than erroneous heightened instruction elements govern. Later Sixth Circuit Blue (Jan 23 2026) applies the same standard; no displacement found in limited exact-reporter search.. Bounded source and citation checks at the campaign cutoff, not a comprehensive citator. Current CourtListener searches hit HTTP 429; prior sealed checks are preserved. No post-cutoff merits law used.",
+        "source_kind": "other_reviewed",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "law/research/CA9-SUP-000001/CA9-SUP-000001-ELENA-BENCH-01/MUS.txt",
+          "sha256": "server_computed",
+          "url": "https://www.law.cornell.edu/supremecourt/text/14-1095"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "243",
+            "proposition": "Sufficiency review asks whether a rational factfinder could find the statutory elements beyond reasonable doubt, favorably to prosecution.",
+            "character": "holding",
+            "status": "usable_limited",
+            "weight": "binding",
+            "reasoning": "Unanimous opinion Jan 25 2016; affirmed Fifth Circuit; quoted Jackson standard and held statutory rather than erroneous heightened instruction elements govern. Later Sixth Circuit Blue (Jan 23 2026) applies the same standard; no displacement found in limited exact-reporter search.",
+            "applicability": "Used only for the proposition quoted and its evidentiary or procedural context, not as a predetermined result.",
+            "limitation": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage."
+          }
+        ],
+        "searches": [
+          {
+            "id": "MUS-direct_history",
+            "kind": "direct_history",
+            "provider": "Public web search and reviewed opinion/rule sources; CourtListener identity lookup where available",
+            "query": "Musacchio v. United States 577 U.S. 237 rehearing certiorari and disposition",
+            "scope": "Unanimous opinion Jan 25 2016; affirmed Fifth Circuit; quoted Jackson standard and held statutory rather than erroneous heightened instruction elements govern. Later Sixth Circuit Blue (Jan 23 2026) applies the same standard; no displacement found in limited exact-reporter search. Sources consulted: https://law.justia.com/cases/federal/appellate-courts/ca6/25-5157/25-5157-2026-01-23.html",
+            "limitations": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage.",
+            "coverage": "bounded",
+            "searched_at": "2026-11-28",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "MUS-negative_treatment",
+            "kind": "negative_treatment",
+            "provider": "Public web search and reviewed opinion/rule sources; CourtListener identity lookup where available",
+            "query": "Musacchio v. United States 577 U.S. 237 overruled, vacated, superseded and contrary treatment",
+            "scope": "Unanimous opinion Jan 25 2016; affirmed Fifth Circuit; quoted Jackson standard and held statutory rather than erroneous heightened instruction elements govern. Later Sixth Circuit Blue (Jan 23 2026) applies the same standard; no displacement found in limited exact-reporter search. Sources consulted: https://law.justia.com/cases/federal/appellate-courts/ca6/25-5157/25-5157-2026-01-23.html",
+            "limitations": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage.",
+            "coverage": "bounded",
+            "searched_at": "2026-11-28",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "MUS-later_citing",
+            "kind": "later_citing",
+            "provider": "Public web search and reviewed opinion/rule sources; CourtListener identity lookup where available",
+            "query": "577 U.S. 237 subsequent citing cases and model jury instruction",
+            "scope": "Unanimous opinion Jan 25 2016; affirmed Fifth Circuit; quoted Jackson standard and held statutory rather than erroneous heightened instruction elements govern. Later Sixth Circuit Blue (Jan 23 2026) applies the same standard; no displacement found in limited exact-reporter search. Sources consulted: https://law.justia.com/cases/federal/appellate-courts/ca6/25-5157/25-5157-2026-01-23.html",
+            "limitations": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage.",
+            "coverage": "bounded",
+            "searched_at": "2026-11-28",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "court_level": "scotus",
+        "opinion_kind": "majority",
+        "publication": "published",
+        "panel_kind": "full_court",
+        "identity_lookup": {
+          "provider": "official",
+          "status": "found",
+          "basis": "Unanimous opinion Jan 25 2016; affirmed Fifth Circuit; quoted Jackson standard and held statutory rather than erroneous heightened instruction elements govern. Later Sixth Circuit Blue (Jan 23 2026) applies the same standard; no displacement found in limited exact-reporter search.",
+          "canonical_name": "Musacchio v. United States",
+          "matched_citation": "577 U.S. 237",
+          "official_url": "https://www.govinfo.gov/app/details/USREPORTS-577/USREPORTS-577-237"
+        }
+      },
+      {
+        "id": "STAT",
+        "authority_id": "STAT",
+        "citation": "18 U.S.C. § 1001(a)(2)",
+        "decision_date": "1996-10-11",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-11-28",
+        "reviewer": "Elena West (simulated clerk), using same-cutoff sealed review plus current refresh",
+        "identity_status": "verified",
+        "identity_basis": "Current primary rule text and amendment notes read.",
+        "scope_note": "1996 amendment makes materiality express. Current Office of Law Revision Counsel text effective through Public Law 119-142 (Nov. 10, 2026); 2004 and 2006 amendments concern penalties/exceptions rather than this charged (a)(2) language.. Bounded source and citation checks at the campaign cutoff, not a comprehensive citator. Current CourtListener searches hit HTTP 429; prior sealed checks are preserved. No post-cutoff merits law used.",
+        "source_kind": "official",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "law/research/CA9-SUP-000001/CA9-SUP-000001-ELENA-BENCH-01/STAT.txt",
+          "sha256": "server_computed",
+          "url": "https://uscode.house.gov/us/usc/t18/s1001/"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "subsection (a)(2)",
+            "proposition": "The charged subsection requires a materially false representation made knowingly and willfully in a federal matter.",
+            "character": "text",
+            "status": "usable_limited",
+            "weight": "text",
+            "reasoning": "1996 amendment makes materiality express. Current Office of Law Revision Counsel text effective through Public Law 119-142 (Nov. 10, 2026); 2004 and 2006 amendments concern penalties/exceptions rather than this charged (a)(2) language.",
+            "applicability": "Used only for the proposition quoted and its evidentiary or procedural context, not as a predetermined result.",
+            "limitation": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage."
+          }
+        ],
+        "searches": [
+          {
+            "id": "STAT-version_history",
+            "kind": "version_history",
+            "provider": "Public web search and reviewed opinion/rule sources; CourtListener identity lookup where available",
+            "query": "18 U.S.C. § 1001(a)(2) current text and amendment history",
+            "scope": "1996 amendment makes materiality express. Current Office of Law Revision Counsel text effective through Public Law 119-142 (Nov. 10, 2026); 2004 and 2006 amendments concern penalties/exceptions rather than this charged (a)(2) language. Sources consulted: https://uscode.house.gov/us/usc/t18/s1001/",
+            "limitations": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage.",
+            "coverage": "bounded",
+            "searched_at": "2026-11-28",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "STAT-amendments",
+            "kind": "amendments",
+            "provider": "Public web search and reviewed opinion/rule sources; CourtListener identity lookup where available",
+            "query": "18 U.S.C. § 1001(a)(2) current text and amendment history",
+            "scope": "1996 amendment makes materiality express. Current Office of Law Revision Counsel text effective through Public Law 119-142 (Nov. 10, 2026); 2004 and 2006 amendments concern penalties/exceptions rather than this charged (a)(2) language. Sources consulted: https://uscode.house.gov/us/usc/t18/s1001/",
+            "limitations": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage.",
+            "coverage": "bounded",
+            "searched_at": "2026-11-28",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "version_basis": "1996 amendment makes materiality express. Current Office of Law Revision Counsel text effective through Public Law 119-142 (Nov. 10, 2026); 2004 and 2006 amendments concern penalties/exceptions rather than this charged (a)(2) language.",
+        "jurisdiction_basis": "Federal criminal proceeding in United States district court within Ninth Circuit.",
+        "effective_from": "1996-10-11",
+        "effective_to": null
+      },
+      {
+        "id": "CAMP",
+        "authority_id": "CAMP",
+        "citation": "United States v. Camper, 384 F.3d 1073, 1076–77 (9th Cir. 2004)",
+        "decision_date": "2004-09-22",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-11-28",
+        "reviewer": "Elena West (simulated clerk), using same-cutoff sealed review plus current refresh",
+        "identity_status": "verified",
+        "identity_basis": "Full opinion and reporter identity cross-checked with public text and CourtListener citation lookup job 1102beab; Published Sept 22 2004; affirmance on stipulated evidence of understanding. Jiang (2007) distinguishes insufficiency in materially different context; Atalig limits jurisdiction discussion, not this falsity proposition. No contrary treatment of the pin found in targeted search.",
+        "scope_note": "Published Sept 22 2004; affirmance on stipulated evidence of understanding. Jiang (2007) distinguishes insufficiency in materially different context; Atalig limits jurisdiction discussion, not this falsity proposition. No contrary treatment of the pin found in targeted search.. Bounded source and citation checks at the campaign cutoff, not a comprehensive citator. Current CourtListener searches hit HTTP 429; prior sealed checks are preserved. No post-cutoff merits law used.",
+        "source_kind": "courtlistener",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "law/research/CA9-SUP-000001/CA9-SUP-000001-ELENA-BENCH-01/CAMP.txt",
+          "sha256": "server_computed",
+          "url": "https://www.courtlistener.com/opinion/787910/united-states-v-demond-jamal-camper/"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "1076–77",
+            "proposition": "Some ambiguity need not preclude a conviction if evidence supports the defendant's actual understanding and knowing false response.",
+            "character": "holding",
+            "status": "usable_limited",
+            "weight": "binding",
+            "reasoning": "Published Sept 22 2004; affirmance on stipulated evidence of understanding. Jiang (2007) distinguishes insufficiency in materially different context; Atalig limits jurisdiction discussion, not this falsity proposition. No contrary treatment of the pin found in targeted search.",
+            "applicability": "Used only for the proposition quoted and its evidentiary or procedural context, not as a predetermined result.",
+            "limitation": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage."
+          }
+        ],
+        "searches": [
+          {
+            "id": "CAMP-direct_history",
+            "kind": "direct_history",
+            "provider": "Public web search and reviewed opinion/rule sources; CourtListener identity lookup where available",
+            "query": "United States v. Camper 384 F.3d 1073 rehearing certiorari and disposition",
+            "scope": "Published Sept 22 2004; affirmance on stipulated evidence of understanding. Jiang (2007) distinguishes insufficiency in materially different context; Atalig limits jurisdiction discussion, not this falsity proposition. No contrary treatment of the pin found in targeted search. Sources consulted: https://law.justia.com/cases/federal/appellate-courts/F3/476/1026/551250/ ; https://openjurist.org/384/f3d/1073/united-states-v-camper",
+            "limitations": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage.",
+            "coverage": "bounded",
+            "searched_at": "2026-11-28",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "CAMP-negative_treatment",
+            "kind": "negative_treatment",
+            "provider": "Public web search and reviewed opinion/rule sources; CourtListener identity lookup where available",
+            "query": "United States v. Camper 384 F.3d 1073 overruled, vacated, superseded and contrary treatment",
+            "scope": "Published Sept 22 2004; affirmance on stipulated evidence of understanding. Jiang (2007) distinguishes insufficiency in materially different context; Atalig limits jurisdiction discussion, not this falsity proposition. No contrary treatment of the pin found in targeted search. Sources consulted: https://law.justia.com/cases/federal/appellate-courts/F3/476/1026/551250/ ; https://openjurist.org/384/f3d/1073/united-states-v-camper",
+            "limitations": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage.",
+            "coverage": "bounded",
+            "searched_at": "2026-11-28",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "CAMP-later_citing",
+            "kind": "later_citing",
+            "provider": "Public web search and reviewed opinion/rule sources; CourtListener identity lookup where available",
+            "query": "384 F.3d 1073 subsequent citing cases and model jury instruction",
+            "scope": "Published Sept 22 2004; affirmance on stipulated evidence of understanding. Jiang (2007) distinguishes insufficiency in materially different context; Atalig limits jurisdiction discussion, not this falsity proposition. No contrary treatment of the pin found in targeted search. Sources consulted: https://law.justia.com/cases/federal/appellate-courts/F3/476/1026/551250/ ; https://openjurist.org/384/f3d/1073/united-states-v-camper",
+            "limitations": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage.",
+            "coverage": "bounded",
+            "searched_at": "2026-11-28",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "court_level": "ca9",
+        "opinion_kind": "combined_reviewed",
+        "publication": "published",
+        "panel_kind": "panel",
+        "identity_lookup": {
+          "provider": "courtlistener",
+          "status": "found",
+          "basis": "Published Sept 22 2004; affirmance on stipulated evidence of understanding. Jiang (2007) distinguishes insufficiency in materially different context; Atalig limits jurisdiction discussion, not this falsity proposition. No contrary treatment of the pin found in targeted search.",
+          "canonical_name": "United States v. Camper",
+          "matched_citation": "384 F.3d 1073",
+          "cluster_id": 787910,
+          "opinion_id": 787910
+        }
+      },
+      {
+        "id": "JIANG",
+        "authority_id": "JIANG",
+        "citation": "United States v. Jiang, 476 F.3d 1026, 1029–31 (9th Cir. 2007)",
+        "decision_date": "2007-01-25",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-11-28",
+        "reviewer": "Elena West (simulated clerk), using same-cutoff sealed review plus current refresh",
+        "identity_status": "verified",
+        "identity_basis": "Full opinion and reporter identity cross-checked with public text and CourtListener citation lookup job 1102beab; Amended Jan 25 2007 (original Jan 10); published reversal on context/falsity; Atalig (2007) notes its agency-jurisdiction discussion did not resolve 1996 amendment. Lee (2018 memorandum) distinguishes evidentiary facts, not overruling. The pin does not impose an absolute recording requirement.",
+        "scope_note": "Amended Jan 25 2007 (original Jan 10); published reversal on context/falsity; Atalig (2007) notes its agency-jurisdiction discussion did not resolve 1996 amendment. Lee (2018 memorandum) distinguishes evidentiary facts, not overruling. The pin does not impose an absolute recording requirement.. Bounded source and citation checks at the campaign cutoff, not a comprehensive citator. Current CourtListener searches hit HTTP 429; prior sealed checks are preserved. No post-cutoff merits law used.",
+        "source_kind": "courtlistener",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "law/research/CA9-SUP-000001/CA9-SUP-000001-ELENA-BENCH-01/JIANG.txt",
+          "sha256": "server_computed",
+          "url": "https://www.courtlistener.com/opinion/796823/united-states-v-qing-chang-jiang-aka-frank-jiang/"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "1029–31",
+            "proposition": "In sufficiency review of false statements, actual context and extrinsic evidence bearing on defendant's understanding matter; reversal on particular insufficient record.",
+            "character": "holding",
+            "status": "usable_limited",
+            "weight": "binding",
+            "reasoning": "Amended Jan 25 2007 (original Jan 10); published reversal on context/falsity; Atalig (2007) notes its agency-jurisdiction discussion did not resolve 1996 amendment. Lee (2018 memorandum) distinguishes evidentiary facts, not overruling. The pin does not impose an absolute recording requirement.",
+            "applicability": "Used only for the proposition quoted and its evidentiary or procedural context, not as a predetermined result.",
+            "limitation": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage."
+          }
+        ],
+        "searches": [
+          {
+            "id": "JIANG-direct_history",
+            "kind": "direct_history",
+            "provider": "Public web search and reviewed opinion/rule sources; CourtListener identity lookup where available",
+            "query": "United States v. Jiang 476 F.3d 1026 rehearing certiorari and disposition",
+            "scope": "Amended Jan 25 2007 (original Jan 10); published reversal on context/falsity; Atalig (2007) notes its agency-jurisdiction discussion did not resolve 1996 amendment. Lee (2018 memorandum) distinguishes evidentiary facts, not overruling. The pin does not impose an absolute recording requirement. Sources consulted: https://caselaw.findlaw.com/court/us-9th-circuit/1935703.html ; https://caselaw.findlaw.com/court/us-9th-circuit/1470112.html",
+            "limitations": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage.",
+            "coverage": "bounded",
+            "searched_at": "2026-11-28",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "JIANG-negative_treatment",
+            "kind": "negative_treatment",
+            "provider": "Public web search and reviewed opinion/rule sources; CourtListener identity lookup where available",
+            "query": "United States v. Jiang 476 F.3d 1026 overruled, vacated, superseded and contrary treatment",
+            "scope": "Amended Jan 25 2007 (original Jan 10); published reversal on context/falsity; Atalig (2007) notes its agency-jurisdiction discussion did not resolve 1996 amendment. Lee (2018 memorandum) distinguishes evidentiary facts, not overruling. The pin does not impose an absolute recording requirement. Sources consulted: https://caselaw.findlaw.com/court/us-9th-circuit/1935703.html ; https://caselaw.findlaw.com/court/us-9th-circuit/1470112.html",
+            "limitations": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage.",
+            "coverage": "bounded",
+            "searched_at": "2026-11-28",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "JIANG-later_citing",
+            "kind": "later_citing",
+            "provider": "Public web search and reviewed opinion/rule sources; CourtListener identity lookup where available",
+            "query": "476 F.3d 1026 subsequent citing cases and model jury instruction",
+            "scope": "Amended Jan 25 2007 (original Jan 10); published reversal on context/falsity; Atalig (2007) notes its agency-jurisdiction discussion did not resolve 1996 amendment. Lee (2018 memorandum) distinguishes evidentiary facts, not overruling. The pin does not impose an absolute recording requirement. Sources consulted: https://caselaw.findlaw.com/court/us-9th-circuit/1935703.html ; https://caselaw.findlaw.com/court/us-9th-circuit/1470112.html",
+            "limitations": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage.",
+            "coverage": "bounded",
+            "searched_at": "2026-11-28",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "court_level": "ca9",
+        "opinion_kind": "combined_reviewed",
+        "publication": "published",
+        "panel_kind": "panel",
+        "identity_lookup": {
+          "provider": "courtlistener",
+          "status": "found",
+          "basis": "Amended Jan 25 2007 (original Jan 10); published reversal on context/falsity; Atalig (2007) notes its agency-jurisdiction discussion did not resolve 1996 amendment. Lee (2018 memorandum) distinguishes evidentiary facts, not overruling. The pin does not impose an absolute recording requirement.",
+          "canonical_name": "United States v. Jiang",
+          "matched_citation": "476 F.3d 1026",
+          "cluster_id": 796823,
+          "opinion_id": 796823
+        }
+      },
+      {
+        "id": "CHAR",
+        "authority_id": "CHAR",
+        "citation": "United States v. Charley, 1 F.4th 637, 643–45 (9th Cir. 2021)",
+        "decision_date": "2021-06-11",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-11-28",
+        "reviewer": "Elena West (simulated clerk), using same-cutoff sealed review plus current refresh",
+        "identity_status": "verified",
+        "identity_basis": "Full opinion and reporter identity cross-checked with public text and CourtListener citation lookup job 1102beab; Published June 11 2021: affirmed false-statement count; vacated two different assault counts and remanded for resentencing. Government conceded the willfulness instruction standard, which the panel applied. Current model instruction 24.10 references Charley for circumstantial proof of knowledge of unlawfulness; do not characterize the footnote as a new categorical holding about all instructions.",
+        "scope_note": "Published June 11 2021: affirmed false-statement count; vacated two different assault counts and remanded for resentencing. Government conceded the willfulness instruction standard, which the panel applied. Current model instruction 24.10 references Charley for circumstantial proof of knowledge of unlawfulness; do not characterize the footnote as a new categorical holding about all instructions. Primrose expressly discusses and leaves open the statutory tension; the new treatment excerpt is reviewed.. Bounded source and citation checks at the campaign cutoff, not a comprehensive citator. Current CourtListener searches hit HTTP 429; prior sealed checks are preserved. No post-cutoff merits law used.",
+        "source_kind": "other_reviewed",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "law/research/CA9-SUP-000001/CA9-SUP-000001-ELENA-BENCH-01/CHAR.txt",
+          "sha256": "server_computed",
+          "url": "https://www.courtlistener.com/opinion/4891025/united-states-v-seraphina-charley/"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "644–45",
+            "proposition": "Circumstantial evidence can establish knowledge of unlawfulness under the instruction applied in Charley; the statutory mens rea tension is not resolved categorically.",
+            "character": "holding",
+            "status": "usable_limited",
+            "weight": "binding",
+            "reasoning": "Published June 11 2021: affirmed false-statement count; vacated two different assault counts and remanded for resentencing. Government conceded the willfulness instruction standard, which the panel applied. Current model instruction 24.10 references Charley for circumstantial proof of knowledge of unlawfulness; do not characterize the footnote as a new categorical holding about all instructions. Primrose (Sept. 22, 2026), slip op. 10 n.3, expressly leaves tension unresolved. Retain only the case-specific circumstantial inference proposition.",
+            "applicability": "Used only for the proposition quoted and its evidentiary or procedural context, not as a predetermined result.",
+            "limitation": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage. Charley n.5 and Primrose n.3 do not establish a categorical resolution; evaluate both standards if necessary."
+          }
+        ],
+        "searches": [
+          {
+            "id": "CHAR-direct_history",
+            "kind": "direct_history",
+            "provider": "Public web search and reviewed opinion/rule sources; CourtListener identity lookup where available",
+            "query": "United States v. Charley 1 F.4th 637 rehearing certiorari and disposition",
+            "scope": "Published June 11 2021: affirmed false-statement count; vacated two different assault counts and remanded for resentencing. Government conceded the willfulness instruction standard, which the panel applied. Current model instruction 24.10 references Charley for circumstantial proof of knowledge of unlawfulness; do not characterize the footnote as a new categorical holding about all instructions. Sources consulted: https://www3.ce9.uscourts.gov/jury-instructions/node/1168 ; https://cdn.ca9.uscourts.gov/datastore/opinions/2021/06/11/19-10133.pdf",
+            "limitations": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage.",
+            "coverage": "bounded",
+            "searched_at": "2026-11-28",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "CHAR-negative_treatment",
+            "kind": "negative_treatment",
+            "provider": "Public web search and reviewed opinion/rule sources; CourtListener identity lookup where available",
+            "query": "United States v. Charley 1 F.4th 637 overruled, vacated, superseded and contrary treatment",
+            "scope": "Published June 11 2021: affirmed false-statement count; vacated two different assault counts and remanded for resentencing. Government conceded the willfulness instruction standard, which the panel applied. Current model instruction 24.10 references Charley for circumstantial proof of knowledge of unlawfulness; do not characterize the footnote as a new categorical holding about all instructions. Sources consulted: https://www3.ce9.uscourts.gov/jury-instructions/node/1168 ; https://cdn.ca9.uscourts.gov/datastore/opinions/2021/06/11/19-10133.pdf",
+            "limitations": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage.",
+            "coverage": "bounded",
+            "searched_at": "2026-11-28",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "CHAR-later_citing",
+            "kind": "later_citing",
+            "provider": "Public web search and reviewed opinion/rule sources; CourtListener identity lookup where available",
+            "query": "1 F.4th 637 subsequent citing cases and model jury instruction",
+            "scope": "Published June 11 2021: affirmed false-statement count; vacated two different assault counts and remanded for resentencing. Government conceded the willfulness instruction standard, which the panel applied. Current model instruction 24.10 references Charley for circumstantial proof of knowledge of unlawfulness; do not characterize the footnote as a new categorical holding about all instructions. Sources consulted: https://www3.ce9.uscourts.gov/jury-instructions/node/1168 ; https://cdn.ca9.uscourts.gov/datastore/opinions/2021/06/11/19-10133.pdf",
+            "limitations": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage.",
+            "coverage": "bounded",
+            "searched_at": "2026-11-28",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "CHAR-refresh-2026",
+            "kind": "later_citing",
+            "provider": "Official Ninth Circuit opinion; web search",
+            "query": "United States v Charley 1 F.4th 637 644 645 common sense inferences false statement Ninth Circuit; United States v Primrose 24-1462 September 22 2026 false statements willfulness opinion rehearing",
+            "scope": "Primrose slip pp.9–10 and n.3; published panel, conspiracy; reviewed official PDF page 10 image and text.",
+            "limitations": "Bounded source and citation checks at the campaign cutoff, not a comprehensive citator. Current CourtListener searches hit HTTP 429; prior sealed checks are preserved. No post-cutoff merits law used.",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "coverage": "bounded",
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [
+          {
+            "search_id": "CHAR-refresh-2026",
+            "pin_id": "P1",
+            "date": "2026-09-22",
+            "citation": "United States v. Primrose, No. 24-1462 (9th Cir. Sept. 22, 2026)",
+            "court": "ca9",
+            "relation": "limited",
+            "operative": false,
+            "locator": "slip op. 10 n.3",
+            "quote": "There is tension in our precedent about the proper mens rea standard",
+            "analysis": "Expressly acknowledges competing mens rea formulations and leaves them unresolved because no instruction challenge; applies the more demanding knowledge-of-unlawfulness instruction and follows circumstantial-evidence principle. No overruling of narrow Charley proposition.",
+            "source": {
+              "path": "law/research/CA9-SUP-000001/CA9-SUP-000001-ELENA-BENCH-01/treatment-CHAR-Primrose.txt",
+              "sha256": "server_computed",
+              "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/09/22/24-1462.pdf"
+            }
+          }
+        ],
+        "court_level": "ca9",
+        "opinion_kind": "majority",
+        "publication": "published",
+        "panel_kind": "panel",
+        "identity_lookup": {
+          "provider": "official",
+          "status": "found",
+          "basis": "Published June 11 2021: affirmed false-statement count; vacated two different assault counts and remanded for resentencing. Government conceded the willfulness instruction standard, which the panel applied. Current model instruction 24.10 references Charley for circumstantial proof of knowledge of unlawfulness; do not characterize the footnote as a new categorical holding about all instructions.",
+          "canonical_name": "United States v. Charley",
+          "matched_citation": "1 F.4th 637",
+          "official_url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2021/06/11/19-10133.pdf"
+        }
+      },
+      {
+        "id": "GAUD",
+        "authority_id": "GAUD",
+        "citation": "United States v. Gaudin, 515 U.S. 506, 522–23 (1995)",
+        "decision_date": "1995-06-19",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-11-28",
+        "reviewer": "Elena West (simulated clerk), using same-cutoff sealed review plus current refresh",
+        "identity_status": "verified",
+        "identity_basis": "Full opinion and reporter identity cross-checked with public text and CourtListener citation lookup job 1102beab; Supreme Court June 19 1995 affirmed; jury determines materiality as element. Neder (1999) allows harmless-error review of omitted element; does not displace the jury allocation. This appeal does not allege omission or demand structural reversal.",
+        "scope_note": "Supreme Court June 19 1995 affirmed; jury determines materiality as element. Neder (1999) allows harmless-error review of omitted element; does not displace the jury allocation. This appeal does not allege omission or demand structural reversal.. Bounded source and citation checks at the campaign cutoff, not a comprehensive citator. Current CourtListener searches hit HTTP 429; prior sealed checks are preserved. No post-cutoff merits law used.",
+        "source_kind": "other_reviewed",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "law/research/CA9-SUP-000001/CA9-SUP-000001-ELENA-BENCH-01/GAUD.txt",
+          "sha256": "server_computed",
+          "url": "https://www.law.cornell.edu/supremecourt/text/515/506"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "522–23",
+            "proposition": "Jury, not judge, must decide materiality as an element beyond reasonable doubt.",
+            "character": "holding",
+            "status": "usable_limited",
+            "weight": "binding",
+            "reasoning": "Supreme Court June 19 1995 affirmed; jury determines materiality as element. Neder (1999) allows harmless-error review of omitted element; does not displace the jury allocation. This appeal does not allege omission or demand structural reversal.",
+            "applicability": "Used only for the proposition quoted and its evidentiary or procedural context, not as a predetermined result.",
+            "limitation": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage."
+          }
+        ],
+        "searches": [
+          {
+            "id": "GAUD-direct_history",
+            "kind": "direct_history",
+            "provider": "Public web search and reviewed opinion/rule sources; CourtListener identity lookup where available",
+            "query": "United States v. Gaudin 515 U.S. 506 rehearing certiorari and disposition",
+            "scope": "Supreme Court June 19 1995 affirmed; jury determines materiality as element. Neder (1999) allows harmless-error review of omitted element; does not displace the jury allocation. This appeal does not allege omission or demand structural reversal. Sources consulted: https://www.law.cornell.edu/supreme_court/text/527/1 ; https://www.law.cornell.edu/supct/html/97-1985.ZO.html",
+            "limitations": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage.",
+            "coverage": "bounded",
+            "searched_at": "2026-11-28",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "GAUD-negative_treatment",
+            "kind": "negative_treatment",
+            "provider": "Public web search and reviewed opinion/rule sources; CourtListener identity lookup where available",
+            "query": "United States v. Gaudin 515 U.S. 506 overruled, vacated, superseded and contrary treatment",
+            "scope": "Supreme Court June 19 1995 affirmed; jury determines materiality as element. Neder (1999) allows harmless-error review of omitted element; does not displace the jury allocation. This appeal does not allege omission or demand structural reversal. Sources consulted: https://www.law.cornell.edu/supreme_court/text/527/1 ; https://www.law.cornell.edu/supct/html/97-1985.ZO.html",
+            "limitations": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage.",
+            "coverage": "bounded",
+            "searched_at": "2026-11-28",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "GAUD-later_citing",
+            "kind": "later_citing",
+            "provider": "Public web search and reviewed opinion/rule sources; CourtListener identity lookup where available",
+            "query": "515 U.S. 506 subsequent citing cases and model jury instruction",
+            "scope": "Supreme Court June 19 1995 affirmed; jury determines materiality as element. Neder (1999) allows harmless-error review of omitted element; does not displace the jury allocation. This appeal does not allege omission or demand structural reversal. Sources consulted: https://www.law.cornell.edu/supreme_court/text/527/1 ; https://www.law.cornell.edu/supct/html/97-1985.ZO.html",
+            "limitations": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage.",
+            "coverage": "bounded",
+            "searched_at": "2026-11-28",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "court_level": "scotus",
+        "opinion_kind": "majority",
+        "publication": "published",
+        "panel_kind": "full_court",
+        "identity_lookup": {
+          "provider": "official",
+          "status": "found",
+          "basis": "Supreme Court June 19 1995 affirmed; jury determines materiality as element. Neder (1999) allows harmless-error review of omitted element; does not displace the jury allocation. This appeal does not allege omission or demand structural reversal.",
+          "canonical_name": "United States v. Gaudin",
+          "matched_citation": "515 U.S. 506",
+          "official_url": "https://www.govinfo.gov/app/details/USREPORTS-515/USREPORTS-515-506"
+        }
+      },
+      {
+        "id": "PETER",
+        "authority_id": "PETER",
+        "citation": "United States v. Peterson, 538 F.3d 1064, 1072 (9th Cir. 2008)",
+        "decision_date": "2008-08-13",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-11-28",
+        "reviewer": "Elena West (simulated clerk), using same-cutoff sealed review plus current refresh",
+        "identity_status": "verified",
+        "identity_basis": "Full opinion and reporter identity cross-checked with public text and CourtListener citation lookup job 1102beab; Published Ninth Circuit opinion; the common-law materiality standard is directly explained. Current Ninth Circuit model instruction 24.10 cites Peterson for this exact proposition. No contrary treatment of that standard found in targeted search.",
+        "scope_note": "Published Ninth Circuit opinion; the common-law materiality standard is directly explained. Current Ninth Circuit model instruction 24.10 cites Peterson for this exact proposition. No contrary treatment of that standard found in targeted search.. Bounded source and citation checks at the campaign cutoff, not a comprehensive citator. Current CourtListener searches hit HTTP 429; prior sealed checks are preserved. No post-cutoff merits law used.",
+        "source_kind": "courtlistener",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "law/research/CA9-SUP-000001/CA9-SUP-000001-ELENA-BENCH-01/PETER.txt",
+          "sha256": "server_computed",
+          "url": "https://www.courtlistener.com/opinion/1443107/united-states-v-peterson/"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "1072",
+            "proposition": "Objective materiality capability standard, not actual influence; Peterson considered plain error in instruction and sufficiency in its context.",
+            "character": "holding",
+            "status": "usable_limited",
+            "weight": "binding",
+            "reasoning": "Published Ninth Circuit opinion; the common-law materiality standard is directly explained. Current Ninth Circuit model instruction 24.10 cites Peterson for this exact proposition. No contrary treatment of that standard found in targeted search.",
+            "applicability": "Used only for the proposition quoted and its evidentiary or procedural context, not as a predetermined result.",
+            "limitation": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage."
+          }
+        ],
+        "searches": [
+          {
+            "id": "PETER-direct_history",
+            "kind": "direct_history",
+            "provider": "Public web search and reviewed opinion/rule sources; CourtListener identity lookup where available",
+            "query": "United States v. Peterson 538 F.3d 1064 rehearing certiorari and disposition",
+            "scope": "Published Ninth Circuit opinion; the common-law materiality standard is directly explained. Current Ninth Circuit model instruction 24.10 cites Peterson for this exact proposition. No contrary treatment of that standard found in targeted search. Sources consulted: https://www3.ce9.uscourts.gov/jury-instructions/node/1168",
+            "limitations": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage.",
+            "coverage": "bounded",
+            "searched_at": "2026-11-28",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "PETER-negative_treatment",
+            "kind": "negative_treatment",
+            "provider": "Public web search and reviewed opinion/rule sources; CourtListener identity lookup where available",
+            "query": "United States v. Peterson 538 F.3d 1064 overruled, vacated, superseded and contrary treatment",
+            "scope": "Published Ninth Circuit opinion; the common-law materiality standard is directly explained. Current Ninth Circuit model instruction 24.10 cites Peterson for this exact proposition. No contrary treatment of that standard found in targeted search. Sources consulted: https://www3.ce9.uscourts.gov/jury-instructions/node/1168",
+            "limitations": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage.",
+            "coverage": "bounded",
+            "searched_at": "2026-11-28",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "PETER-later_citing",
+            "kind": "later_citing",
+            "provider": "Public web search and reviewed opinion/rule sources; CourtListener identity lookup where available",
+            "query": "538 F.3d 1064 subsequent citing cases and model jury instruction",
+            "scope": "Published Ninth Circuit opinion; the common-law materiality standard is directly explained. Current Ninth Circuit model instruction 24.10 cites Peterson for this exact proposition. No contrary treatment of that standard found in targeted search. Sources consulted: https://www3.ce9.uscourts.gov/jury-instructions/node/1168",
+            "limitations": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage.",
+            "coverage": "bounded",
+            "searched_at": "2026-11-28",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "court_level": "ca9",
+        "opinion_kind": "combined_reviewed",
+        "publication": "published",
+        "panel_kind": "panel",
+        "identity_lookup": {
+          "provider": "courtlistener",
+          "status": "found",
+          "basis": "Published Ninth Circuit opinion; the common-law materiality standard is directly explained. Current Ninth Circuit model instruction 24.10 cites Peterson for this exact proposition. No contrary treatment of that standard found in targeted search.",
+          "canonical_name": "United States v. Peterson",
+          "matched_citation": "538 F.3d 1064",
+          "cluster_id": 1443107,
+          "opinion_id": 1443107
+        }
+      },
+      {
+        "id": "BURKS",
+        "authority_id": "BURKS",
+        "citation": "Burks v. United States, 437 U.S. 1, 18 (1978)",
+        "decision_date": "1978-06-14",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-02",
+        "reviewer": "Elena West (simulated clerk), using same-cutoff sealed review plus current refresh",
+        "identity_status": "verified",
+        "identity_basis": "Supreme Court majority reversed and remanded; distinguish trial error and the all-admitted-evidence rule of Lockhart; no exclusion challenge here.",
+        "scope_note": "Supreme Court majority reversed and remanded; distinguish trial error and the all-admitted-evidence rule of Lockhart; no exclusion challenge here.. Bounded source and citation checks at the campaign cutoff, not a comprehensive citator. Current CourtListener searches hit HTTP 429; prior sealed checks are preserved. No post-cutoff merits law used.",
+        "source_kind": "other_reviewed",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "law/research/CA9-SUP-000001/CA9-SUP-000001-ELENA-BENCH-01/BURKS.txt",
+          "sha256": "server_computed",
+          "url": "https://www.law.cornell.edu/supremecourt/text/437/1"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "18",
+            "proposition": "Reversal solely for legally insufficient evidence requires acquittal, not a second opportunity to prove guilt.",
+            "character": "holding",
+            "status": "usable_limited",
+            "weight": "binding",
+            "reasoning": "Supreme Court majority reversed and remanded; distinguish trial error and the all-admitted-evidence rule of Lockhart; no exclusion challenge here.",
+            "applicability": "Reversal solely for legally insufficient evidence requires acquittal, not a second opportunity to prove guilt.",
+            "limitation": "Bounded source and citation checks at the campaign cutoff, not a comprehensive citator. Current CourtListener searches hit HTTP 429; prior sealed checks are preserved. No post-cutoff merits law used."
+          }
+        ],
+        "searches": [
+          {
+            "id": "BURKS-direct_history",
+            "kind": "direct_history",
+            "provider": "Public primary-source and web review",
+            "query": "Burks v United States 437 US 1 June 14 1978 govinfo decision",
+            "scope": "Supreme Court majority reversed and remanded; distinguish trial error and the all-admitted-evidence rule of Lockhart; no exclusion challenge here.",
+            "limitations": "Bounded source and citation checks at the campaign cutoff, not a comprehensive citator. Current CourtListener searches hit HTTP 429; prior sealed checks are preserved. No post-cutoff merits law used.",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "coverage": "bounded",
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "BURKS-negative_treatment",
+            "kind": "negative_treatment",
+            "provider": "Public primary-source and web review",
+            "query": "Burks v United States 437 U.S. 1 18 overruled subsequent treatment Lockhart Nelson insufficiency",
+            "scope": "Supreme Court majority reversed and remanded; distinguish trial error and the all-admitted-evidence rule of Lockhart; no exclusion challenge here.",
+            "limitations": "Bounded source and citation checks at the campaign cutoff, not a comprehensive citator. Current CourtListener searches hit HTTP 429; prior sealed checks are preserved. No post-cutoff merits law used.",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "coverage": "bounded",
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "BURKS-later_citing",
+            "kind": "later_citing",
+            "provider": "Public primary-source and web review",
+            "query": "Burks 437 U.S. 1 18 Lockhart Nelson all evidence admitted subsequent treatment",
+            "scope": "Supreme Court majority reversed and remanded; distinguish trial error and the all-admitted-evidence rule of Lockhart; no exclusion challenge here.",
+            "limitations": "Bounded source and citation checks at the campaign cutoff, not a comprehensive citator. Current CourtListener searches hit HTTP 429; prior sealed checks are preserved. No post-cutoff merits law used.",
+            "searched_at": "2026-12-02",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "coverage": "bounded",
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [
+          {
+            "search_id": "BURKS-later_citing",
+            "pin_id": "P1",
+            "date": "1988-11-14",
+            "citation": "Lockhart v. Nelson, 488 U.S. 33 (1988)",
+            "court": "scotus",
+            "relation": "distinguished",
+            "operative": false,
+            "locator": "40–41",
+            "quote": "a reviewing court must consider all of the evidence admitted by the trial court",
+            "analysis": "Retrial may follow trial error when all admitted evidence was sufficient. Denslow raises sufficiency on the admitted record, not erroneous admission.",
+            "source": {
+              "path": "law/research/CA9-SUP-000001/CA9-SUP-000001-ELENA-BENCH-01/treatment-BURKS-Lockhart.txt",
+              "sha256": "server_computed",
+              "url": "https://www.law.cornell.edu/supremecourt/text/488/33"
+            }
+          }
+        ],
+        "court_level": "scotus",
+        "opinion_kind": "majority",
+        "publication": "published",
+        "panel_kind": "full_court",
+        "identity_lookup": {
+          "provider": "official",
+          "status": "found",
+          "basis": "GovInfo reporter identity and Cornell opinion text checked; CourtListener search throttled.",
+          "canonical_name": "Burks v. United States",
+          "matched_citation": "437 U.S. 1",
+          "official_url": "https://www.govinfo.gov/app/details/USREPORTS-437/USREPORTS-437-1"
+        }
+      }
+    ],
+    "document_audits": [
+      {
+        "id": "CA9-SUP-000001-ELENA-BENCH-01",
+        "reviewer": "Elena West (simulated clerk)",
+        "method": "Full conventional citations mapped and exact offsets computed; current CourtListener identity audit d3863b55, sealed and public-source verification; no short citations",
+        "scope": "CourtListener citation analysis job d3863b55 matched all six cited cases (six clusters, zero unresolved in that query); read Jiang opinion 796823, Camper 787910 and Peterson 1443107 by opinion ID. Charley opinion ID 4891025 returned short text without the relevant passage; reviewed published official source excerpt and full opinion text via Justia instead. Further identity lookups for Burks, Primrose, Musacchio and Gaudin were throttled. Jiang opinions-cited query cbd7c424 returned ten edges, not ten substantively read opinions. Prior sealed review remains the basis for sources not freshly read. Public searches of Jiang/Camper, the circuit model instruction, Musacchio/Burks, Charley and Primrose identified the material Primrose limitation, and Lockhart's distinction. No claim of exhaustive negative history or review of every citing opinion.",
+        "status": "passed",
+        "unresolved": [],
+        "occurrences": [
+          {
+            "id": "O1",
+            "page": 2,
+            "offset": 82,
+            "text": "18 U.S.C. § 3231",
+            "authority_id": "CRJUR",
+            "pin_id": "P1",
+            "form": "statute"
+          },
+          {
+            "id": "O2",
+            "page": 2,
+            "offset": 326,
+            "text": "28 U.S.C. § 1291",
+            "authority_id": "JUR",
+            "pin_id": "P1",
+            "form": "statute"
+          },
+          {
+            "id": "O3",
+            "page": 2,
+            "offset": 383,
+            "text": "Fed. R. App. P. 4(b)(1)(A)",
+            "authority_id": "AP4",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O4",
+            "page": 2,
+            "offset": 983,
+            "text": "Fed. R. Crim. P. 29(c)(1)",
+            "authority_id": "R29",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O5",
+            "page": 2,
+            "offset": 1297,
+            "text": "Musacchio v. United States, 577 U.S. 237, 243 (2016)",
+            "authority_id": "MUS",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O6",
+            "page": 4,
+            "offset": 35,
+            "text": "18 U.S.C. § 1001(a)(2)",
+            "authority_id": "STAT",
+            "pin_id": "P1",
+            "form": "statute"
+          },
+          {
+            "id": "O7",
+            "page": 4,
+            "offset": 261,
+            "text": "United States v. Camper, 384 F.3d 1073, 1076–77 (9th Cir. 2004)",
+            "authority_id": "CAMP",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O8",
+            "page": 4,
+            "offset": 547,
+            "text": "United States v. Jiang, 476 F.3d 1026, 1029–31 (9th Cir. 2007)",
+            "authority_id": "JIANG",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O9",
+            "page": 5,
+            "offset": 50,
+            "text": "United States v. Charley, 1 F.4th 637, 643–45 (9th Cir. 2021)",
+            "authority_id": "CHAR",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O10",
+            "page": 6,
+            "offset": 16,
+            "text": "United States v. Gaudin, 515 U.S. 506, 522–23 (1995)",
+            "authority_id": "GAUD",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O11",
+            "page": 6,
+            "offset": 189,
+            "text": "United States v. Peterson, 538 F.3d 1064, 1072 (9th Cir. 2008)",
+            "authority_id": "PETER",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O12",
+            "page": 7,
+            "offset": 729,
+            "text": "Burks v. United States, 437 U.S. 1, 18 (1978)",
+            "authority_id": "BURKS",
+            "pin_id": "P1",
+            "form": "full"
+          }
+        ]
+      }
+    ],
+    "issue_searches": [
+      {
+        "issue_id": "I1",
+        "lane": "appellant",
+        "query": "Ninth Circuit false statement sufficiency Jiang context extrinsic evidence; ambiguous question Camper; Lee subsequent",
+        "provider": "Public opinion text and CourtListener citation lookup",
+        "through": "2026-11-27",
+        "limitations": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage.",
+        "findings": "Reviewed Jiang's case-specific reversal, contextual interpretation, Lee distinction and Atalig jurisdiction limitation; no automatic defense from ambiguity. Current search discovered Primrose's expressly unresolved mens rea tension, and Burks/Lockhart remedy distinction; see memorandum and treatment snapshots. CourtListener citation analysis job d3863b55 matched all six cited cases (six clusters, zero unresolved in that query); read Jiang opinion 796823, Camper 787910 and Peterson 1443107 by opinion ID. Charley opinion ID 4891025 returned short text without the relevant passage; reviewed published official source excerpt and full opinion text via Justia instead. Further identity lookups for Burks, Primrose, Musacchio and Gaudin were throttled. Jiang opinions-cited query cbd7c424 returned ten edges, not ten substantively read opinions. Prior sealed review remains the basis for sources not freshly read. Public searches of Jiang/Camper, the circuit model instruction, Musacchio/Burks, Charley and Primrose identified the material Primrose limitation, and Lockhart's distinction. No claim of exhaustive negative history or review of every citing opinion.",
+        "unresolved": []
+      },
+      {
+        "issue_id": "I1",
+        "lane": "appellee",
+        "query": "Camper factfinder interpretation Charley common sense inferences Peterson materiality Gaudin Musacchio",
+        "provider": "Public original opinion sources, CourtListener and court model jury instructions",
+        "through": "2026-11-27",
+        "limitations": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage.",
+        "findings": "Evidence viewed favorably to verdict; actual statement and required mental state remain contested; capability of influence does not require actual reliance. Current search discovered Primrose's expressly unresolved mens rea tension, and Burks/Lockhart remedy distinction; see memorandum and treatment snapshots. CourtListener citation analysis job d3863b55 matched all six cited cases (six clusters, zero unresolved in that query); read Jiang opinion 796823, Camper 787910 and Peterson 1443107 by opinion ID. Charley opinion ID 4891025 returned short text without the relevant passage; reviewed published official source excerpt and full opinion text via Justia instead. Further identity lookups for Burks, Primrose, Musacchio and Gaudin were throttled. Jiang opinions-cited query cbd7c424 returned ten edges, not ten substantively read opinions. Prior sealed review remains the basis for sources not freshly read. Public searches of Jiang/Camper, the circuit model instruction, Musacchio/Burks, Charley and Primrose identified the material Primrose limitation, and Lockhart's distinction. No claim of exhaustive negative history or review of every citing opinion.",
+        "unresolved": []
+      },
+      {
+        "issue_id": "I1",
+        "lane": "adverse",
+        "query": "Jiang Camper Atalig Lee; Charley Ajoku Bryan; Peterson Gaudin Neder; Musacchio subsequent sufficiency and negative treatment",
+        "provider": "Public opinion/rule text and bounded web queries",
+        "through": "2026-11-27",
+        "limitations": "Bounded public primary-text and exact-reporter/name searches through the provisional cutoff; CourtListener API throttled during some additional lookups. Not a comprehensive citator certification. No contrary material candidate identified among reviewed results; later and uncaptured results remain outside coverage.",
+        "findings": "Atalig limits jurisdiction discussion, not relevant pins. Neder permits harmless error, not challenged here. Charley affirmed false-statement count while vacating unrelated counts; willfulness instruction concession limits its use. Ajoku earlier judgment vacated; not cited as controlling. Current search discovered Primrose's expressly unresolved mens rea tension, and Burks/Lockhart remedy distinction; see memorandum and treatment snapshots. CourtListener citation analysis job d3863b55 matched all six cited cases (six clusters, zero unresolved in that query); read Jiang opinion 796823, Camper 787910 and Peterson 1443107 by opinion ID. Charley opinion ID 4891025 returned short text without the relevant passage; reviewed published official source excerpt and full opinion text via Justia instead. Further identity lookups for Burks, Primrose, Musacchio and Gaudin were throttled. Jiang opinions-cited query cbd7c424 returned ten edges, not ten substantively read opinions. Prior sealed review remains the basis for sources not freshly read. Public searches of Jiang/Camper, the circuit model instruction, Musacchio/Burks, Charley and Primrose identified the material Primrose limitation, and Lockhart's distinction. No claim of exhaustive negative history or review of every citing opinion.",
+        "unresolved": []
+      }
+    ]
+  }
+}
