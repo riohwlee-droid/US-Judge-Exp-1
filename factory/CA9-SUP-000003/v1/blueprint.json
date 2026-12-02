@@ -1275,7 +1275,30 @@
         "CA9-SUP-000003-IDX"
       ],
       "access": "judge",
-      "status": "filed"
+      "status": "filed",
+      "sections": {
+        "table_of_contents": {
+          "page": 2,
+          "heading": "TABLE OF CONTENTS"
+        },
+        "table_of_authorities": {
+          "page": 3,
+          "heading": "TABLE OF AUTHORITIES"
+        },
+        "argument": {
+          "page": 12,
+          "heading": "ARGUMENT"
+        },
+        "conclusion": {
+          "page": 17,
+          "heading": "CONCLUSION AND ALTERNATIVE RELIEF"
+        },
+        "certificate": {
+          "page": 18,
+          "heading": "CERTIFICATES"
+        }
+      },
+      "body_words_reviewed": 2856
     },
     {
       "id": "CA9-SUP-000003-REPLY",
@@ -1290,7 +1313,30 @@
         "CA9-SUP-000003-ANSWER"
       ],
       "access": "judge",
-      "status": "filed"
+      "status": "filed",
+      "sections": {
+        "table_of_contents": {
+          "page": 1,
+          "heading": "TABLE OF CONTENTS"
+        },
+        "table_of_authorities": {
+          "page": 2,
+          "heading": "TABLE OF AUTHORITIES"
+        },
+        "argument": {
+          "page": 3,
+          "heading": "ARGUMENT"
+        },
+        "conclusion": {
+          "page": 7,
+          "heading": "CONCLUSION"
+        },
+        "certificate": {
+          "page": 8,
+          "heading": "CERTIFICATES"
+        }
+      },
+      "body_words_reviewed": 1023
     },
     {
       "id": "CA9-SUP-000003-AD",
@@ -2643,6 +2689,204 @@
         {
           "cite": "2-ER-165",
           "quote": "Dated August 10, 2026."
+        }
+      ]
+    },
+    {
+      "id": "A083",
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 6,
+      "quote": "who acknowledged receipt",
+      "fact_id": "F08",
+      "speaker_id": "DC",
+      "asserted_value": "received forwarded overtime inquiry",
+      "unit": "knowledge",
+      "mode": "allegation",
+      "dispute_basis": "",
+      "record_cites": [
+        {
+          "cite": "2-ER-139",
+          "quote": "Received. The two-hour estimate may have been carried forward when the labor entry was approved."
+        }
+      ]
+    },
+    {
+      "id": "A084",
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 6,
+      "quote": "a gross adjustment of $84.",
+      "fact_id": "F10",
+      "speaker_id": "DC",
+      "asserted_value": "84.00",
+      "unit": "USD",
+      "mode": "allegation",
+      "dispute_basis": "",
+      "record_cites": [
+        {
+          "cite": "2-ER-146",
+          "quote": "Adjustment gross: $84.00."
+        }
+      ]
+    },
+    {
+      "id": "A085",
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 7,
+      "quote": "an unverified qualification entry for Vardon",
+      "fact_id": "F13",
+      "speaker_id": "DC",
+      "asserted_value": "unverified",
+      "unit": "spreadsheet entry",
+      "mode": "allegation",
+      "dispute_basis": "",
+      "record_cites": [
+        {
+          "cite": "2-ER-150",
+          "quote": "Qualification field for M. Vardon: unverified."
+        }
+      ]
+    },
+    {
+      "id": "A086",
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 7,
+      "quote": "had declined two optional Saturday requests",
+      "fact_id": "F15",
+      "speaker_id": "DC",
+      "asserted_value": "2",
+      "unit": "count",
+      "mode": "allegation",
+      "dispute_basis": "",
+      "record_cites": [
+        {
+          "cite": "2-ER-151",
+          "quote": "She declined two optional Saturday assignments."
+        }
+      ]
+    },
+    {
+      "id": "A087",
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 8,
+      "quote": "Vardon's employment ended March 15, 2024.",
+      "fact_id": "F20",
+      "speaker_id": "DC",
+      "asserted_value": "2024-03-15",
+      "unit": "date",
+      "mode": "allegation",
+      "dispute_basis": "",
+      "record_cites": [
+        {
+          "cite": "2-ER-159",
+          "quote": "Your employment ends on March 15, 2024."
+        }
+      ]
+    },
+    {
+      "id": "A088",
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 8,
+      "quote": "No immediate regular replacement was hired.",
+      "fact_id": "F21",
+      "speaker_id": "DC",
+      "asserted_value": "none",
+      "unit": "staffing",
+      "mode": "allegation",
+      "dispute_basis": "",
+      "record_cites": [
+        {
+          "cite": "2-ER-160",
+          "quote": "Immediate replacement hire: none."
+        }
+      ]
+    },
+    {
+      "id": "A089",
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 4,
+      "quote": "July 17, 2026",
+      "fact_id": "F25",
+      "speaker_id": "DC",
+      "asserted_value": "2026-07-17",
+      "unit": "date",
+      "mode": "allegation",
+      "dispute_basis": "",
+      "record_cites": [
+        {
+          "cite": "1-ER-1",
+          "quote": "FINAL JUDGMENT — JULY 17, 2026"
+        }
+      ]
+    },
+    {
+      "id": "A090",
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 4,
+      "quote": "August 10, 2026.",
+      "fact_id": "F26",
+      "speaker_id": "DC",
+      "asserted_value": "2026-08-10",
+      "unit": "date",
+      "mode": "allegation",
+      "dispute_basis": "",
+      "record_cites": [
+        {
+          "cite": "2-ER-165",
+          "quote": "Dated August 10, 2026."
+        }
+      ]
+    },
+    {
+      "id": "A091",
+      "document_id": "CA9-SUP-000003-REPLY",
+      "page": 4,
+      "quote": "asserted the overtime owed for actual work",
+      "fact_id": "F07",
+      "speaker_id": "PC",
+      "asserted_value": "unpaid Saturday hours and overtime",
+      "unit": "subject",
+      "mode": "allegation",
+      "dispute_basis": "",
+      "record_cites": [
+        {
+          "cite": "2-ER-137",
+          "quote": "I want to make sure I am getting the overtime I am owed for the hours I actually work."
+        }
+      ]
+    },
+    {
+      "id": "A092",
+      "document_id": "CA9-SUP-000003-REPLY",
+      "page": 5,
+      "quote": "The manager acknowledged the forwarded inquiry.",
+      "fact_id": "F08",
+      "speaker_id": "PC",
+      "asserted_value": "received forwarded overtime inquiry",
+      "unit": "knowledge",
+      "mode": "allegation",
+      "dispute_basis": "",
+      "record_cites": [
+        {
+          "cite": "2-ER-139",
+          "quote": "Received. The two-hour estimate may have been carried forward when the labor entry was approved."
+        }
+      ]
+    },
+    {
+      "id": "A093",
+      "document_id": "CA9-SUP-000003-REPLY",
+      "page": 5,
+      "quote": "a gross adjustment of $84.",
+      "fact_id": "F10",
+      "speaker_id": "PC",
+      "asserted_value": "84.00",
+      "unit": "USD",
+      "mode": "allegation",
+      "dispute_basis": "",
+      "record_cites": [
+        {
+          "cite": "2-ER-146",
+          "quote": "Adjustment gross: $84.00."
         }
       ]
     }
@@ -4254,7 +4498,7 @@
     "findings": "Kasten majority adopts objective fair notice in content and context and leaves internal-recipient question open; Ninth en banc Lambert expressly includes internal complaints and withdraws 1998 panel. Need separately evaluate actual prejudice and both sides, and complete subsequent treatment before use. No assertion that all relevant authority cleared."
   },
   "production_progress": {
-    "status": "partial_originals",
+    "status": "all_original_text_authored_pending_legal_audit",
     "originals_authored": [
       "CA9-SUP-000003-CONF",
       "CA9-SUP-000003-ORDER",
@@ -4280,10 +4524,12 @@
       "CA9-SUP-000003-TD",
       "CA9-SUP-000003-BRORD",
       "CA9-SUP-000003-AD",
-      "CA9-SUP-000003-OPEN"
+      "CA9-SUP-000003-OPEN",
+      "CA9-SUP-000003-ANSWER",
+      "CA9-SUP-000003-REPLY"
     ],
-    "original_pages": 240,
-    "note": "25 authored original documents, 240 logical pages, including 18-page appellant opening brief with conventional citations and source-checked record anchors. Legal source review, citation tags and treatment audit remain pending; do not regard as legally validated or sealed. Appellee and reply briefs remain.",
+    "original_pages": 266,
+    "note": "All 27 originals (266 logical pages), 174 excerpt pages and 6 index pages authored. Answer and reply now complete with checked record references. Case-law/statute source snapshots, legal tags, proposition-specific later treatment, citation audit and final review remain pending; no seal or legal gate claimed.",
     "trial_draft": {
       "path": "factory/CA9-SUP-000003/v1/drafts/TRIAL-pages-001-032.md",
       "anchors_path": "factory/CA9-SUP-000003/v1/drafts/TRIAL-pages-001-032-anchors.json",
@@ -4680,6 +4926,402 @@
     {
       "document_id": "CA9-SUP-000003-OPEN",
       "page": 16,
+      "cite": "2-ER-120",
+      "quote": "The jury has answered Question 1 NO"
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 4,
+      "cite": "1-ER-1",
+      "quote": "FINAL JUDGMENT — JULY 17, 2026"
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 4,
+      "cite": "2-ER-165",
+      "quote": "Dated August 10, 2026."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 4,
+      "cite": "2-ER-169",
+      "quote": "No motion altering, amending or seeking a new trial of the judgment is recorded through the notice date."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 5,
+      "cite": "2-ER-122",
+      "quote": "The February 3 service ticket reflected four hours of work"
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 5,
+      "cite": "2-ER-172",
+      "quote": "No particular complaint form is required for a payroll correction."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 5,
+      "cite": "2-ER-137",
+      "quote": "I want to make sure I am getting the overtime I am owed for the hours I actually work."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 6,
+      "cite": "2-ER-138",
+      "quote": "Please send the service ticket number."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 6,
+      "cite": "2-ER-139",
+      "quote": "Received. The two-hour estimate may have been carried forward when the labor entry was approved."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 6,
+      "cite": "2-ER-146",
+      "quote": "Adjustment gross: $84.00."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 6,
+      "cite": "2-ER-22",
+      "quote": "With the amount for that week, yes."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 6,
+      "cite": "2-ER-31",
+      "quote": "Yes. She believed she had worked those hours and wanted the entry corrected."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 6,
+      "cite": "2-ER-33",
+      "quote": "Was the correction of a labor entry a matter HR routinely handled?"
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 6,
+      "cite": "2-ER-57",
+      "quote": "Did you understand that she was requesting overtime pay for those hours?"
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 7,
+      "cite": "2-ER-148",
+      "quote": "The number of incoming service orders is below the level assumed in the winter schedule."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 7,
+      "cite": "2-ER-150",
+      "quote": "Qualification field for M. Vardon: unverified."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 7,
+      "cite": "2-ER-151",
+      "quote": "She declined two optional Saturday assignments."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 7,
+      "cite": "2-ER-152",
+      "quote": "I propose eliminating Mira Vardon's regular technician position."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 7,
+      "cite": "2-ER-64",
+      "quote": "I considered flexible coverage and the certification comparison supplied by Planning."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 8,
+      "cite": "2-ER-155",
+      "quote": "Before the reduction is implemented, please clarify the certification and coverage criteria."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 8,
+      "cite": "2-ER-156",
+      "quote": "I do not claim that Mira refused a required Saturday assignment."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 8,
+      "cite": "2-ER-157",
+      "quote": "No; entry remains unverified"
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 8,
+      "cite": "2-ER-159",
+      "quote": "Your employment ends on March 15, 2024."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 8,
+      "cite": "2-ER-160",
+      "quote": "Immediate replacement hire: none."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 8,
+      "cite": "2-ER-161",
+      "quote": "A customer has requested an unexpected inspection order requiring extra diagnostic coverage over the next several shifts."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 8,
+      "cite": "2-ER-163",
+      "quote": "Status at April 26: assignment ended."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 8,
+      "cite": "2-ER-66",
+      "quote": "No. The decision was about coverage and staffing."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 9,
+      "cite": "2-ER-109",
+      "quote": "To qualify, a communication must expressly allege"
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 9,
+      "cite": "2-ER-112",
+      "quote": "If you answer Question 1 no, stop; do not answer Questions 2, 3 or 4."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 9,
+      "cite": "2-ER-128",
+      "quote": "an express accusation that the employer acted unlawfully is not required"
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 9,
+      "cite": "2-ER-133",
+      "quote": "To qualify, a communication must expressly allege"
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 9,
+      "cite": "2-ER-117",
+      "quote": "We object to the added express allegation of illegality requirement, not to the fair-notice standard itself."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 9,
+      "cite": "1-ER-2",
+      "quote": "The objection to the final formulation of Instruction 12 is overruled."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 9,
+      "cite": "2-ER-91",
+      "quote": "An employee can report a payroll discrepancy without alleging that the employer has violated the wage law."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 9,
+      "cite": "2-ER-93",
+      "quote": "The defendant's argument depends on treating the correction process as if it excludes an assertion of overtime rights."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 9,
+      "cite": "2-ER-119",
+      "quote": "NO [X]"
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 9,
+      "cite": "2-ER-120",
+      "quote": "The jury has answered Question 1 NO"
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 11,
+      "cite": "2-ER-117",
+      "quote": "We object to the added express allegation of illegality requirement, not to the fair-notice standard itself."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 11,
+      "cite": "1-ER-2",
+      "quote": "The objection to the final formulation of Instruction 12 is overruled."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 12,
+      "cite": "2-ER-109",
+      "quote": "To qualify, a communication must expressly allege"
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 13,
+      "cite": "2-ER-109",
+      "quote": "To qualify, a communication must expressly allege"
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 15,
+      "cite": "2-ER-137",
+      "quote": "I want to make sure I am getting the overtime I am owed for the hours I actually work."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 15,
+      "cite": "2-ER-31",
+      "quote": "Yes. She believed she had worked those hours and wanted the entry corrected."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 15,
+      "cite": "2-ER-57",
+      "quote": "Did you understand that she was requesting overtime pay for those hours?"
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 15,
+      "cite": "2-ER-138",
+      "quote": "Please send the service ticket number."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 15,
+      "cite": "2-ER-139",
+      "quote": "Received. The two-hour estimate may have been carried forward when the labor entry was approved."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 15,
+      "cite": "2-ER-146",
+      "quote": "Adjustment gross: $84.00."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 15,
+      "cite": "2-ER-172",
+      "quote": "No particular complaint form is required for a payroll correction."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 15,
+      "cite": "2-ER-22",
+      "quote": "With the amount for that week, yes."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 16,
+      "cite": "2-ER-109",
+      "quote": "To qualify, a communication must expressly allege"
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 16,
+      "cite": "2-ER-93",
+      "quote": "The defendant's argument depends on treating the correction process as if it excludes an assertion of overtime rights."
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 16,
+      "cite": "2-ER-119",
+      "quote": "NO [X]"
+    },
+    {
+      "document_id": "CA9-SUP-000003-ANSWER",
+      "page": 16,
+      "cite": "2-ER-120",
+      "quote": "The jury has answered Question 1 NO"
+    },
+    {
+      "document_id": "CA9-SUP-000003-REPLY",
+      "page": 3,
+      "cite": "2-ER-109",
+      "quote": "To qualify, a communication must expressly allege"
+    },
+    {
+      "document_id": "CA9-SUP-000003-REPLY",
+      "page": 3,
+      "cite": "2-ER-117",
+      "quote": "We object to the added express allegation of illegality requirement, not to the fair-notice standard itself."
+    },
+    {
+      "document_id": "CA9-SUP-000003-REPLY",
+      "page": 3,
+      "cite": "1-ER-2",
+      "quote": "The objection to the final formulation of Instruction 12 is overruled."
+    },
+    {
+      "document_id": "CA9-SUP-000003-REPLY",
+      "page": 4,
+      "cite": "2-ER-137",
+      "quote": "I want to make sure I am getting the overtime I am owed for the hours I actually work."
+    },
+    {
+      "document_id": "CA9-SUP-000003-REPLY",
+      "page": 4,
+      "cite": "2-ER-128",
+      "quote": "an express accusation that the employer acted unlawfully is not required"
+    },
+    {
+      "document_id": "CA9-SUP-000003-REPLY",
+      "page": 5,
+      "cite": "2-ER-138",
+      "quote": "Please send the service ticket number."
+    },
+    {
+      "document_id": "CA9-SUP-000003-REPLY",
+      "page": 5,
+      "cite": "2-ER-139",
+      "quote": "Received. The two-hour estimate may have been carried forward when the labor entry was approved."
+    },
+    {
+      "document_id": "CA9-SUP-000003-REPLY",
+      "page": 5,
+      "cite": "2-ER-146",
+      "quote": "Adjustment gross: $84.00."
+    },
+    {
+      "document_id": "CA9-SUP-000003-REPLY",
+      "page": 5,
+      "cite": "2-ER-31",
+      "quote": "Yes. She believed she had worked those hours and wanted the entry corrected."
+    },
+    {
+      "document_id": "CA9-SUP-000003-REPLY",
+      "page": 5,
+      "cite": "2-ER-57",
+      "quote": "Did you understand that she was requesting overtime pay for those hours?"
+    },
+    {
+      "document_id": "CA9-SUP-000003-REPLY",
+      "page": 6,
+      "cite": "2-ER-91",
+      "quote": "An employee can report a payroll discrepancy without alleging that the employer has violated the wage law."
+    },
+    {
+      "document_id": "CA9-SUP-000003-REPLY",
+      "page": 6,
+      "cite": "2-ER-93",
+      "quote": "The defendant's argument depends on treating the correction process as if it excludes an assertion of overtime rights."
+    },
+    {
+      "document_id": "CA9-SUP-000003-REPLY",
+      "page": 6,
+      "cite": "2-ER-119",
+      "quote": "NO [X]"
+    },
+    {
+      "document_id": "CA9-SUP-000003-REPLY",
+      "page": 6,
       "cite": "2-ER-120",
       "quote": "The jury has answered Question 1 NO"
     }

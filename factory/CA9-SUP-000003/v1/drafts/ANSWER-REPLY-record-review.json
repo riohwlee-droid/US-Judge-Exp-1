@@ -1,0 +1,21 @@
+{
+  "status": "original_text_complete_legal_review_pending",
+  "cutoff": "2026-11-27",
+  "documents": [
+    {
+      "name": "ANSWER",
+      "pages": 18,
+      "words": 3494,
+      "refs": 52,
+      "annotations": 8
+    },
+    {
+      "name": "REPLY",
+      "pages": 8,
+      "words": 1450,
+      "refs": 14,
+      "annotations": 3
+    }
+  ],
+  "notes": "Actual public opinion checks reconfirmed Coston, Gantt, Kasten and Rosenfield identity and general standards on 2026-12-02. Sources: https://caselaw.findlaw.com/court/us-9th-circuit/2145177.html ; https://openjurist.org/717/f3d/702/gantt-v-city-of-los-angeles ; https://www.law.cornell.edu/supct/html/09-834.ZO.html ; https://caselaw.findlaw.com/court/us-9th-circuit/1720713.html . Exact pin review, subsequent treatment, source snapshots, citation tagging and CourtListener audit remain. No new legal authorities beyond opening brief. Both sides accept preservation and no alternative causation finding; disputed construction and prejudice argued independently."
+}
