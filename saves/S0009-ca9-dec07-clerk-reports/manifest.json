@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "S0009-ca9-dec07-clerk-reports",
+  "parent": "S0008-ca9-criminal-clerk-tasks",
+  "parent_manifest_sha256": "ee6d789247d2d6f3044443327890c6d688517d185196e757b790df2efac0f421",
+  "base_revision": 78,
+  "revision": 86,
+  "state_path": "saves/S0009-ca9-dec07-clerk-reports/state.json",
+  "events_path": "saves/S0009-ca9-dec07-clerk-reports/events.json",
+  "state_digest": "ca88e369dfed803fc274053c757d4709adda24c3c1903a915c47b1c534ec3162",
+  "events_digest": "39fffaa78e35ba4259d27543efd19184ffbf4004533e23f88b01d8f65504340c"
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checkpoint": "S0008-ca9-criminal-clerk-tasks",
-  "revision": 78,
-  "manifest_sha256": "ee6d789247d2d6f3044443327890c6d688517d185196e757b790df2efac0f421"
+  "checkpoint": "S0009-ca9-dec07-clerk-reports",
+  "revision": 86,
+  "manifest_sha256": "9ba350123ecde5cf11a501937906090b516a04c23f0f57fac2886627f9027bf6"
 }

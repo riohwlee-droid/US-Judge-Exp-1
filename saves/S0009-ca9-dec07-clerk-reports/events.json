@@ -1,0 +1,1127 @@
+[
+  {
+    "id": "EV-20261207-CA9-TIME-TO-DEC03",
+    "type": "time.advance",
+    "payload": {
+      "user_authorized": true,
+      "minutes": 1440
+    }
+  },
+  {
+    "id": "EV-20261207-CA9-TESSA-CIVIL-DOC",
+    "type": "document.register",
+    "payload": {
+      "document": {
+        "case_id": "CA9-26-001",
+        "id": "CA9-26-001-TESSA-RESEARCH-01",
+        "title": "Tessa Quill — Legal Research Memorandum",
+        "kind": "research",
+        "path": "records/CA9-26-001/chambers/TESSA-RESEARCH-01-v1.md",
+        "pages": 6,
+        "author_id": "CH-J-CA9-PLAYER-LC3",
+        "sha256": "5412232b227e2f02672e0d18eeeb2c09fb4b4eb90d22fadc256cfaadffbb05db",
+        "page_system": "stable_logical_pages",
+        "access": "judge",
+        "status": "internal",
+        "filed_at": "2026-12-03T17:00:00-08:00",
+        "supersedes": null,
+        "citations": [
+          {
+            "document_id": "CA9-26-001-TD",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-JUD",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-ORDER",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-ORDER",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-26-001-ORDER",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-26-001-ORDER",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-ORDER",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-26-001-ORDER",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-26-001-ORDER",
+            "page": 7
+          },
+          {
+            "document_id": "CA9-26-001-ORDER",
+            "page": 8
+          },
+          {
+            "document_id": "CA9-26-001-NOA",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-AD",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-AD",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-26-001-OPP",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-26-001-OPP",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-OPP",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-26-001-OPP",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-26-001-OPP",
+            "page": 7
+          },
+          {
+            "document_id": "CA9-26-001-HEAR",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-HEAR",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-26-001-HEAR",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-26-001-HEAR",
+            "page": 7
+          },
+          {
+            "document_id": "CA9-26-001-COMP",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-26-001-AUD",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-26-001-TERM",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-26-001-TERM",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-26-001-TERM",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-TERM",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-26-001-IVY-RECORD-REVIEW-01",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-IVY-RECORD-REVIEW-01",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-26-001-IVY-RECORD-REVIEW-01",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-26-001-IVY-RECORD-REVIEW-01",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-IVY-RECORD-REVIEW-01",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-26-001-IVY-RECORD-REVIEW-01",
+            "page": 6
+          }
+        ],
+        "research_packet": {
+          "path": "law/research/CA9-26-001/CA9-26-001-TESSA-RESEARCH-01/packet.json",
+          "digest": "6f229a3480d0de7f5059b456717dc3c045593c7d97921361fb1f73dd1d81f95f",
+          "source_hashes": {
+            "law/research/CA9-26-001/CA9-26-001-TESSA-RESEARCH-01/NASSAR.txt": "12ba2cc9d60db326834b3b1273f4c0ac585cc6e7efbf5924b3b85d14c244f793",
+            "law/research/CA9-26-001/CA9-26-001-TESSA-RESEARCH-01/treatment-NASSAR-1.txt": "2a4a5ac872b52926acaf858e8d69888d9f673386f3caebf76a310d4fc45f8c53",
+            "law/research/CA9-26-001/CA9-26-001-TESSA-RESEARCH-01/TOLAN.txt": "088497e3e33f30a1c1cb9c8467b75841fae61bb617717a5341fe97e826570649",
+            "law/research/CA9-26-001/CA9-26-001-TESSA-RESEARCH-01/KAMA.txt": "75ae6da69c79c62f7415995309c483de43822c3d3e7673ce7877f418a56d9d6b",
+            "law/research/CA9-26-001/CA9-26-001-TESSA-RESEARCH-01/treatment-KAMA-1.txt": "28becb29cfe268149aa2e6ba1850d380d5b69c49077f04f17857766d483e03d0",
+            "law/research/CA9-26-001/CA9-26-001-TESSA-RESEARCH-01/REEVES.txt": "12f8c30e6506f4013414e86de016a7a57aaf7bac213f276310e8b00ef56b6fc7",
+            "law/research/CA9-26-001/CA9-26-001-TESSA-RESEARCH-01/treatment-REEVES-1.txt": "b4d3cdf1cf2070bb77df586b6632706d73661823a9ffce198149248e0b2b3584",
+            "law/research/CA9-26-001/CA9-26-001-TESSA-RESEARCH-01/JUR.txt": "04c3418f1cd4de289a79aa0c9804e80003f74b6e24690142ced4f6208fa52b2f",
+            "law/research/CA9-26-001/CA9-26-001-TESSA-RESEARCH-01/FEDQ.txt": "b963b84e9f9c13188a78ca93ca991caa1c461a21673a42d7237ca2d54b79ac8e",
+            "law/research/CA9-26-001/CA9-26-001-TESSA-RESEARCH-01/TITLEVII.txt": "8a2c45bc0718b7e8f32951786739d46b436cc71ed4174741b69c28e9a115fa38",
+            "law/research/CA9-26-001/CA9-26-001-TESSA-RESEARCH-01/FRAP4.txt": "e932f3dca67d811588d9827438feaf702775cbd87aba598ca49dea5e66b36634",
+            "law/research/CA9-26-001/CA9-26-001-TESSA-RESEARCH-01/FRCP56.txt": "c96a2ddec246a05a454ddbe8026712f767313f9b03a8d17c6c3cab704f57f767",
+            "law/research/CA9-26-001/CA9-26-001-TESSA-RESEARCH-01/MCD.txt": "a688b866f72b38c1ccaa80327d037aa0a3d236d333531854e18e03667c1a6868",
+            "law/research/CA9-26-001/CA9-26-001-TESSA-RESEARCH-01/treatment-MCD-1.txt": "ac01397f10c091b8ed1711cf197d1e5482560987c46067119f922833674367e4",
+            "law/research/CA9-26-001/CA9-26-001-TESSA-RESEARCH-01/DAWSON.txt": "349946d838f39b2085566f7947a3bcd176cd31a4958495b05968ea31164093b4",
+            "law/research/CA9-26-001/CA9-26-001-TESSA-RESEARCH-01/treatment-DAWSON-1.txt": "9beb1e5ac8760837e818b57d68e0c80d0ddb264dffd4a5c37ec55bbaed2e65e0",
+            "law/research/CA9-26-001/CA9-26-001-TESSA-RESEARCH-01/CURLEY.txt": "0316680a6c350756f206c6bad9436419949d6bc3a7c4c798c8c8c20f9351cb38",
+            "law/research/CA9-26-001/CA9-26-001-TESSA-RESEARCH-01/treatment-CURLEY-1.txt": "134503a62e274f0d53e1760c1cfdf0f3d1585fab25b3f692725ef5b31c63a7fd",
+            "law/research/CA9-26-001/CA9-26-001-TESSA-RESEARCH-01/POLAND.txt": "873d36366323e80ba65c6bfdca6bca4f79e482b44051430cdd78c7ccfb2ba613",
+            "law/research/CA9-26-001/CA9-26-001-TESSA-RESEARCH-01/treatment-POLAND-1.txt": "9146c22bd2fd125037de0d750dd340362a6c70ca8e0a3be3952936b61bb85bfd"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "EV-20261207-CA9-TESSA-CIVIL-DONE",
+    "type": "task.complete",
+    "payload": {
+      "task_id": "TASK-CA9-26-001-TESSA-01",
+      "output_document_id": "CA9-26-001-TESSA-RESEARCH-01"
+    }
+  },
+  {
+    "id": "EV-20261207-CA9-TIME-TO-DEC07",
+    "type": "time.advance",
+    "payload": {
+      "user_authorized": true,
+      "minutes": 5760
+    }
+  },
+  {
+    "id": "EV-20261207-CA9-ELENA-CIVIL-DOC",
+    "type": "document.register",
+    "payload": {
+      "document": {
+        "case_id": "CA9-26-001",
+        "id": "CA9-26-001-ELENA-BENCH-01",
+        "title": "Elena West — Bench Memorandum",
+        "kind": "bench_memo",
+        "path": "records/CA9-26-001/chambers/ELENA-BENCH-01-v1.md",
+        "pages": 7,
+        "author_id": "CH-J-CA9-PLAYER-LC1",
+        "sha256": "f03b7e1c535166b4d14733d7119386684f58ffeee853eb8a8008cb4598e517af",
+        "page_system": "stable_logical_pages",
+        "access": "judge",
+        "status": "internal",
+        "filed_at": "2026-12-07T17:00:00-08:00",
+        "supersedes": null,
+        "citations": [
+          {
+            "document_id": "CA9-26-001-TD",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-TD",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-26-001-TD",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-JUD",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-NOA",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-AD",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-AD",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-26-001-EEOC",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-EEOC",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-26-001-HEAR",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-HEAR",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-HEAR",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-26-001-HEAR",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-26-001-HEAR",
+            "page": 7
+          },
+          {
+            "document_id": "CA9-26-001-HEAR",
+            "page": 8
+          },
+          {
+            "document_id": "CA9-26-001-OPP",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-26-001-OPP",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-OPP",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-26-001-OPP",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-26-001-OPP",
+            "page": 7
+          },
+          {
+            "document_id": "CA9-26-001-ORDER",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-ORDER",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-26-001-ORDER",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-ORDER",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-26-001-ORDER",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-26-001-ORDER",
+            "page": 7
+          },
+          {
+            "document_id": "CA9-26-001-ORDER",
+            "page": 8
+          },
+          {
+            "document_id": "CA9-26-001-OPEN",
+            "page": 10
+          },
+          {
+            "document_id": "CA9-26-001-OPEN",
+            "page": 11
+          },
+          {
+            "document_id": "CA9-26-001-OPEN",
+            "page": 12
+          },
+          {
+            "document_id": "CA9-26-001-OPEN",
+            "page": 13
+          },
+          {
+            "document_id": "CA9-26-001-OPEN",
+            "page": 15
+          },
+          {
+            "document_id": "CA9-26-001-ANSWER",
+            "page": 10
+          },
+          {
+            "document_id": "CA9-26-001-ANSWER",
+            "page": 11
+          },
+          {
+            "document_id": "CA9-26-001-ANSWER",
+            "page": 12
+          },
+          {
+            "document_id": "CA9-26-001-ANSWER",
+            "page": 13
+          },
+          {
+            "document_id": "CA9-26-001-ANSWER",
+            "page": 15
+          },
+          {
+            "document_id": "CA9-26-001-REPLY",
+            "page": 7
+          },
+          {
+            "document_id": "CA9-26-001-REV",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-REV",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-26-001-REV",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-POL",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-26-001-POL",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-AUD",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-AUD",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-26-001-AUD",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-26-001-AUD",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-AUD",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-26-001-COMP",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-COMP",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-26-001-SDEP",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-SDEP",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-26-001-SDEP",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-26-001-SDEP",
+            "page": 12
+          },
+          {
+            "document_id": "CA9-26-001-SDEP",
+            "page": 16
+          },
+          {
+            "document_id": "CA9-26-001-LOG",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-26-001-LOG",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-26-001-LOG",
+            "page": 9
+          },
+          {
+            "document_id": "CA9-26-001-LOG",
+            "page": 10
+          },
+          {
+            "document_id": "CA9-26-001-LOG",
+            "page": 11
+          },
+          {
+            "document_id": "CA9-26-001-MDEP",
+            "page": 7
+          },
+          {
+            "document_id": "CA9-26-001-MDEP",
+            "page": 8
+          },
+          {
+            "document_id": "CA9-26-001-WDEP",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-WDEP",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-26-001-WDEP",
+            "page": 7
+          },
+          {
+            "document_id": "CA9-26-001-WDEP",
+            "page": 8
+          },
+          {
+            "document_id": "CA9-26-001-WARN",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-WARN",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-26-001-WARN",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-CDEP",
+            "page": 7
+          },
+          {
+            "document_id": "CA9-26-001-ADEP",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-26-001-TERM",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-TERM",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-26-001-TERM",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-26-001-TERM",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-TERM",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-26-001-TERM",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-26-001-IVY-RECORD-REVIEW-01",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-IVY-RECORD-REVIEW-01",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-26-001-IVY-RECORD-REVIEW-01",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-26-001-IVY-RECORD-REVIEW-01",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-IVY-RECORD-REVIEW-01",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-26-001-IVY-RECORD-REVIEW-01",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-26-001-TESSA-RESEARCH-01",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-TESSA-RESEARCH-01",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-26-001-TESSA-RESEARCH-01",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-26-001-TESSA-RESEARCH-01",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-26-001-TESSA-RESEARCH-01",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-26-001-TESSA-RESEARCH-01",
+            "page": 6
+          }
+        ],
+        "research_packet": {
+          "path": "law/research/CA9-26-001/CA9-26-001-ELENA-BENCH-01/packet.json",
+          "digest": "f71810bc820ef032aa947c93ee4d4d70320129afc4bc03d56fb16bb4cdf64eb8",
+          "source_hashes": {
+            "law/research/CA9-26-001/CA9-26-001-ELENA-BENCH-01/NASSAR.txt": "12ba2cc9d60db326834b3b1273f4c0ac585cc6e7efbf5924b3b85d14c244f793",
+            "law/research/CA9-26-001/CA9-26-001-ELENA-BENCH-01/treatment-NASSAR-1.txt": "2a4a5ac872b52926acaf858e8d69888d9f673386f3caebf76a310d4fc45f8c53",
+            "law/research/CA9-26-001/CA9-26-001-ELENA-BENCH-01/TOLAN.txt": "088497e3e33f30a1c1cb9c8467b75841fae61bb617717a5341fe97e826570649",
+            "law/research/CA9-26-001/CA9-26-001-ELENA-BENCH-01/KAMA.txt": "75ae6da69c79c62f7415995309c483de43822c3d3e7673ce7877f418a56d9d6b",
+            "law/research/CA9-26-001/CA9-26-001-ELENA-BENCH-01/treatment-KAMA-1.txt": "28becb29cfe268149aa2e6ba1850d380d5b69c49077f04f17857766d483e03d0",
+            "law/research/CA9-26-001/CA9-26-001-ELENA-BENCH-01/REEVES.txt": "12f8c30e6506f4013414e86de016a7a57aaf7bac213f276310e8b00ef56b6fc7",
+            "law/research/CA9-26-001/CA9-26-001-ELENA-BENCH-01/treatment-REEVES-1.txt": "b4d3cdf1cf2070bb77df586b6632706d73661823a9ffce198149248e0b2b3584",
+            "law/research/CA9-26-001/CA9-26-001-ELENA-BENCH-01/JUR.txt": "04c3418f1cd4de289a79aa0c9804e80003f74b6e24690142ced4f6208fa52b2f",
+            "law/research/CA9-26-001/CA9-26-001-ELENA-BENCH-01/FEDQ.txt": "b963b84e9f9c13188a78ca93ca991caa1c461a21673a42d7237ca2d54b79ac8e",
+            "law/research/CA9-26-001/CA9-26-001-ELENA-BENCH-01/TITLEVII.txt": "8a2c45bc0718b7e8f32951786739d46b436cc71ed4174741b69c28e9a115fa38",
+            "law/research/CA9-26-001/CA9-26-001-ELENA-BENCH-01/FRAP4.txt": "e932f3dca67d811588d9827438feaf702775cbd87aba598ca49dea5e66b36634",
+            "law/research/CA9-26-001/CA9-26-001-ELENA-BENCH-01/FRCP56.txt": "c96a2ddec246a05a454ddbe8026712f767313f9b03a8d17c6c3cab704f57f767",
+            "law/research/CA9-26-001/CA9-26-001-ELENA-BENCH-01/MCD.txt": "a688b866f72b38c1ccaa80327d037aa0a3d236d333531854e18e03667c1a6868",
+            "law/research/CA9-26-001/CA9-26-001-ELENA-BENCH-01/treatment-MCD-1.txt": "ac01397f10c091b8ed1711cf197d1e5482560987c46067119f922833674367e4",
+            "law/research/CA9-26-001/CA9-26-001-ELENA-BENCH-01/DAWSON.txt": "349946d838f39b2085566f7947a3bcd176cd31a4958495b05968ea31164093b4",
+            "law/research/CA9-26-001/CA9-26-001-ELENA-BENCH-01/treatment-DAWSON-1.txt": "9beb1e5ac8760837e818b57d68e0c80d0ddb264dffd4a5c37ec55bbaed2e65e0",
+            "law/research/CA9-26-001/CA9-26-001-ELENA-BENCH-01/CURLEY.txt": "0316680a6c350756f206c6bad9436419949d6bc3a7c4c798c8c8c20f9351cb38",
+            "law/research/CA9-26-001/CA9-26-001-ELENA-BENCH-01/treatment-CURLEY-1.txt": "134503a62e274f0d53e1760c1cfdf0f3d1585fab25b3f692725ef5b31c63a7fd",
+            "law/research/CA9-26-001/CA9-26-001-ELENA-BENCH-01/POLAND.txt": "873d36366323e80ba65c6bfdca6bca4f79e482b44051430cdd78c7ccfb2ba613",
+            "law/research/CA9-26-001/CA9-26-001-ELENA-BENCH-01/treatment-POLAND-1.txt": "9146c22bd2fd125037de0d750dd340362a6c70ca8e0a3be3952936b61bb85bfd"
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "EV-20261207-CA9-ELENA-CIVIL-DONE",
+    "type": "task.complete",
+    "payload": {
+      "task_id": "TASK-CA9-26-001-ELENA-01",
+      "output_document_id": "CA9-26-001-ELENA-BENCH-01"
+    }
+  },
+  {
+    "id": "EV-20261207-CA9-IVY-CRIMINAL-DOC",
+    "type": "document.register",
+    "payload": {
+      "document": {
+        "case_id": "CA9-SUP-000001",
+        "id": "CA9-SUP-000001-IVY-RECORD-REVIEW-01",
+        "title": "Ivy Wynn — Trial Record Verification and Evidence Review",
+        "kind": "record_check",
+        "path": "records/CA9-SUP-000001/chambers/IVY-RECORD-REVIEW-01-v1.md",
+        "pages": 7,
+        "author_id": "CH-J-CA9-PLAYER-LC2",
+        "sha256": "5e7c464950f0107acfa1e81ba0ecc0c2c7a2c8da57265fc15a417173491a9c68",
+        "page_system": "stable_logical_pages",
+        "access": "judge",
+        "status": "internal",
+        "filed_at": "2026-12-07T17:00:00-08:00",
+        "supersedes": null,
+        "citations": [
+          {
+            "document_id": "CA9-SUP-000001-IDX",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-SUP-000001-IDX",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-SUP-000001-IDX",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-SUP-000001-IDX",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-SUP-000001-IDX",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-SUP-000001-IDX",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-SUP-000001-AD",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-SUP-000001-IND",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-SUP-000001-IND",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-SUP-000001-ARR",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-SUP-000001-ARR",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-SUP-000001-CONT1",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-SUP-000001-CONT2",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-SUP-000001-CONT3",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-SUP-000001-STIP",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-SUP-000001-STIP",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 15
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 24
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 26
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 27
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 28
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 29
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 30
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 31
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 32
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 39
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 40
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 41
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 51
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 55
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 56
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 58
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 64
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 65
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 83
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 84
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 85
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 86
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 87
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 89
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 90
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 91
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 92
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 93
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 94
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 95
+          },
+          {
+            "document_id": "CA9-SUP-000001-VER",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-SUP-000001-R29",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-SUP-000001-R29",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-SUP-000001-R29",
+            "page": 7
+          },
+          {
+            "document_id": "CA9-SUP-000001-R29",
+            "page": 8
+          },
+          {
+            "document_id": "CA9-SUP-000001-GOPP",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-SUP-000001-ORDER",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-SUP-000001-ORDER",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-SUP-000001-ORDER",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-SUP-000001-ORDER",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-SUP-000001-ORDER",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-SUP-000001-ORDER",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-SUP-000001-ORDER",
+            "page": 7
+          },
+          {
+            "document_id": "CA9-SUP-000001-JUD",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-SUP-000001-JUD",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-SUP-000001-JUD",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-SUP-000001-JUD",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-SUP-000001-NOA",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-SUP-000001-GRANT",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-SUP-000001-GRANT",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-SUP-000001-GRANT",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-SUP-000001-SHEET",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-SUP-000001-SHEET",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-SUP-000001-SHEET",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-SUP-000001-SHEET",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-SUP-000001-VENDOR",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-SUP-000001-VENDOR",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-SUP-000001-VENDOR",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-SUP-000001-EMAIL",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-SUP-000001-EMAIL",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-SUP-000001-EMAIL",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-SUP-000001-EMAIL",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-SUP-000001-INT",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-SUP-000001-INT",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-SUP-000001-INT",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-SUP-000001-INT",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-SUP-000001-INT",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-SUP-000001-INT",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-SUP-000001-INSTR",
+            "page": 3
+          },
+          {
+            "document_id": "CA9-SUP-000001-INSTR",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-SUP-000001-INSTR",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-SUP-000001-INSTR",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-SUP-000001-OPEN",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-SUP-000001-OPEN",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-SUP-000001-OPEN",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-SUP-000001-OPEN",
+            "page": 7
+          },
+          {
+            "document_id": "CA9-SUP-000001-OPEN",
+            "page": 8
+          },
+          {
+            "document_id": "CA9-SUP-000001-OPEN",
+            "page": 11
+          },
+          {
+            "document_id": "CA9-SUP-000001-OPEN",
+            "page": 13
+          },
+          {
+            "document_id": "CA9-SUP-000001-OPEN",
+            "page": 14
+          },
+          {
+            "document_id": "CA9-SUP-000001-OPEN",
+            "page": 15
+          },
+          {
+            "document_id": "CA9-SUP-000001-OPEN",
+            "page": 16
+          },
+          {
+            "document_id": "CA9-SUP-000001-ANSWER",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-SUP-000001-ANSWER",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-SUP-000001-ANSWER",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-SUP-000001-ANSWER",
+            "page": 7
+          },
+          {
+            "document_id": "CA9-SUP-000001-ANSWER",
+            "page": 8
+          },
+          {
+            "document_id": "CA9-SUP-000001-ANSWER",
+            "page": 12
+          },
+          {
+            "document_id": "CA9-SUP-000001-ANSWER",
+            "page": 13
+          },
+          {
+            "document_id": "CA9-SUP-000001-ANSWER",
+            "page": 14
+          },
+          {
+            "document_id": "CA9-SUP-000001-ANSWER",
+            "page": 15
+          },
+          {
+            "document_id": "CA9-SUP-000001-ANSWER",
+            "page": 16
+          },
+          {
+            "document_id": "CA9-SUP-000001-REPLY",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-SUP-000001-REPLY",
+            "page": 4
+          },
+          {
+            "document_id": "CA9-SUP-000001-REPLY",
+            "page": 5
+          },
+          {
+            "document_id": "CA9-SUP-000001-REPLY",
+            "page": 6
+          },
+          {
+            "document_id": "CA9-SUP-000001-REPLY",
+            "page": 7
+          },
+          {
+            "document_id": "CA9-SUP-000001-SENT",
+            "page": 9
+          },
+          {
+            "document_id": "CA9-SUP-000001-SENT",
+            "page": 10
+          },
+          {
+            "document_id": "CA9-SUP-000001-SENT",
+            "page": 11
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "EV-20261207-CA9-IVY-CRIMINAL-DONE",
+    "type": "task.complete",
+    "payload": {
+      "task_id": "TASK-CA9-SUP-000001-IVY-01",
+      "output_document_id": "CA9-SUP-000001-IVY-RECORD-REVIEW-01"
+    }
+  }
+]
