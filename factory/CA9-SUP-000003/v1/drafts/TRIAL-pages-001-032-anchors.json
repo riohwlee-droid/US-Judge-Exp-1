@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "case_id": "CA9-SUP-000003",
+  "document_id": "CA9-SUP-000003-TRIAL",
+  "status": "draft_partial",
+  "page_start": 1,
+  "page_end": 32,
+  "planned_total": 100,
+  "anchors": [
+    {
+      "page": 9,
+      "quote": "I was a diagnostic technician.",
+      "fact_id": "F01",
+      "speaker_id": "P"
+    },
+    {
+      "page": 10,
+      "quote": "I worked four hours that Saturday.",
+      "fact_id": "F05",
+      "speaker_id": "P"
+    },
+    {
+      "page": 10,
+      "quote": "The Saturday time entry showed only two hours.",
+      "fact_id": "F06",
+      "speaker_id": "P"
+    },
+    {
+      "page": 12,
+      "quote": "I want to make sure I am getting the overtime I am owed for the hours I actually work.",
+      "fact_id": "F07",
+      "speaker_id": "P"
+    },
+    {
+      "page": 13,
+      "quote": "Eighty-four dollars gross.",
+      "fact_id": "F10",
+      "speaker_id": "P"
+    },
+    {
+      "page": 14,
+      "quote": "Yes, two as far as I remember.",
+      "fact_id": "F15",
+      "speaker_id": "P"
+    },
+    {
+      "page": 15,
+      "quote": "March 15, 2024.",
+      "fact_id": "F20",
+      "speaker_id": "P"
+    },
+    {
+      "page": 24,
+      "quote": "Two hours were credited.",
+      "fact_id": "F06",
+      "speaker_id": "W5"
+    },
+    {
+      "page": 27,
+      "quote": "I authorized the additional two overtime hours for payroll.",
+      "fact_id": "F09",
+      "speaker_id": "W2"
+    },
+    {
+      "page": 32,
+      "quote": "Eight to noon, four hours.",
+      "fact_id": "F05",
+      "speaker_id": "W3"
+    }
+  ],
+  "notes": [
+    "Joint exhibits 1–3 admitted on July 13; deposition only used for recollection. July 14 Finch direct commenced.",
+    "No final transcript certification or admission of staffing exhibits yet. Further damages testimony must have actual foundation."
+  ]
+}

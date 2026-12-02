@@ -2378,6 +2378,23 @@
       "CA9-SUP-000003-DEP2"
     ],
     "original_pages": 115,
-    "note": "Twenty original documents totaling 115 logical pages authored. Both discovery depositions completed with sworn Q/A, examination and cross-examination, exhibit identification, objections and reporter certifications. Testimony anchors and provenance registered; entire discovery transcripts not treated as admitted trial evidence. Trial transcript, dockets, appellate briefing order/briefs, excerpts and authority audits pending; no record gate requested."
+    "note": "Twenty completed originals (115 pages), plus 32 trial draft pages. Remaining trial proceedings and full record verification pending.",
+    "trial_draft": {
+      "path": "factory/CA9-SUP-000003/v1/drafts/TRIAL-pages-001-032.md",
+      "anchors_path": "factory/CA9-SUP-000003/v1/drafts/TRIAL-pages-001-032-anchors.json",
+      "completed_pages": 32,
+      "planned_pages": 100,
+      "words": 5195,
+      "segments": [
+        {
+          "path": "factory/CA9-SUP-000003/v1/drafts/TRIAL-pages-001-032.md",
+          "start": 1,
+          "end": 32
+        }
+      ],
+      "next_page": 33,
+      "status": "partial_draft",
+      "note": "Day one complete, day two initial Finch testimony. Not filed; excluded from completed original count."
+    }
   }
 }
