@@ -39,27 +39,27 @@ Appellee accepts the issue's preservation and does not assert forfeiture. The re
 TABLE OF AUTHORITIES
 
 Cases
-Coston v. Nangalama, 13 F.4th 729, 732 (9th Cir. 2021) ...... 11, 16
-Gantt v. City of Los Angeles, 717 F.3d 702, 706–08 (9th Cir. 2013) ...... 11–13, 16
-Kasten v. Saint-Gobain Performance Plastics Corp., 563 U.S. 1, 14 (2011) ...... 12–16
-Lambert v. Ackerley, 180 F.3d 997, 1007–08 (9th Cir. 1999) (en banc) ...... 12, 14
-Rosenfield v. GlobalTranz Enters., Inc., 811 F.3d 282, 286–87 (9th Cir. 2015) ...... 12, 14–15
+Coston v. Nangalama, 13 F.4th 729, 732 (9th Cir. 2021) [[AUTH:COSTON:P1]] ...... 11, 16
+Gantt v. City of Los Angeles, 717 F.3d 702, 706–08 (9th Cir. 2013) [[AUTH:GANTT:P1]] ...... 11–13, 16
+Kasten v. Saint-Gobain Performance Plastics Corp., 563 U.S. 1, 14 (2011) [[AUTH:KASTEN:P1]] ...... 12–16
+Lambert v. Ackerley, 180 F.3d 997, 1007–08 (9th Cir. 1999) (en banc) [[AUTH:LAMBERT:P1]] ...... 12, 14
+Rosenfield v. GlobalTranz Enters., Inc., 811 F.3d 282, 286–87 (9th Cir. 2015) [[AUTH:ROSENFIELD:P1]] ...... 12, 14–15
 
 Statutes and Rules
-28 U.S.C. § 1291 ....................................... 4
-28 U.S.C. § 1331 ....................................... 4
-29 U.S.C. § 215(a)(3) .................................. 4, 12
-29 U.S.C. § 216(b) ..................................... 4, 17
-Fed. R. App. P. 4(a)(1)(A) .............................. 4
-Fed. R. Civ. P. 51(c), (d)(1) ........................... 11
-Fed. R. Civ. P. 61 ..................................... 16
+28 U.S.C. § 1291 [[AUTH:J1291:P1]] ....................................... 4
+28 U.S.C. § 1331 [[AUTH:J1331:P1]] ....................................... 4
+29 U.S.C. § 215(a)(3) [[AUTH:S215:P1]] .................................. 4, 12
+29 U.S.C. § 216(b) [[AUTH:S216:P1]] ..................................... 4, 17
+Fed. R. App. P. 4(a)(1)(A) [[AUTH:A4:P1]] .............................. 4
+Fed. R. Civ. P. 51(c), (d)(1) [[AUTH:C51:P1]] ........................... 11
+Fed. R. Civ. P. 61 [[AUTH:C61:P1]] ..................................... 16
 
 The cited decisions are relied upon for the governing standards and their limits; the jury-trial posture of this appeal is not identical to the posture of every cited decision.
 
 <!-- PAGE 4 -->
 JURISDICTION AND ISSUE PRESENTED
 
-Appellee agrees that the district court exercised federal-question jurisdiction under 28 U.S.C. § 1331 over the claim under 29 U.S.C. § 215(a)(3) and the remedial provision in 29 U.S.C. § 216(b). The July 17, 2026 judgment disposed of the sole claim. 1-ER-1. The notice of appeal was filed August 10, 2026. 2-ER-165. Appellate jurisdiction lies under 28 U.S.C. § 1291; the notice is timely under Fed. R. App. P. 4(a)(1)(A). Appellee identifies no intervening motion affecting the appeal period. 2-ER-169.
+Appellee agrees that the district court exercised federal-question jurisdiction under 28 U.S.C. § 1331 [[AUTH:J1331:P1]] over the claim under 29 U.S.C. § 215(a)(3) [[AUTH:S215:P1]] and the remedial provision in 29 U.S.C. § 216(b) [[AUTH:S216:P1]]. The July 17, 2026 judgment disposed of the sole claim. 1-ER-1. The notice of appeal was filed August 10, 2026. 2-ER-165. Appellate jurisdiction lies under 28 U.S.C. § 1291 [[AUTH:J1291:P1]]; the notice is timely under Fed. R. App. P. 4(a)(1)(A) [[AUTH:A4:P1]]. Appellee identifies no intervening motion affecting the appeal period. 2-ER-169.
 
 The issue is whether the protected-complaint instruction, considered in its entirety, required the jury to find anything beyond the objective communication of a protected wage right and a request for its protection, and, if it did, whether the jury more probably than not would have returned the same answer under a different formulation.
 
@@ -124,11 +124,11 @@ If the Court concludes the charge was erroneous and the company has not carried 
 <!-- PAGE 11 -->
 STANDARD OF REVIEW
 
-The Court reviews legal accuracy de novo and the formulation of accurate jury instructions for abuse of discretion. Coston v. Nangalama, 13 F.4th 729, 732 (9th Cir. 2021). Appellee agrees that the contention of an additional statutory requirement presents a legal issue. It does not seek deferential review of an actual misstatement of governing law.
+The Court reviews legal accuracy de novo and the formulation of accurate jury instructions for abuse of discretion. Coston v. Nangalama, 13 F.4th 729, 732 (9th Cir. 2021) [[AUTH:COSTON:P1]]. Appellee agrees that the contention of an additional statutory requirement presents a legal issue. It does not seek deferential review of an actual misstatement of governing law.
 
-Gantt v. City of Los Angeles, 717 F.3d 702, 706–08 (9th Cir. 2013), requires evaluation of the instructions as a whole and applies civil harmless-error review. If error occurred, the company must show that the same verdict would more probably than not have been returned under a correct instruction. A possible alternative factual explanation is not sufficient simply because a jury could have accepted it.
+Gantt v. City of Los Angeles, 717 F.3d 702, 706–08 (9th Cir. 2013) [[AUTH:GANTT:P1]], requires evaluation of the instructions as a whole and applies civil harmless-error review. If error occurred, the company must show that the same verdict would more probably than not have been returned under a correct instruction. A possible alternative factual explanation is not sufficient simply because a jury could have accepted it.
 
-The written proposal and the specific objection at the conference, followed by the adverse ruling, satisfy Fed. R. Civ. P. 51(c), (d)(1). There is no plain-error issue. The actual record of that ruling is at 2-ER-117 and 1-ER-2.
+The written proposal and the specific objection at the conference, followed by the adverse ruling, satisfy Fed. R. Civ. P. 51(c), (d)(1) [[AUTH:C51:P1]]. There is no plain-error issue. The actual record of that ruling is at 2-ER-117 and 1-ER-2.
 
 The Court need not and should not determine the manager's motive de novo. Appellee asks the Court to evaluate the law given to the jury and the effect of any error in the context of the evidence and verdict.
 
@@ -137,41 +137,41 @@ ARGUMENT
 
 I. The charge as a whole gave the jury the correct objective and contextual inquiry
 
-The anti-retaliation provision, 29 U.S.C. § 215(a)(3), protects an employee for filing a qualifying complaint. Lambert v. Ackerley, 180 F.3d 997, 1007–08 (9th Cir. 1999) (en banc), establishes that internal complaints can receive protection in this Circuit. The company does not propose a return to a government-filing requirement.
+The anti-retaliation provision, 29 U.S.C. § 215(a)(3) [[AUTH:S215:P1]], protects an employee for filing a qualifying complaint. Lambert v. Ackerley, 180 F.3d 997, 1007–08 (9th Cir. 1999) (en banc) [[AUTH:LAMBERT:P1]], establishes that internal complaints can receive protection in this Circuit. The company does not propose a return to a government-filing requirement.
 
-Kasten v. Saint-Gobain Performance Plastics Corp., 563 U.S. 1, 14 (2011), held that an oral communication can qualify and required objective notice of an assertion of statutory rights and a request for protection, considering both its words and setting. It did not hold that every statement of a payroll discrepancy gives such notice. Rosenfield v. GlobalTranz Enters., Inc., 811 F.3d 282, 286–87 (9th Cir. 2015), applies the contextual approach, accounting for the role of the employee rather than imposing a separate categorical test.
+Kasten v. Saint-Gobain Performance Plastics Corp., 563 U.S. 1, 14 (2011) [[AUTH:KASTEN:P1]], held that an oral communication can qualify and required objective notice of an assertion of statutory rights and a request for protection, considering both its words and setting. It did not hold that every statement of a payroll discrepancy gives such notice. Rosenfield v. GlobalTranz Enters., Inc., 811 F.3d 282, 286–87 (9th Cir. 2015) [[AUTH:ROSENFIELD:P1]], applies the contextual approach, accounting for the role of the employee rather than imposing a separate categorical test.
 
-The final instruction began with the internal-communication principle and asked what a reasonable employer would understand in the content and circumstances. It ended by directing consideration of the entire exchange. 2-ER-109. Those provisions expressly supplied the central inquiry. The Court should evaluate the contested sentence against them, consistently with Gantt v. City of Los Angeles, 717 F.3d 702, 706–08 (9th Cir. 2013).
+The final instruction began with the internal-communication principle and asked what a reasonable employer would understand in the content and circumstances. It ended by directing consideration of the entire exchange. 2-ER-109. Those provisions expressly supplied the central inquiry. The Court should evaluate the contested sentence against them, consistently with Gantt v. City of Los Angeles, 717 F.3d 702, 706–08 (9th Cir. 2013) [[AUTH:GANTT:P1]].
 
 <!-- PAGE 13 -->
 The disputed sentence identified an express allegation of a wage-law violation or its equivalent in ordinary words. Appellee reads the alternative as substantive, not formal: the employee need not separately accuse anyone of illegality if the communication conveys a claim of a protected entitlement that the employer has not honored. The sentence that follows rejects a requirement of a particular grievance form, statutory citation or technical terminology. The remaining language asks the jury to consider the entire exchange and explains that proof of an actual wage violation is not required. 2-ER-109.
 
-Read together, those provisions permitted the jury to determine that the February request conveyed the equivalent assertion in ordinary words. They did not instruct the jury to look for the word illegal. They also permitted a conclusion that an ordinary inquiry lacking a statutory assertion does not qualify. Kasten v. Saint-Gobain Performance Plastics Corp., 563 U.S. 1, 14 (2011), recognizes a need for fair notice beyond the communication's subject matter.
+Read together, those provisions permitted the jury to determine that the February request conveyed the equivalent assertion in ordinary words. They did not instruct the jury to look for the word illegal. They also permitted a conclusion that an ordinary inquiry lacking a statutory assertion does not qualify. Kasten v. Saint-Gobain Performance Plastics Corp., 563 U.S. 1, 14 (2011) [[AUTH:KASTEN:P1]], recognizes a need for fair notice beyond the communication's subject matter.
 
-Appellant's competing interpretation deserves consideration: mandatory wording could be taken as imposing an additional condition. Appellee submits that the whole charge adequately constrained that reading. Gantt v. City of Los Angeles, 717 F.3d 702, 706–08 (9th Cir. 2013), asks whether the governing substance was fairly conveyed, not whether a more elegant alternative was available. The company would not defend a charge that actually demanded an additional accusation independent of fair notice.
+Appellant's competing interpretation deserves consideration: mandatory wording could be taken as imposing an additional condition. Appellee submits that the whole charge adequately constrained that reading. Gantt v. City of Los Angeles, 717 F.3d 702, 706–08 (9th Cir. 2013) [[AUTH:GANTT:P1]], asks whether the governing substance was fairly conveyed, not whether a more elegant alternative was available. The company would not defend a charge that actually demanded an additional accusation independent of fair notice.
 
 <!-- PAGE 14 -->
 II. The governing decisions do not dictate a finding that this exchange constituted a complaint
 
-Lambert v. Ackerley, 180 F.3d 997, 1007–08 (9th Cir. 1999) (en banc), rejects narrow protection limited to formal complaints. It does not eliminate the need to determine the nature of a particular communication. Appellee distinguishes the legal proposition from its application to the record. The issue is not whether the recipient was HR rather than a government official. It is whether the employee conveyed an assertion of statutory rights and a call for protection.
+Lambert v. Ackerley, 180 F.3d 997, 1007–08 (9th Cir. 1999) (en banc) [[AUTH:LAMBERT:P1]], rejects narrow protection limited to formal complaints. It does not eliminate the need to determine the nature of a particular communication. Appellee distinguishes the legal proposition from its application to the record. The issue is not whether the recipient was HR rather than a government official. It is whether the employee conveyed an assertion of statutory rights and a call for protection.
 
-Kasten v. Saint-Gobain Performance Plastics Corp., 563 U.S. 1, 14 (2011), imposes a fair-notice threshold. A recipient must be able reasonably to distinguish a protected assertion from a mere question or routine administrative matter. The Supreme Court did not resolve the factual sufficiency of every complaint meeting a particular linguistic description.
+Kasten v. Saint-Gobain Performance Plastics Corp., 563 U.S. 1, 14 (2011) [[AUTH:KASTEN:P1]], imposes a fair-notice threshold. A recipient must be able reasonably to distinguish a protected assertion from a mere question or routine administrative matter. The Supreme Court did not resolve the factual sufficiency of every complaint meeting a particular linguistic description.
 
-Rosenfield v. GlobalTranz Enters., Inc., 811 F.3d 282, 286–87 (9th Cir. 2015), emphasizes context. Its managerial-employee facts do not establish a heightened threshold for this hourly technician; equally, they do not establish a per se rule for her benefit. The employee's position and ordinary channel of communication are relevant, but neither resolves the dispute as a matter of law. The case supports allowing the jury to evaluate the exchange under the objective test rather than directing a finding based on the word overtime alone.
+Rosenfield v. GlobalTranz Enters., Inc., 811 F.3d 282, 286–87 (9th Cir. 2015) [[AUTH:ROSENFIELD:P1]], emphasizes context. Its managerial-employee facts do not establish a heightened threshold for this hourly technician; equally, they do not establish a per se rule for her benefit. The employee's position and ordinary channel of communication are relevant, but neither resolves the dispute as a matter of law. The case supports allowing the jury to evaluate the exchange under the objective test rather than directing a finding based on the word overtime alone.
 
 <!-- PAGE 15 -->
 The company acknowledges the evidence favoring appellant: her message identified forty regular hours and stated that she was owed overtime for actual work. 2-ER-137. HR and Vale understood the requested payment. 2-ER-31; 2-ER-57. The issue is whether the message, as reasonably understood, asserted a protected right and called for its protection rather than seeking an administrative reconciliation.
 
 The contemporaneous response requested a ticket number, confirmed the work and processed the correction through the prescribed workflow. 2-ER-138; 2-ER-139; 2-ER-146; 2-ER-172. The employee agreed that the amount resolved the missing wages for that week. 2-ER-22. This evidence is not a defense based on waiver, and prompt compliance is not a categorical exclusion from statutory protection. It is evidence about what kind of request was communicated.
 
-The statute does not require an employee to demand an audit, threaten litigation, or criticize a company-wide practice. Appellee's argument is that the particular words and surrounding exchange, taken together, support the verdict. Under Kasten v. Saint-Gobain Performance Plastics Corp., 563 U.S. 1, 14 (2011), and Rosenfield v. GlobalTranz Enters., Inc., 811 F.3d 282, 286–87 (9th Cir. 2015), that assessment is contextual, not a test of formal vocabulary.
+The statute does not require an employee to demand an audit, threaten litigation, or criticize a company-wide practice. Appellee's argument is that the particular words and surrounding exchange, taken together, support the verdict. Under Kasten v. Saint-Gobain Performance Plastics Corp., 563 U.S. 1, 14 (2011) [[AUTH:KASTEN:P1]], and Rosenfield v. GlobalTranz Enters., Inc., 811 F.3d 282, 286–87 (9th Cir. 2015) [[AUTH:ROSENFIELD:P1]], that assessment is contextual, not a test of formal vocabulary.
 
 <!-- PAGE 16 -->
 III. Any imprecision was harmless on the record
 
-Fed. R. Civ. P. 61 requires disregard of errors not affecting substantial rights. Coston v. Nangalama, 13 F.4th 729, 732 (9th Cir. 2021), recognizes harmless-error review of jury instructions. Gantt v. City of Los Angeles, 717 F.3d 702, 706–08 (9th Cir. 2013), places the civil harmlessness burden on the party defending the judgment.
+Fed. R. Civ. P. 61 [[AUTH:C61:P1]] requires disregard of errors not affecting substantial rights. Coston v. Nangalama, 13 F.4th 729, 732 (9th Cir. 2021) [[AUTH:COSTON:P1]], recognizes harmless-error review of jury instructions. Gantt v. City of Los Angeles, 717 F.3d 702, 706–08 (9th Cir. 2013) [[AUTH:GANTT:P1]], places the civil harmlessness burden on the party defending the judgment.
 
-Appellee submits that even if the disputed sentence was imprecise, the rest of the charge squarely permitted an assertion in ordinary words and directed attention to the entire exchange. 2-ER-109. Appellant's closing argument also presented the entitlement language and expressly argued that an administrative correction can protect statutory rights. 2-ER-93. Counsel's argument cannot cure a legally mandatory contrary instruction, but it is part of the context of the trial. The company contends that the principal difference in the parties' competing factual interpretations remained the nature of the exchange under the objective standard of Kasten v. Saint-Gobain Performance Plastics Corp., 563 U.S. 1, 14 (2011).
+Appellee submits that even if the disputed sentence was imprecise, the rest of the charge squarely permitted an assertion in ordinary words and directed attention to the entire exchange. 2-ER-109. Appellant's closing argument also presented the entitlement language and expressly argued that an administrative correction can protect statutory rights. 2-ER-93. Counsel's argument cannot cure a legally mandatory contrary instruction, but it is part of the context of the trial. The company contends that the principal difference in the parties' competing factual interpretations remained the nature of the exchange under the objective standard of Kasten v. Saint-Gobain Performance Plastics Corp., 563 U.S. 1, 14 (2011) [[AUTH:KASTEN:P1]].
 
 The special verdict did not reveal which aspect of that exchange persuaded the jury. 2-ER-119; 2-ER-120. The company does not rely on a finding on causation. Rather, it submits that a correctly instructed jury more probably than not would have understood this single-entry correction in the same way. If the Court concludes the additional mandatory language might have controlled the answer and this record does not satisfy the probability standard, appellee recognizes that harmlessness has not been established.
 
@@ -180,7 +180,7 @@ CONCLUSION AND ALTERNATIVE RELIEF
 
 The Court should affirm the judgment. Appellee submits that the charge as a whole adequately described the objective fair-notice standard and that any imprecision did not affect substantial rights. The company does not contend that an employee must expressly cite the law, that payment of owed wages forfeits protection, or that the jury made findings that the special verdict form leaves blank.
 
-If the Court holds that the charge misstated the legal standard and that the error was not harmless, the company requests a remand for a new trial under a proper instruction. The disputed causal and damages elements remain for determination. Existing stipulations may be respected and the district court should determine the appropriate scope of retrial consistently with the mandate. No basis exists on this record for directing entry of liability judgment or for awarding a particular sum under 29 U.S.C. § 216(b).
+If the Court holds that the charge misstated the legal standard and that the error was not harmless, the company requests a remand for a new trial under a proper instruction. The disputed causal and damages elements remain for determination. Existing stipulations may be respected and the district court should determine the appropriate scope of retrial consistently with the mandate. No basis exists on this record for directing entry of liability judgment or for awarding a particular sum under 29 U.S.C. § 216(b) [[AUTH:S216:P1]].
 
 Respectfully submitted,
 /s/ Nolan F. Ives

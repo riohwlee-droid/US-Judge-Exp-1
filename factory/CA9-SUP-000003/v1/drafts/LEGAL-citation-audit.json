@@ -1,0 +1,119 @@
+{
+  "status": "audits_prepared_pending_gate",
+  "original_documents": 27,
+  "occurrences": 96,
+  "brief_arguments": 92,
+  "lower_uses": 4,
+  "by_document": [
+    {
+      "id": "CA9-SUP-000003-COM",
+      "count": 0
+    },
+    {
+      "id": "CA9-SUP-000003-ANS",
+      "count": 0
+    },
+    {
+      "id": "CA9-SUP-000003-SCHED",
+      "count": 0
+    },
+    {
+      "id": "CA9-SUP-000003-DEP1",
+      "count": 0
+    },
+    {
+      "id": "CA9-SUP-000003-DEP2",
+      "count": 0
+    },
+    {
+      "id": "CA9-SUP-000003-PTO",
+      "count": 0
+    },
+    {
+      "id": "CA9-SUP-000003-PROP",
+      "count": 0
+    },
+    {
+      "id": "CA9-SUP-000003-RESP",
+      "count": 0
+    },
+    {
+      "id": "CA9-SUP-000003-POL",
+      "count": 0
+    },
+    {
+      "id": "CA9-SUP-000003-TIME",
+      "count": 0
+    },
+    {
+      "id": "CA9-SUP-000003-MAIL",
+      "count": 0
+    },
+    {
+      "id": "CA9-SUP-000003-STAFF",
+      "count": 0
+    },
+    {
+      "id": "CA9-SUP-000003-HR",
+      "count": 0
+    },
+    {
+      "id": "CA9-SUP-000003-TEMP",
+      "count": 0
+    },
+    {
+      "id": "CA9-SUP-000003-CONF",
+      "count": 0
+    },
+    {
+      "id": "CA9-SUP-000003-ORDER",
+      "count": 4
+    },
+    {
+      "id": "CA9-SUP-000003-INSTR",
+      "count": 0
+    },
+    {
+      "id": "CA9-SUP-000003-VER",
+      "count": 0
+    },
+    {
+      "id": "CA9-SUP-000003-JUD",
+      "count": 0
+    },
+    {
+      "id": "CA9-SUP-000003-TRIAL",
+      "count": 0
+    },
+    {
+      "id": "CA9-SUP-000003-NOA",
+      "count": 0
+    },
+    {
+      "id": "CA9-SUP-000003-TD",
+      "count": 0
+    },
+    {
+      "id": "CA9-SUP-000003-BRORD",
+      "count": 0
+    },
+    {
+      "id": "CA9-SUP-000003-OPEN",
+      "count": 36
+    },
+    {
+      "id": "CA9-SUP-000003-ANSWER",
+      "count": 37
+    },
+    {
+      "id": "CA9-SUP-000003-REPLY",
+      "count": 19
+    },
+    {
+      "id": "CA9-SUP-000003-AD",
+      "count": 0
+    }
+  ],
+  "lower_order_change": "Added supporting legal rationale to original unsealed order p.2, mirrored verbatim 1-ER-3; no change to ruling or jury charge. Revalidation required.",
+  "cutoff": "2026-11-27"
+}
