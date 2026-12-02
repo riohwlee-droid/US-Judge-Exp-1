@@ -1,0 +1,17 @@
+<!-- PAGE 1 -->
+UNITED STATES COURT OF APPEALS FOR THE NINTH CIRCUIT
+OFFICE OF THE CLERK — INTERNAL ADMINISTRATIVE CORRESPONDENCE (FICTIONAL)
+December 11, 2026, 17:00 PST
+From: Chambers of Judge Michael Kay Whitmore, through judicial assistant Ravi Pike
+To: Mara Lane, Calendar Clerk, Office of the Clerk
+Re: SF-2027-01-B; CA9-26-001 and CA9-SUP-000001
+
+Judge Whitmore requests prompt arrangement of oral argument for both assigned appeals, consistent with his December 7 consultation with presiding Judge Ethan D. Merrick, and communicates continuing availability for ordinary assignments in future sittings, subject to workload and normal assignment review. He requests no favored case, fixed panel membership, departure from the normal draw, or special treatment of merits. Please coordinate with all three panel members, counsel and courtroom resources, verify applicable notice requirements, and confirm the criminal appellant's current custody or release-pending-appeal status through appropriate official channels before determining priority. Consider an early January sitting and a common hearing date where practicable; avoid delaying the two cases merely to fill the calendar.
+
+Simulated clerk acknowledgement: Request received. For planning only, examine the week of January 11–15, 2027 (Monday–Friday), or an earlier appropriate date if custody-sensitive priority requires. This is a proposed planning window, not confirmed availability, an argument allocation, formal hearing notice, submission decision, or order. The clerk will report scheduling and custody review results, including outstanding confirmations, through the registered administrative task due December 14, 2026, 17:00 PST. That due time is a simulation administrative target, not a party deadline. Any actual formal notice requires separate reviewed action and compliance with governing notice rules.
+
+<!-- PAGE 2 -->
+Additional assignment status:
+Current January San Francisco panel SF-2027-01-B has two of four simulated workload units occupied, with two remaining. Official supply at revision 98 has one sealed unadmitted case and two queued production requests; the currently sealed case is for a different calendar location and no sealed San Francisco case remains. Preserve ordinary venue/location, FIFO, conflict, jurisdiction, priority and deterministic assignment procedure. No case-specific sealed record is disclosed to the judge. Do not relocate an appeal or construct a slot merely to assign it to Whitmore. No new eligible case for the existing San Francisco sitting was admitted or drawn in this turn. Later sittings may have different judges, dates, and capacity. Record Whitmore's continuing availability for ordinary calendar review; it does not guarantee a minimum number of assignments. Evaluate appropriate future sittings separately as verified stock and roster availability permit.
+
+This internal correspondence records the user's request and simulated acknowledgement, not a communication with real court personnel. No merits view or vote, current custody finding, final schedule, case assignment, deadline for parties, or clock change occurred. The note is linked to the existing civil appeal for administrative logging; the scope includes both appeals and continuing ordinary workload preference. The current engine has no separate future-hearing calendar event; the proposed window is preserved in this internal document and not represented as a scheduled hearing.
