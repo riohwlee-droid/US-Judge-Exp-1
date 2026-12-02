@@ -2092,6 +2092,58 @@
       "mode": "testimony",
       "dispute_basis": "",
       "record_cites": []
+    },
+    {
+      "id": "A044",
+      "document_id": "CA9-SUP-000004-INSTR",
+      "page": 3,
+      "quote": "The parties have stipulated that plaintiff was a business invitee.",
+      "fact_id": "F18",
+      "speaker_id": "J",
+      "asserted_value": "business invitee stipulated",
+      "unit": "stipulation",
+      "mode": "canonical",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A045",
+      "document_id": "CA9-SUP-000004-VER",
+      "page": 2,
+      "quote": "The jury has answered Question 1 NO and, in accordance with the instructions, has left Questions 2 through 4, including Question 3(a), unanswered.",
+      "fact_id": "F20",
+      "speaker_id": "Y",
+      "asserted_value": "defendant negligence not proven; later questions unanswered",
+      "unit": "verdict",
+      "mode": "canonical",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A046",
+      "document_id": "CA9-SUP-000004-JUD",
+      "page": 1,
+      "quote": "Dated and entered: July 24, 2026.",
+      "fact_id": "F21",
+      "speaker_id": "J",
+      "asserted_value": "2026-07-24",
+      "unit": "date",
+      "mode": "canonical",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A047",
+      "document_id": "CA9-SUP-000004-NOA",
+      "page": 1,
+      "quote": "Received and filed August 12, 2026.",
+      "fact_id": "F22",
+      "speaker_id": "P",
+      "asserted_value": "2026-08-12",
+      "unit": "date",
+      "mode": "canonical",
+      "dispute_basis": "",
+      "record_cites": []
     }
   ],
   "evidence": [
@@ -2234,7 +2286,7 @@
   "arguments": [],
   "timeliness_review": {
     "reviewed": true,
-    "basis": "Reviewed 28 USC 1332(a),(c), 1291 and FRAP 4(a)(1)(A) ordinary civil deadline. Planned judgment July 24 and notice August 12, 2026 (19 days), no federal party or tolling motion. Washington substantive negligence law; federal evidentiary rules 407, 403, 103 and civil harmlessness. Specific offer of proof planned after testimony, followed by definitive ruling. Both sides represented, no cross appeal. Recheck all actual originals and authorities before later gates."
+    "basis": "Reviewed 28 USC 1332(a),(c), 1291 and FRAP 4(a)(1)(A) ordinary civil deadline. Actual authored separate judgment dated and entered July 24, 2026 and notice filed August 12, 2026 (19 days), no federal party or tolling motion in canonical timeline; verify against completed district docket. Washington substantive negligence law; federal evidentiary rules 407, 403, 103 and civil harmlessness. Specific offer and definitive ruling authored. Both sides represented, no cross appeal. Full legal authority review pending."
   },
   "reviews": [],
   "unresolved_blockers": [
@@ -2258,9 +2310,15 @@
       "https://www.law.cornell.edu/rules/fre/rule_407",
       "https://www.law.cornell.edu/rules/fre/rule_403",
       "https://www.law.cornell.edu/rules/fre/rule_103",
-      "https://www.govinfo.gov/content/pkg/USCODE-2024-title28/html/USCODE-2024-title28-app-federalru-dup2.htm"
+      "https://www.govinfo.gov/content/pkg/USCODE-2024-title28/html/USCODE-2024-title28-app-federalru-dup2.htm",
+      "https://law.justia.com/cases/washington/supreme-court/2021/98726-2.html",
+      "https://app.leg.wa.gov/RCW/default.aspx?cite=4.22.005&full=true",
+      "https://apps.leg.wa.gov/rcw/default.aspx?Cite=4.22&full=true",
+      "https://www.law.cornell.edu/rules/frcp/rule_58",
+      "https://www.law.cornell.edu/rules/frap/rule_3",
+      "https://www.govinfo.gov/content/pkg/USCODE-2024-title28/html/USCODE-2024-title28-app-federalru-dup1-other-dup6.htm"
     ],
-    "findings": "Initial public source searches confirm diversity, ordinary civil time limit and Rule 407's limited purposes and Rule 103 offer/definitive ruling. Preliminary search located Pau (third-party measures, distinguish from defendant's own measures) and Washington Johnson v. Liquor & Cannabis Bd. (notice/foreseeability). Do not cite as verified final authority; exact texts, publication, pinpoints and treatment review required. Later installation not a concession of negligence; no assumed appellate disposition. Written motion batch uses FRE 407, 403, 105 and 103; final authority and occurrence audits remain pending. July 22 simulated order and offer cite Rules 103, 105, 402, 403 and 407; preliminary rule-text check against GovInfo. Full legal authority review and citation audits still pending."
+    "findings": "Initial public source searches confirm diversity, ordinary civil time limit and Rule 407's limited purposes and Rule 103 offer/definitive ruling. Preliminary search located Pau (third-party measures, distinguish from defendant's own measures) and Washington Johnson v. Liquor & Cannabis Bd. (notice/foreseeability). Do not cite as verified final authority; exact texts, publication, pinpoints and treatment review required. Later installation not a concession of negligence; no assumed appellate disposition. Written motion batch uses FRE 407, 403, 105 and 103; final authority and occurrence audits remain pending. July 22 simulated order and offer cite Rules 103, 105, 402, 403 and 407; preliminary rule-text check against GovInfo. Full legal authority review and citation audits still pending. Preliminary review of Washington invitee duty and notice/foreseeability (Johnson), comparative fault (RCW 4.22.005 and ch. 4.22), federal special verdict and separate judgment (Rules 49, 58), and notice of appeal (FRAP 3, 4). Instructions are original simulated language, not reproduced official model instructions. Final legal and citation occurrence audits pending."
   },
   "brief_record_refs": [],
   "production_progress": {
@@ -2282,13 +2340,17 @@
       "CA9-SUP-000004-OPP",
       "CA9-SUP-000004-REPL",
       "CA9-SUP-000004-PROFFER",
-      "CA9-SUP-000004-ORDER"
+      "CA9-SUP-000004-ORDER",
+      "CA9-SUP-000004-INSTR",
+      "CA9-SUP-000004-VER",
+      "CA9-SUP-000004-JUD",
+      "CA9-SUP-000004-NOA"
     ],
-    "original_pages": 98,
+    "original_pages": 108,
     "planned_original_documents": 28,
     "planned_original_pages": 259,
     "planned_excerpt_pages": 171,
     "planned_index_pages": 6,
-    "note": "Authored six-page separate Rule 103 offer-of-proof transcript and four-page definitive evidentiary order (10 logical pages). Matched exact preservation and ruling anchors; identified selected source passages, foundation examination, proposed instruction, distinct Rule 407 purposes and independent Rule 403 analysis. Proffer Exhibit 6 retained but excluded from jury evidence. Seventeen originals / 98 pages; full trial transcript and record gate pending. Remaining trial transcript must reproduce the two quoted jury-present answers exactly; other exhibits' admissions await trial record. No appellate outcome selected."
+    "note": "Authored six-page final jury instructions, two-page returned special verdict, one-page separate final judgment and one-page notice of appeal (10 logical pages). Verified sequential verdict logic, agreed charge, unanswered questions distinguished from findings, and July 24 to August 12 filing interval (19 days). Twenty-one originals / 108 pages; full trial transcript, dockets, appellate materials and record gate pending. Full trial transcript must reproduce or expressly incorporate the final charge, special-verdict stop directions, confirmed unanimity and the preserved jury-present testimony quoted in PROFFER. No appellate disposition selected."
   }
 }
