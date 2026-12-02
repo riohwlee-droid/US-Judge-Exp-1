@@ -227,6 +227,11 @@
           "action": "progress",
           "note": "Authored both complete discovery deposition transcripts, 28 original logical pages, with 15 testimony source anchors and two provenance entries. Distinguish filed discovery transcripts from admitted trial evidence. 115 pages / 20 originals; trial and appellate materials pending.",
           "revision": 104
+        },
+        {
+          "action": "progress",
+          "note": "Preserved 32 original trial draft pages, jury selection, openings, sworn examinations and admission of joint exhibits 1–3. Incomplete transcript not counted as filed original.",
+          "revision": 104
         }
       ]
     },
@@ -485,6 +490,14 @@
     "SUPREQ-20261202-307": {
       "request_id": "SUPREQ-20261202-307",
       "request_sha256": "7cb0cebe087518db0be7d6dae2273ee989bdaed57013621d99ad2373f257fbf4",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000003",
+      "job_status": "working",
+      "stage_index": 1
+    },
+    "SUPREQ-20261202-308": {
+      "request_id": "SUPREQ-20261202-308",
+      "request_sha256": "509c20ea4cd01b93bf6d54d41753d97471198b761d1ca2f6545d2026a5b44c8d",
       "status": "accepted",
       "job_id": "CA9-SUP-000003",
       "job_status": "working",
