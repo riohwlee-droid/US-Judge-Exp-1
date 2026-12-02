@@ -217,6 +217,11 @@
           "action": "progress",
           "note": "Authored all six planned exhibit sets (33 original logical pages), exact factual source anchors and admission/provenance entries. Existing five original procedural documents retained. 46 pages across 11 original documents; remaining record and full legal audits incomplete.",
           "revision": 104
+        },
+        {
+          "action": "progress",
+          "note": "Authored seven original pleadings/pretrial/charge documents, 41 logical pages; 87 total pages across 18 originals. Preserved exact challenged charge wording, distinct written objection and agreed special-verdict sequence; remaining transcripts, appellate documents, excerpts and research audits not complete.",
+          "revision": 104
         }
       ]
     },
@@ -459,6 +464,14 @@
     "SUPREQ-20261202-305": {
       "request_id": "SUPREQ-20261202-305",
       "request_sha256": "54d9f90a98468cbbb8887bf188a7693fbc033e13532fbed5749afa688ecd4e8f",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000003",
+      "job_status": "working",
+      "stage_index": 1
+    },
+    "SUPREQ-20261202-306": {
+      "request_id": "SUPREQ-20261202-306",
+      "request_sha256": "4795dbf776262f2e5f23f0e1c9ef403d4b0721b9e9ca3ff5233431d47371b095",
       "status": "accepted",
       "job_id": "CA9-SUP-000003",
       "job_status": "working",
