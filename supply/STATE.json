@@ -267,6 +267,11 @@
           "action": "progress",
           "note": "Completed 18-page answering brief and 8-page reply with source-checked record references. All 27 originals / 266 pages plus 180 excerpt/index pages authored. Full authority/source treatment and citation audit and final seal review remain pending.",
           "revision": 104
+        },
+        {
+          "action": "progress",
+          "note": "Reviewed five cited opinions and seven statutes/rules, verified five CourtListener identities, resolved en banc date discrepancy, preserved source and six later treatment excerpt snapshots. Bounded review, not exhaustive citator clearance. Citation audit and formal briefs/review/seal gates remain.",
+          "revision": 104
         }
       ]
     },
@@ -589,6 +594,14 @@
     "SUPREQ-20261202-315": {
       "request_id": "SUPREQ-20261202-315",
       "request_sha256": "ab5b0204053ebeeabc2d06ee52e499372f13d483b3896c7c0019e622078d378d",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000003",
+      "job_status": "working",
+      "stage_index": 3
+    },
+    "SUPREQ-20261202-316": {
+      "request_id": "SUPREQ-20261202-316",
+      "request_sha256": "11eff92b31bb0884f81a792dfe5ed61b70507f701c1d78a665fd380911c1a53f",
       "status": "accepted",
       "job_id": "CA9-SUP-000003",
       "job_status": "working",
