@@ -788,7 +788,7 @@
       "id": "I1",
       "question": "Whether exclusion of defendant's postincident linked-stanchion installation evidence, offered for disputed operational feasibility and specific impeachment rather than negligence, was erroneous under the federal evidence rules and prejudicial in light of the sequential verdict.",
       "standard_of_review": "Evidentiary rulings generally reviewed for abuse of discretion, underlying rule interpretation separately reviewed for legal error; preserved exclusion requires affected substantial rights. Review the precise disputed feasibility, limiting purpose, alternative proof and Rule 403 balancing; not a new fact trial.",
-      "preservation_status": "Planned written response to motion in limine and specific renewed offer outside jury presence after manager testimony, with excluded exhibit and proposed limiting instruction preserved in record; definitive adverse ruling. Verify original exact pages before later gate.",
+      "preservation_status": "Written opposition and specific renewed offer made outside jury presence after manager testimony; selected source passages and proposed limiting instruction preserved in PROFFER pages 2–5; definitive oral and written adverse ruling in PROFFER page 6 and ORDER pages 1–4. Full trial transcript must reproduce the quoted jury-present exchange exactly and cross-reference separate conference.",
       "ruling_document_id": "CA9-SUP-000004-ORDER",
       "ruling_page": 1,
       "ruling_quote": "The limited-purpose offer of Proffer Exhibit 6 is denied.",
@@ -2040,6 +2040,58 @@
       "mode": "testimony",
       "dispute_basis": "",
       "record_cites": []
+    },
+    {
+      "id": "A040",
+      "document_id": "CA9-SUP-000004-ORDER",
+      "page": 1,
+      "quote": "The limited-purpose offer of Proffer Exhibit 6 is denied.",
+      "fact_id": "F19",
+      "speaker_id": "J",
+      "asserted_value": "installation evidence excluded",
+      "unit": "evidentiary ruling",
+      "mode": "finding",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A041",
+      "document_id": "CA9-SUP-000004-PROFFER",
+      "page": 6,
+      "quote": "The limited-purpose offer of Proffer Exhibit 6 is denied.",
+      "fact_id": "F19",
+      "speaker_id": "J",
+      "asserted_value": "installation evidence excluded",
+      "unit": "evidentiary ruling",
+      "mode": "finding",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A042",
+      "document_id": "CA9-SUP-000004-PROFFER",
+      "page": 4,
+      "quote": "Installation was completed on April 24, 2024.",
+      "fact_id": "F13",
+      "speaker_id": "W1",
+      "asserted_value": "2024-04-24",
+      "unit": "date",
+      "mode": "testimony",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A043",
+      "document_id": "CA9-SUP-000004-PROFFER",
+      "page": 4,
+      "quote": "The staging of carts was changed, but the floor and doorway were the same.",
+      "fact_id": "F14",
+      "speaker_id": "W1",
+      "asserted_value": "cart staging altered; no construction or wall change",
+      "unit": "scope",
+      "mode": "testimony",
+      "dispute_basis": "",
+      "record_cites": []
     }
   ],
   "evidence": [
@@ -2130,7 +2182,7 @@
       ],
       "record_status": "filed",
       "admission_status": "submitted_not_admitted",
-      "provenance": "Retained later work authorization, installation and handover record; complete proffer filed separately from evidence admitted to jury. Planned definitive exclusion requires actual authored ruling and transcript.",
+      "provenance": "Retained later work authorization, installation and handover; authenticated for the limited offer in PROFFER pages 3–4. Definitively excluded from jury evidence by PROFFER page 6 and ORDER pages 1–4; complete four-page proffer retained for review. Existing submitted_not_admitted classification denotes no admission; never include in jury evidence.",
       "page": 2,
       "quote": "Configuration: cart staging altered; no construction or wall change."
     },
@@ -2205,9 +2257,10 @@
       "https://www.law.cornell.edu/rules/frap/rule_4",
       "https://www.law.cornell.edu/rules/fre/rule_407",
       "https://www.law.cornell.edu/rules/fre/rule_403",
-      "https://www.law.cornell.edu/rules/fre/rule_103"
+      "https://www.law.cornell.edu/rules/fre/rule_103",
+      "https://www.govinfo.gov/content/pkg/USCODE-2024-title28/html/USCODE-2024-title28-app-federalru-dup2.htm"
     ],
-    "findings": "Initial public source searches confirm diversity, ordinary civil time limit and Rule 407's limited purposes and Rule 103 offer/definitive ruling. Preliminary search located Pau (third-party measures, distinguish from defendant's own measures) and Washington Johnson v. Liquor & Cannabis Bd. (notice/foreseeability). Do not cite as verified final authority; exact texts, publication, pinpoints and treatment review required. Later installation not a concession of negligence; no assumed appellate disposition. Written motion batch uses FRE 407, 403, 105 and 103; final authority and occurrence audits remain pending."
+    "findings": "Initial public source searches confirm diversity, ordinary civil time limit and Rule 407's limited purposes and Rule 103 offer/definitive ruling. Preliminary search located Pau (third-party measures, distinguish from defendant's own measures) and Washington Johnson v. Liquor & Cannabis Bd. (notice/foreseeability). Do not cite as verified final authority; exact texts, publication, pinpoints and treatment review required. Later installation not a concession of negligence; no assumed appellate disposition. Written motion batch uses FRE 407, 403, 105 and 103; final authority and occurrence audits remain pending. July 22 simulated order and offer cite Rules 103, 105, 402, 403 and 407; preliminary rule-text check against GovInfo. Full legal authority review and citation audits still pending."
   },
   "brief_record_refs": [],
   "production_progress": {
@@ -2227,13 +2280,15 @@
       "CA9-SUP-000004-DEP2",
       "CA9-SUP-000004-MIL",
       "CA9-SUP-000004-OPP",
-      "CA9-SUP-000004-REPL"
+      "CA9-SUP-000004-REPL",
+      "CA9-SUP-000004-PROFFER",
+      "CA9-SUP-000004-ORDER"
     ],
-    "original_pages": 88,
+    "original_pages": 98,
     "planned_original_documents": 28,
     "planned_original_pages": 259,
     "planned_excerpt_pages": 171,
     "planned_index_pages": 6,
-    "note": "Authored defendant's 5-page motion in limine, plaintiff's 5-page opposition, and defendant's 3-page reply (13 logical pages). Preserved distinct physical placement and practical feasibility, conditional impeachment, Rule 403 analysis, proposed limiting instruction and specific offer procedure. Fifteen originals / 88 pages; record gate pending. No trial ruling authored in this batch; no exhibit admission or appellate disposition assumed."
+    "note": "Authored six-page separate Rule 103 offer-of-proof transcript and four-page definitive evidentiary order (10 logical pages). Matched exact preservation and ruling anchors; identified selected source passages, foundation examination, proposed instruction, distinct Rule 407 purposes and independent Rule 403 analysis. Proffer Exhibit 6 retained but excluded from jury evidence. Seventeen originals / 98 pages; full trial transcript and record gate pending. Remaining trial transcript must reproduce the two quoted jury-present answers exactly; other exhibits' admissions await trial record. No appellate outcome selected."
   }
 }
