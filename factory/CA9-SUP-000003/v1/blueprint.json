@@ -1153,7 +1153,50 @@
         "CA9-SUP-000003-TRIAL"
       ],
       "access": "judge",
-      "status": "filed"
+      "status": "filed",
+      "sections": {
+        "table_of_contents": {
+          "page": 2,
+          "heading": "TABLE OF CONTENTS"
+        },
+        "table_of_authorities": {
+          "page": 3,
+          "heading": "TABLE OF AUTHORITIES"
+        },
+        "jurisdiction": {
+          "page": 4,
+          "heading": "JURISDICTIONAL STATEMENT"
+        },
+        "issues": {
+          "page": 5,
+          "heading": "ISSUE PRESENTED"
+        },
+        "statement_of_case": {
+          "page": 6,
+          "heading": "STATEMENT OF THE CASE"
+        },
+        "summary": {
+          "page": 10,
+          "heading": "SUMMARY OF ARGUMENT"
+        },
+        "standard_of_review": {
+          "page": 11,
+          "heading": "STANDARD OF REVIEW"
+        },
+        "argument": {
+          "page": 12,
+          "heading": "ARGUMENT"
+        },
+        "conclusion": {
+          "page": 17,
+          "heading": "CONCLUSION AND REQUESTED RELIEF"
+        },
+        "certificate": {
+          "page": 18,
+          "heading": "CERTIFICATES"
+        }
+      },
+      "body_words_reviewed": 2745
     },
     {
       "id": "CA9-SUP-000003-ER1",
@@ -2440,6 +2483,168 @@
       "mode": "testimony",
       "dispute_basis": "",
       "record_cites": []
+    },
+    {
+      "id": "A074",
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 6,
+      "quote": "I want to make sure I am getting the overtime I am owed for the hours I actually work.",
+      "fact_id": "F07",
+      "speaker_id": "PC",
+      "asserted_value": "unpaid Saturday hours and overtime",
+      "unit": "subject",
+      "mode": "allegation",
+      "dispute_basis": "",
+      "record_cites": [
+        {
+          "cite": "2-ER-137",
+          "quote": "I want to make sure I am getting the overtime I am owed for the hours I actually work."
+        }
+      ]
+    },
+    {
+      "id": "A075",
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 7,
+      "quote": "he acknowledged receipt.",
+      "fact_id": "F08",
+      "speaker_id": "PC",
+      "asserted_value": "received forwarded overtime inquiry",
+      "unit": "knowledge",
+      "mode": "allegation",
+      "dispute_basis": "",
+      "record_cites": [
+        {
+          "cite": "2-ER-139",
+          "quote": "Received. The two-hour estimate may have been carried forward when the labor entry was approved."
+        }
+      ]
+    },
+    {
+      "id": "A076",
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 7,
+      "quote": "a gross adjustment of $84.",
+      "fact_id": "F10",
+      "speaker_id": "PC",
+      "asserted_value": "84.00",
+      "unit": "USD",
+      "mode": "allegation",
+      "dispute_basis": "",
+      "record_cites": [
+        {
+          "cite": "2-ER-146",
+          "quote": "Adjustment gross: $84.00."
+        }
+      ]
+    },
+    {
+      "id": "A077",
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 7,
+      "quote": "marked a qualification field for Vardon unverified.",
+      "fact_id": "F13",
+      "speaker_id": "PC",
+      "asserted_value": "unverified",
+      "unit": "spreadsheet entry",
+      "mode": "allegation",
+      "dispute_basis": "",
+      "record_cites": [
+        {
+          "cite": "2-ER-150",
+          "quote": "Qualification field for M. Vardon: unverified."
+        }
+      ]
+    },
+    {
+      "id": "A078",
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 7,
+      "quote": "had declined two optional Saturday assignments",
+      "fact_id": "F15",
+      "speaker_id": "PC",
+      "asserted_value": "2",
+      "unit": "count",
+      "mode": "allegation",
+      "dispute_basis": "",
+      "record_cites": [
+        {
+          "cite": "2-ER-151",
+          "quote": "She declined two optional Saturday assignments."
+        }
+      ]
+    },
+    {
+      "id": "A079",
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 8,
+      "quote": "Vardon's employment ended March 15, 2024.",
+      "fact_id": "F20",
+      "speaker_id": "PC",
+      "asserted_value": "2024-03-15",
+      "unit": "date",
+      "mode": "allegation",
+      "dispute_basis": "",
+      "record_cites": [
+        {
+          "cite": "2-ER-159",
+          "quote": "Your employment ends on March 15, 2024."
+        }
+      ]
+    },
+    {
+      "id": "A080",
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 8,
+      "quote": "no immediate regular replacement.",
+      "fact_id": "F21",
+      "speaker_id": "PC",
+      "asserted_value": "none",
+      "unit": "staffing",
+      "mode": "allegation",
+      "dispute_basis": "",
+      "record_cites": [
+        {
+          "cite": "2-ER-160",
+          "quote": "Immediate replacement hire: none."
+        }
+      ]
+    },
+    {
+      "id": "A081",
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 4,
+      "quote": "July 17, 2026.",
+      "fact_id": "F25",
+      "speaker_id": "PC",
+      "asserted_value": "2026-07-17",
+      "unit": "date",
+      "mode": "allegation",
+      "dispute_basis": "",
+      "record_cites": [
+        {
+          "cite": "1-ER-1",
+          "quote": "FINAL JUDGMENT — JULY 17, 2026"
+        }
+      ]
+    },
+    {
+      "id": "A082",
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 4,
+      "quote": "August 10, 2026",
+      "fact_id": "F26",
+      "speaker_id": "PC",
+      "asserted_value": "2026-08-10",
+      "unit": "date",
+      "mode": "allegation",
+      "dispute_basis": "",
+      "record_cites": [
+        {
+          "cite": "2-ER-165",
+          "quote": "Dated August 10, 2026."
+        }
+      ]
     }
   ],
   "evidence": [
@@ -4074,10 +4279,11 @@
       "CA9-SUP-000003-TRIAL",
       "CA9-SUP-000003-TD",
       "CA9-SUP-000003-BRORD",
-      "CA9-SUP-000003-AD"
+      "CA9-SUP-000003-AD",
+      "CA9-SUP-000003-OPEN"
     ],
-    "original_pages": 222,
-    "note": "24 original documents (222 pages); both excerpt volumes (174 pages total) and six-page index assembled, appellate docket created. All excerpt mappings and consecutive citation numbers checked. Three appellate briefs, verified authority snapshots and treatment review, final gate and seal pending.",
+    "original_pages": 240,
+    "note": "25 authored original documents, 240 logical pages, including 18-page appellant opening brief with conventional citations and source-checked record anchors. Legal source review, citation tags and treatment audit remain pending; do not regard as legally validated or sealed. Appellee and reply briefs remain.",
     "trial_draft": {
       "path": "factory/CA9-SUP-000003/v1/drafts/TRIAL-pages-001-032.md",
       "anchors_path": "factory/CA9-SUP-000003/v1/drafts/TRIAL-pages-001-032-anchors.json",
@@ -4241,5 +4447,241 @@
       "source_comparison": "All volume 2 page bodies exact after marker substitution; volume 1 built from judgment and order directly. No new evidence or omission within designated documents.",
       "duplicate_source_pages": []
     }
-  }
+  },
+  "brief_record_refs": [
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 4,
+      "cite": "1-ER-1",
+      "quote": "FINAL JUDGMENT — JULY 17, 2026"
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 4,
+      "cite": "2-ER-165",
+      "quote": "Dated August 10, 2026."
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 4,
+      "cite": "2-ER-169",
+      "quote": "No motion altering, amending or seeking a new trial of the judgment is recorded through the notice date."
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 5,
+      "cite": "2-ER-109",
+      "quote": "To qualify, a communication must expressly allege"
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 5,
+      "cite": "2-ER-98",
+      "quote": "To qualify, a communication must expressly allege"
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 5,
+      "cite": "2-ER-128",
+      "quote": "an express accusation that the employer acted unlawfully is not required"
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 5,
+      "cite": "2-ER-117",
+      "quote": "We object to the added express allegation of illegality requirement, not to the fair-notice standard itself."
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 5,
+      "cite": "1-ER-2",
+      "quote": "The objection to the final formulation of Instruction 12 is overruled."
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 6,
+      "cite": "2-ER-122",
+      "quote": "The February 3 service ticket reflected four hours of work"
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 6,
+      "cite": "2-ER-137",
+      "quote": "I want to make sure I am getting the overtime I am owed for the hours I actually work."
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 7,
+      "cite": "2-ER-139",
+      "quote": "Received. The two-hour estimate may have been carried forward when the labor entry was approved."
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 7,
+      "cite": "2-ER-146",
+      "quote": "Adjustment gross: $84.00."
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 7,
+      "cite": "2-ER-148",
+      "quote": "The number of incoming service orders is below the level assumed in the winter schedule."
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 7,
+      "cite": "2-ER-150",
+      "quote": "Qualification field for M. Vardon: unverified."
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 7,
+      "cite": "2-ER-151",
+      "quote": "She declined two optional Saturday assignments."
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 7,
+      "cite": "2-ER-152",
+      "quote": "I propose eliminating Mira Vardon's regular technician position."
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 8,
+      "cite": "2-ER-155",
+      "quote": "Before the reduction is implemented, please clarify the certification and coverage criteria."
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 8,
+      "cite": "2-ER-156",
+      "quote": "I do not claim that Mira refused a required Saturday assignment."
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 8,
+      "cite": "2-ER-157",
+      "quote": "No; entry remains unverified"
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 8,
+      "cite": "2-ER-159",
+      "quote": "Your employment ends on March 15, 2024."
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 8,
+      "cite": "2-ER-160",
+      "quote": "Immediate replacement hire: none."
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 8,
+      "cite": "2-ER-161",
+      "quote": "A customer has requested an unexpected inspection order requiring extra diagnostic coverage over the next several shifts."
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 8,
+      "cite": "2-ER-163",
+      "quote": "Status at April 26: assignment ended."
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 9,
+      "cite": "2-ER-122",
+      "quote": "The February 3 service ticket reflected four hours of work"
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 9,
+      "cite": "2-ER-128",
+      "quote": "an express accusation that the employer acted unlawfully is not required"
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 9,
+      "cite": "2-ER-117",
+      "quote": "We object to the added express allegation of illegality requirement, not to the fair-notice standard itself."
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 9,
+      "cite": "1-ER-2",
+      "quote": "The objection to the final formulation of Instruction 12 is overruled."
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 9,
+      "cite": "2-ER-109",
+      "quote": "To qualify, a communication must expressly allege"
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 9,
+      "cite": "2-ER-119",
+      "quote": "NO [X]"
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 9,
+      "cite": "2-ER-120",
+      "quote": "The jury has answered Question 1 NO"
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 11,
+      "cite": "2-ER-117",
+      "quote": "We object to the added express allegation of illegality requirement, not to the fair-notice standard itself."
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 13,
+      "cite": "2-ER-109",
+      "quote": "To qualify, a communication must expressly allege"
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 14,
+      "cite": "2-ER-109",
+      "quote": "To qualify, a communication must expressly allege"
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 14,
+      "cite": "2-ER-128",
+      "quote": "an express accusation that the employer acted unlawfully is not required"
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 15,
+      "cite": "2-ER-137",
+      "quote": "I want to make sure I am getting the overtime I am owed for the hours I actually work."
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 15,
+      "cite": "2-ER-139",
+      "quote": "Received. The two-hour estimate may have been carried forward when the labor entry was approved."
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 15,
+      "cite": "2-ER-146",
+      "quote": "Adjustment gross: $84.00."
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 16,
+      "cite": "2-ER-119",
+      "quote": "NO [X]"
+    },
+    {
+      "document_id": "CA9-SUP-000003-OPEN",
+      "page": 16,
+      "cite": "2-ER-120",
+      "quote": "The jury has answered Question 1 NO"
+    }
+  ]
 }

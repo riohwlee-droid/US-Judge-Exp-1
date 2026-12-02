@@ -1,0 +1,40 @@
+{
+  "status": "preliminary_authority_review_not_final",
+  "cutoff": "2026-11-27",
+  "document_id": "CA9-SUP-000003-OPEN",
+  "record_refs_checked": 39,
+  "factual_annotations": 9,
+  "authorities": [
+    {
+      "name": "Kasten",
+      "citation": "563 U.S. 1, 14 (2011)",
+      "url": "https://www.law.cornell.edu/supct/html/09-834.ZO.html",
+      "scope": "Objective fair notice; oral complaints; internal recipient issue reserved."
+    },
+    {
+      "name": "Lambert",
+      "citation": "180 F.3d 997, 1007–08 (9th Cir. 1999) (en banc)",
+      "url": "https://openjurist.org/180/f3d/997/lambert-v-ackerley",
+      "scope": "Internal complaints, substance and case-by-case specificity; prior panel withdrawn. Metadata date discrepancy still to reconcile."
+    },
+    {
+      "name": "Rosenfield",
+      "citation": "811 F.3d 282, 286–87 (9th Cir. 2015)",
+      "url": "https://law.justia.com/cases/federal/appellate-courts/ca9/13-15292/13-15292-2015-12-14.html",
+      "scope": "Majority applies Kasten contextual standard; employee role relevant; no special categorical rule; dissent not binding."
+    },
+    {
+      "name": "Coston",
+      "citation": "13 F.4th 729, 732 (9th Cir. 2021)",
+      "url": "https://caselaw.findlaw.com/court/us-9th-circuit/2145177.html",
+      "scope": "Legal accuracy de novo, formulation abuse of discretion, harmlessness."
+    },
+    {
+      "name": "Gantt",
+      "citation": "717 F.3d 702, 706–08 (9th Cir. 2013)",
+      "url": "https://law.justia.com/cases/federal/appellate-courts/ca9/11-55000/11-55000-2013-05-31.html",
+      "scope": "Whole charge and civil prejudice. Exact reporter pins, subsequent treatment and source snapshots still pending."
+    }
+  ],
+  "notes": "Searches performed on 2026-12-02 for Kasten/Lambert/Rosenfield, civil instruction review and prejudice, and subsequent treatment. Public opinion texts and relevant passages reviewed. No full citator or complete source snapshots certified. Complete final audits before briefs gate."
+}
