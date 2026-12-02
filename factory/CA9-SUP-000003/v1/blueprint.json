@@ -1169,7 +1169,8 @@
         "CA9-SUP-000003-ORDER"
       ],
       "access": "judge",
-      "status": "filed"
+      "status": "filed",
+      "volume": 1
     },
     {
       "id": "CA9-SUP-000003-ER2",
@@ -1198,7 +1199,8 @@
         "CA9-SUP-000003-POL"
       ],
       "access": "judge",
-      "status": "filed"
+      "status": "filed",
+      "volume": 2
     },
     {
       "id": "CA9-SUP-000003-IDX",
@@ -2581,7 +2583,40 @@
       "quote": "Flexible coverage and the certification comparison, in the context of lower volume."
     }
   ],
-  "excerpts": [],
+  "excerpts": [
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER1",
+      "excerpt_page": 1,
+      "citation_page": 1,
+      "volume": 1,
+      "source_document_id": "CA9-SUP-000003-JUD",
+      "source_page": 1
+    },
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER1",
+      "excerpt_page": 2,
+      "citation_page": 2,
+      "volume": 1,
+      "source_document_id": "CA9-SUP-000003-ORDER",
+      "source_page": 1
+    },
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER1",
+      "excerpt_page": 3,
+      "citation_page": 3,
+      "volume": 1,
+      "source_document_id": "CA9-SUP-000003-ORDER",
+      "source_page": 2
+    },
+    {
+      "excerpt_document_id": "CA9-SUP-000003-ER1",
+      "excerpt_page": 4,
+      "citation_page": 4,
+      "volume": 1,
+      "source_document_id": "CA9-SUP-000003-ORDER",
+      "source_page": 3
+    }
+  ],
   "authorities": [],
   "arguments": [],
   "timeliness_review": {
@@ -2678,16 +2713,17 @@
       "CA9-SUP-000003-DEP2",
       "CA9-SUP-000003-TRIAL",
       "CA9-SUP-000003-TD",
-      "CA9-SUP-000003-BRORD"
+      "CA9-SUP-000003-BRORD",
+      "CA9-SUP-000003-AD"
     ],
-    "original_pages": 220,
-    "note": "23 original documents totaling 220 logical pages authored, including complete certified 100-page trial transcript, district docket and appellate briefing order. All six exhibit admission anchors checked; charge and preservation wording and special verdict cross-checked. Remaining appellate briefs, appellate docket, excerpt map/index, primary authority reviews and full factory validation pending.",
+    "original_pages": 222,
+    "note": "24 original documents (222 pages), appellate docket authored from planned filing inventory; briefs themselves still pending. Volume 1 (4 pages) assembled. Conference pagination and oral charge labels differentiated from separately retained documents without changing spoken words. Volume 2, index and full gate pending.",
     "trial_draft": {
       "path": "factory/CA9-SUP-000003/v1/drafts/TRIAL-pages-001-032.md",
       "anchors_path": "factory/CA9-SUP-000003/v1/drafts/TRIAL-pages-001-032-anchors.json",
       "completed_pages": 100,
       "planned_pages": 100,
-      "words": 17688,
+      "words": 17744,
       "segments": [
         {
           "path": "factory/CA9-SUP-000003/v1/drafts/TRIAL-pages-001-032.md",
@@ -2709,8 +2745,16 @@
       ],
       "next_page": null,
       "status": "assembled_complete",
-      "note": "All 100 pages assembled; previous 74 draft pages preserved, final charge and conference reproduced from original records. Final record gate pending.",
+      "note": "All 100 pages assembled; previous 74 draft pages preserved, final charge and conference reproduced from original records. Final record gate pending. Consolidated transcript conference page breaks normalized without changing spoken words, and judicial speaker labels added to oral charge. Exact page-duplication checks addressed before excerpt production.",
       "final_path": "records/CA9-SUP-000003/v1/TRIAL.md"
+    },
+    "excerpt_work": {
+      "status": "volume1_complete",
+      "volume1_pages": 4,
+      "volume2_pages": 0,
+      "index_pages": 0,
+      "trial_preservation_page": 83,
+      "instructions_page": 94
     }
   }
 }
