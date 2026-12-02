@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "request_id": "REQ-20261211-CA9-CRIMINAL-REPORTS",
+  "request_sha256": "3f62212bf8f21eafaa9aba215c85be8259c200ebdf98411211d51513bd2724b1",
+  "status": "accepted",
+  "checkpoint": "S0013-ca9-dec11-criminal-reports",
+  "revision": 98
+}

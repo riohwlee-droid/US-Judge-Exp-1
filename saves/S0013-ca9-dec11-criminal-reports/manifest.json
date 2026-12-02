@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "S0013-ca9-dec11-criminal-reports",
+  "parent": "S0012-ca9-merrick-continuing-workload",
+  "parent_manifest_sha256": "a60e7b78482fa5dab4d4a9c7c5797f238cc48af836a52e95e97c3710d0f6f516",
+  "base_revision": 92,
+  "revision": 98,
+  "state_path": "saves/S0013-ca9-dec11-criminal-reports/state.json",
+  "events_path": "saves/S0013-ca9-dec11-criminal-reports/events.json",
+  "state_digest": "46b4a130b9552ec210200cf32004d1976ee850be25b0596d2f55de9e682a2ba6",
+  "events_digest": "37dc15f996ddc85f4f551fc98a9387ed5c3cd6466ec49f33b6f43aef16c54ed6"
+}
