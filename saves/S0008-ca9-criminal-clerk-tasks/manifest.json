@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "S0008-ca9-criminal-clerk-tasks",
+  "parent": "S0007-ca9-additional-calendar",
+  "parent_manifest_sha256": "95ba91878c372cd2aadfcc7bb815f4dce9cb8c97525a2bd3ef4c9d171117adf3",
+  "base_revision": 75,
+  "revision": 78,
+  "state_path": "saves/S0008-ca9-criminal-clerk-tasks/state.json",
+  "events_path": "saves/S0008-ca9-criminal-clerk-tasks/events.json",
+  "state_digest": "a97225675b9aa73c460759b68365a0c3468c684a9a4000d549846b4818f66766",
+  "events_digest": "fef5ffcd522bfed5beabb3a05e5725ae55bbf96050f49ac03fba289471c6bff9"
+}

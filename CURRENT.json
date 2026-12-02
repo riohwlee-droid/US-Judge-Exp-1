@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checkpoint": "S0007-ca9-additional-calendar",
-  "revision": 75,
-  "manifest_sha256": "95ba91878c372cd2aadfcc7bb815f4dce9cb8c97525a2bd3ef4c9d171117adf3"
+  "checkpoint": "S0008-ca9-criminal-clerk-tasks",
+  "revision": 78,
+  "manifest_sha256": "ee6d789247d2d6f3044443327890c6d688517d185196e757b790df2efac0f421"
 }
