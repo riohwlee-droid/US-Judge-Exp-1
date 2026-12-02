@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "case_id": "CA9-SUP-000003",
+  "document_id": "CA9-SUP-000003-TRIAL",
+  "status": "assembly_checked_not_factory_validated",
+  "pages": 100,
+  "words": 17688,
+  "previous_drafts": [
+    {
+      "path": "factory/CA9-SUP-000003/v1/drafts/TRIAL-pages-001-032.md",
+      "start": 1,
+      "end": 32
+    },
+    {
+      "path": "factory/CA9-SUP-000003/v1/drafts/TRIAL-pages-033-074.md",
+      "start": 33,
+      "end": 74,
+      "anchors_path": "factory/CA9-SUP-000003/v1/drafts/TRIAL-pages-033-074-anchors.json"
+    }
+  ],
+  "admissions": [
+    {
+      "name": "Joint Exhibit 1",
+      "page": 22
+    },
+    {
+      "name": "Joint Exhibit 2",
+      "page": 24
+    },
+    {
+      "name": "Joint Exhibit 3",
+      "page": 26
+    },
+    {
+      "name": "Defendant Exhibit 4",
+      "page": 43
+    },
+    {
+      "name": "Joint Exhibit 5",
+      "page": 47
+    },
+    {
+      "name": "Plaintiff Exhibit 6",
+      "page": 71
+    }
+  ],
+  "conference_pages": [
+    79,
+    84
+  ],
+  "preservation_page": 83,
+  "instructions_pages": [
+    90,
+    97
+  ],
+  "instruction12_page": 94,
+  "verdict_page": 99,
+  "anchors_added": 23,
+  "checks": [
+    "Continuous 1–100 page markers",
+    "Prior draft text preserved except whitespace normalization",
+    "Final conference reproduced from separate original, excluding separate certificate and caption",
+    "Written instructions reproduced as oral charge, excluding caption and signature",
+    "Special verdict matches returned form, no findings on unanswered questions",
+    "Docket dates and filed document IDs follow blueprint; no tolling motion recorded",
+    "ER2 dependency list includes admitted five-page policy exhibit; full excerpts not yet assembled"
+  ]
+}
