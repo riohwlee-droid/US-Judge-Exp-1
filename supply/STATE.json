@@ -296,9 +296,9 @@
       "track": "civil_trial",
       "origin_district": "WDWA",
       "legal_cutoff": "2026-11-27",
-      "status": "rework",
-      "stage_index": 2,
-      "attempt": 1,
+      "status": "working",
+      "stage_index": 3,
+      "attempt": 2,
       "blueprint_path": "factory/CA9-SUP-000004/v1/blueprint.json",
       "release_path": null,
       "release_digest": null,
@@ -388,6 +388,16 @@
         {
           "action": "validation_failed",
           "note": "excerpts: missing excerpt index entry 1-ER-3",
+          "revision": 104
+        },
+        {
+          "action": "retry",
+          "note": "Repair index to explicitly enumerate every citation page (171 entries). No source pages or citation numbers changed.",
+          "revision": 104
+        },
+        {
+          "action": "advance",
+          "note": "Resubmit index after explicit per-page enumeration; all 171 exact source page mappings and all 129 record references preserved.",
           "revision": 104
         }
       ]
@@ -854,6 +864,22 @@
       "job_status": "rework",
       "stage_index": 2,
       "reason": "excerpts: missing excerpt index entry 1-ER-3"
+    },
+    "SUPREQ-20261203-336": {
+      "request_id": "SUPREQ-20261203-336",
+      "request_sha256": "765a83cbc7c7ffd005bf4fc48159bd900f782f9867ee5614a0ddfd7ae3ec7522",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000004",
+      "job_status": "working",
+      "stage_index": 2
+    },
+    "SUPREQ-20261203-337": {
+      "request_id": "SUPREQ-20261203-337",
+      "request_sha256": "3cd18999619fb50d78fd65bc4800920de79f0af8a14a788a35826be7814ff240",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000004",
+      "job_status": "working",
+      "stage_index": 3
     }
   },
   "as_of_checkpoint": "S0015-ca9-dec14-calendar-status",
