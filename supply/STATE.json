@@ -354,6 +354,16 @@
           "action": "progress",
           "note": "Authored six-page final jury instructions, two-page returned special verdict, one-page separate final judgment and one-page notice of appeal (10 logical pages). Verified sequential verdict logic, agreed charge, unanswered questions distinguished from findings, and July 24 to August 12 filing interval (19 days). Twenty-one originals / 108 pages; full trial transcript, dockets, appellate materials and record gate pending.",
           "revision": 104
+        },
+        {
+          "action": "progress",
+          "note": "Authored 30 contiguous logical pages of incomplete trial transcript (6721 whitespace-delimited words including page markers): day-one selection of eight jurors, openings, stipulations, custodian testimony and admission of Exhibits 1–3, plaintiff testimony, beginning of receiving attendant direct and overnight recess. Draft stored separately; not certified or counted as complete. Twenty-one completed originals / 108 pages unchanged; trial draft continuation required.",
+          "revision": 104
+        },
+        {
+          "action": "progress",
+          "note": "Authored trial draft pages 31–60 (6482 words), completed day two including Ives, Dace, Wren and recalled plaintiff, recorded admission of Exhibits 4–5 and plaintiff resting; day three Vale testimony, exact two jury-present answers from PROFFER page 2 at trial draft page 57, separate conference cross-reference and opening of Arlen testimony. Exhibit 6 excluded, not jury evidence. Incomplete draft 60/100 pages; 21 completed originals/108 pages unchanged.",
+          "revision": 104
         }
       ]
     }
@@ -758,6 +768,22 @@
     "SUPREQ-20261203-328": {
       "request_id": "SUPREQ-20261203-328",
       "request_sha256": "7c75974cea7525d11d4e579e2f8b280bf79b24738dcd0241362ff62a967285e6",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000004",
+      "job_status": "working",
+      "stage_index": 1
+    },
+    "SUPREQ-20261203-329": {
+      "request_id": "SUPREQ-20261203-329",
+      "request_sha256": "0f037612bb923102ec47576ef98fc5c90e2897fe103f91cf15459b04f0491d88",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000004",
+      "job_status": "working",
+      "stage_index": 1
+    },
+    "SUPREQ-20261203-330": {
+      "request_id": "SUPREQ-20261203-330",
+      "request_sha256": "5db01cac833256076ea87c6b597f36a81baef8d42cb38d7218309472d1c283a3",
       "status": "accepted",
       "job_id": "CA9-SUP-000004",
       "job_status": "working",
