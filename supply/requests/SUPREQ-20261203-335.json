@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "request_id": "SUPREQ-20261203-335",
+  "action": "advance",
+  "job_id": "CA9-SUP-000004",
+  "expected_status": "working",
+  "stage": "excerpts",
+  "note": "Record gate accepted. Compared all 171 excerpt pages with original source pages, all 18 index groups, continuous citations and no duplicate selected source pages. Checked 129 brief record references, 29 docket entries and exact oral/written ruling and offer anchors. Local-rule logical layout: judgment and written/ oral ruling discussion in volume one, reverse-chronological grouped material and notice/docket last in volume two. Actual physical PDF formatting not certified."
+}
