@@ -1,0 +1,126 @@
+[
+  {
+    "id": "EV-20261214-CA9-FINAL-CALENDAR-1",
+    "type": "document.register",
+    "payload": {
+      "document": {
+        "id": "CA9-26-001-CLERK-CALENDAR-FINAL-01",
+        "case_id": "CA9-26-001",
+        "title": "Clerk — final calendar coordination and priority review",
+        "kind": "correspondence",
+        "path": "records/CA9-26-001/chambers/CLERK-CALENDAR-FINAL-01-v1.md",
+        "sha256": "b3b3ca2b6ceec6eee37002f2227d88722d1670f53306c5b31521f89ee718ddd3",
+        "pages": 2,
+        "page_system": "stable_logical_pages",
+        "access": "judge",
+        "status": "internal",
+        "filed_at": "2026-12-14T17:00:00-08:00",
+        "supersedes": null,
+        "author_id": "U-CLERK-03",
+        "citations": [
+          {
+            "document_id": "CA9-26-001-CLERK-CALENDAR-STATUS-01",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-CLERK-CALENDAR-STATUS-01",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-26-001-CLERK-CALENDAR-STATUS-01",
+            "page": 3
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "EV-20261214-CA9-FINAL-CALENDAR-2",
+    "type": "document.register",
+    "payload": {
+      "document": {
+        "id": "CA9-26-001-CHIEF-CALENDAR-APPROVAL-01",
+        "case_id": "CA9-26-001",
+        "title": "Chief Judge — calendar-policy exception approval",
+        "kind": "correspondence",
+        "path": "records/CA9-26-001/chambers/CHIEF-CALENDAR-APPROVAL-01-v1.md",
+        "sha256": "7dbe6e666d409c43ca54103054f61302376c08ab29bbfbf64d5a1f23258a5973",
+        "pages": 1,
+        "page_system": "stable_logical_pages",
+        "access": "judge",
+        "status": "internal",
+        "filed_at": "2026-12-14T17:00:00-08:00",
+        "supersedes": null,
+        "author_id": "J-CA9-05",
+        "citations": [
+          {
+            "document_id": "CA9-26-001-CLERK-CALENDAR-FINAL-01",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-26-001-CLERK-CALENDAR-FINAL-01",
+            "page": 2
+          },
+          {
+            "document_id": "CA9-26-001-CLERK-CALENDAR-STATUS-01",
+            "page": 2
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "EV-20261214-CA9-FINAL-CALENDAR-3",
+    "type": "document.register",
+    "payload": {
+      "document": {
+        "id": "CA9-SUP-000001-ORAL-ARGUMENT-NOTICE-01",
+        "case_id": "CA9-SUP-000001",
+        "title": "Notice of oral argument — January 28, 2027",
+        "kind": "order_appeal",
+        "path": "records/CA9-SUP-000001/chambers/ORAL-ARGUMENT-NOTICE-01-v1.md",
+        "sha256": "6fdf41b411c90098f630a869656b33e63d7403d18d32b61c2386d410e9a943f6",
+        "pages": 1,
+        "page_system": "stable_logical_pages",
+        "access": "judge",
+        "status": "filed",
+        "filed_at": "2026-12-14T17:00:00-08:00",
+        "supersedes": null,
+        "author_id": "U-CLERK-01",
+        "citations": [
+          {
+            "document_id": "CA9-26-001-CHIEF-CALENDAR-APPROVAL-01",
+            "page": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "EV-20261214-CA9-FINAL-CALENDAR-4",
+    "type": "document.register",
+    "payload": {
+      "document": {
+        "id": "CA9-26-001-ORAL-ARGUMENT-NOTICE-01",
+        "case_id": "CA9-26-001",
+        "title": "Notice of oral argument — January 28, 2027",
+        "kind": "order_appeal",
+        "path": "records/CA9-26-001/chambers/ORAL-ARGUMENT-NOTICE-01-v1.md",
+        "sha256": "8aac1c8a4ce7719e4a3ba72b5238e464a1625c88a520b505e29b08308589cef5",
+        "pages": 1,
+        "page_system": "stable_logical_pages",
+        "access": "judge",
+        "status": "filed",
+        "filed_at": "2026-12-14T17:00:00-08:00",
+        "supersedes": null,
+        "author_id": "U-CLERK-01",
+        "citations": [
+          {
+            "document_id": "CA9-26-001-CHIEF-CALENDAR-APPROVAL-01",
+            "page": 1
+          }
+        ]
+      }
+    }
+  }
+]

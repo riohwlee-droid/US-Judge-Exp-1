@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checkpoint": "S0015-ca9-dec14-calendar-status",
-  "revision": 104,
+  "checkpoint": "S0016-ca9-final-argument-calendar",
+  "revision": 108,
   "campaign_status": "active",
   "inventory": {
     "cutoff": "2026-11-27",

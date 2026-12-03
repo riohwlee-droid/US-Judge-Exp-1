@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "S0016-ca9-final-argument-calendar",
+  "parent": "S0015-ca9-dec14-calendar-status",
+  "parent_manifest_sha256": "619e61b6fcff316fc03ce204379bc7103692ef204401ae5a7557549dfe66673d",
+  "base_revision": 104,
+  "revision": 108,
+  "state_path": "saves/S0016-ca9-final-argument-calendar/state.json",
+  "events_path": "saves/S0016-ca9-final-argument-calendar/events.json",
+  "state_digest": "f6dd4770c6eb3aa266d262f0d11b705bf10d906e391dc89319dfcfe7784bf433",
+  "events_digest": "d28cb714766826313b535d12cf7ae80a8792f7a897e0517adbeecd96d5fb7b9a"
+}
