@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "request_id": "REQ-20270128-CA9-PREARGUMENT",
+  "request_sha256": "996c9d9ec0b0c214cfd16616e061b3a28840499ab34ff14e9566ca29a2213b5f",
+  "status": "accepted",
+  "checkpoint": "S0017-ca9-jan28-preargument",
+  "revision": 118
+}
