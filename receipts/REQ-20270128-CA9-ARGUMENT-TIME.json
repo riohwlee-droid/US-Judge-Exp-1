@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "request_id": "REQ-20270128-CA9-ARGUMENT-TIME",
+  "request_sha256": "a460672a8522b9996b24e73829af2f12bf2d12184350cd03bc0c0fe4de97faa3",
+  "status": "accepted",
+  "checkpoint": "S0019-ca9-jan28-argument-time",
+  "revision": 120
+}

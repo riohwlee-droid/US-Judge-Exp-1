@@ -1,0 +1,10 @@
+[
+  {
+    "id": "EV-20270128-CA9-ARGUMENT-TIME",
+    "type": "time.advance",
+    "payload": {
+      "user_authorized": true,
+      "minutes": 15
+    }
+  }
+]

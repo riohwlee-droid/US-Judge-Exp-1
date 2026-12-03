@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "S0019-ca9-jan28-argument-time",
+  "parent": "S0018-ca9-jan28-panel-waiting-room",
+  "parent_manifest_sha256": "83dc5b0340f6e218a6c151ea1570fda4bbc28dbcaaba70aa8bae6435544277bb",
+  "base_revision": 119,
+  "revision": 120,
+  "state_path": "saves/S0019-ca9-jan28-argument-time/state.json",
+  "events_path": "saves/S0019-ca9-jan28-argument-time/events.json",
+  "state_digest": "73bb4ec4e5cc6839a6d1e05cde7889e17b86e3cdfb121a4bdbe022a5d5123cb1",
+  "events_digest": "b1309d0e1604133902f658c701d8e565d1c2cb080f8039154cd3683ce59ee4cf"
+}
