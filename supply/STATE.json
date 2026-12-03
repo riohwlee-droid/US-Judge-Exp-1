@@ -399,6 +399,11 @@
           "action": "advance",
           "note": "Resubmit index after explicit per-page enumeration; all 171 exact source page mappings and all 129 record references preserved.",
           "revision": 104
+        },
+        {
+          "action": "progress",
+          "note": "Verified and retained 20 authorities (6 cases, 14 statutes/rules) and four distinct subsequent-treatment excerpts; Gauthier amendment and corrected Washington pinpoint in briefs. Bounded opinion review, no commercial citator; full occurrence audit and final gates still pending.",
+          "revision": 104
         }
       ]
     }
@@ -876,6 +881,14 @@
     "SUPREQ-20261203-337": {
       "request_id": "SUPREQ-20261203-337",
       "request_sha256": "3cd18999619fb50d78fd65bc4800920de79f0af8a14a788a35826be7814ff240",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000004",
+      "job_status": "working",
+      "stage_index": 3
+    },
+    "SUPREQ-20261203-338": {
+      "request_id": "SUPREQ-20261203-338",
+      "request_sha256": "4c39f8d2bd482cf723427bb5615b5f5998f0f32eef746d48fc2a8658fbdf1fe8",
       "status": "accepted",
       "job_id": "CA9-SUP-000004",
       "job_status": "working",
