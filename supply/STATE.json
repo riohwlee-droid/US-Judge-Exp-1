@@ -369,6 +369,11 @@
           "action": "progress",
           "note": "Completed 100-page trial transcript by authoring pages 61–100 (7493 words including verbatim charge). Finalized defense testimony, charge conference, adversarial closings, all 11 substantive written instructions, sequential verdict and individual unanimity confirmation. Five exhibit admissions linked to exact transcript pages; Exhibit 6 excluded; both depositions not admitted wholesale. Eleven factual anchors verified. Completed originals 22/28, 208/259 logical pages. Draft superseded by final certified original; docket and briefing order still pending; no record gate requested.",
           "revision": 104
+        },
+        {
+          "action": "progress",
+          "note": "Authored both docket snapshots and appellate briefing order (7 original logical pages); created both record excerpt volumes (171 source pages) and six-page index, with one-to-one source mappings. Appellate docket includes planned later filings; actual briefs still pending in production. Twenty-five originals/215 pages; no seal.",
+          "revision": 104
         }
       ]
     }
@@ -797,6 +802,14 @@
     "SUPREQ-20261203-331": {
       "request_id": "SUPREQ-20261203-331",
       "request_sha256": "b9bb1d765e8719629341c8b0b8b7b31edf0348ae7a282950a09b0d2900c765d7",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000004",
+      "job_status": "working",
+      "stage_index": 1
+    },
+    "SUPREQ-20261203-332": {
+      "request_id": "SUPREQ-20261203-332",
+      "request_sha256": "ab10a5a031bc47efca9b579d44ca15eb28a88ac84edaf80669201d752212d0dc",
       "status": "accepted",
       "job_id": "CA9-SUP-000004",
       "job_status": "working",
