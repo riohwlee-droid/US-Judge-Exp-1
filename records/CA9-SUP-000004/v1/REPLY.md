@@ -19,7 +19,7 @@ Prejudice on the first verdict question — 6
 Conclusion — 7
 Certificates — 8
 Authorities:
-Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986) — 3
+Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), as amended, 805 F.2d 337 (9th Cir. 1986) — 3
 Anderson v. Malloy, 700 F.2d 1208, 1213–14 (8th Cir. 1983) — 3
 Hardy v. Chemetron Corp., 870 F.2d 1007, 1010–12 (5th Cir. 1989) — 4
 Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020) — 6
@@ -29,7 +29,7 @@ Fed. R. Civ. P. 61; 28 U.S.C. § 2111
 <!-- PAGE 3 -->
 I. THE CONCESSION DID NOT RESOLVE THE OPERATIONAL DISPUTE
 Appellee correctly observes that Vale conceded physical placement. It also correctly notes he did not deny every possible staging adjustment. But neither proposition concedes the practical use of the precise precaution offered: a linked boundary coordinated with cart access by means of altered staging. His statement about the original arrangement was the obstacle to that argument. 2-ER-68 The separate offer defined the precaution to include staging changes. 1-ER-7
-Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986) did not involve an asserted inability to operate the specific precaution while retaining access, as distinct from conceded technological and economic capability. Anderson v. Malloy, 700 F.2d 1208, 1213–14 (8th Cir. 1983) supplies persuasive support for considering the ability to use a precaution successfully. Appellant does not ask this Court to adopt a rule equating feasibility with reasonable care. The implementation record shows a narrower fact: linked units were actually installed on the existing premises with the necessary staging change. 2-ER-121 It does not demonstrate identical conditions or establish a duty to make that change earlier.
+Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), as amended, 805 F.2d 337 (9th Cir. 1986) did not involve an asserted inability to operate the specific precaution while retaining access, as distinct from conceded technological and economic capability. Anderson v. Malloy, 700 F.2d 1208, 1213–14 (8th Cir. 1983) supplies persuasive support for considering the ability to use a precaution successfully. Appellant does not ask this Court to adopt a rule equating feasibility with reasonable care. The implementation record shows a narrower fact: linked units were actually installed on the existing premises with the necessary staging change. 2-ER-121 It does not demonstrate identical conditions or establish a duty to make that change earlier.
 
 <!-- PAGE 4 -->
 II. THE OFFER WAS NOT GENERAL IMPEACHMENT

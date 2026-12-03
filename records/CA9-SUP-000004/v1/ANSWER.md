@@ -29,10 +29,10 @@ The defendant does not contend that the plaintiff waived the exact offer made ou
 TABLE OF AUTHORITIES
 Anderson v. Malloy, 700 F.2d 1208, 1213–14 (8th Cir. 1983) — persuasive, feasibility
 Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020) — standard of review and prejudice
-Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986) — feasibility and improper use
+Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), as amended, 805 F.2d 337 (9th Cir. 1986) — feasibility and improper use
 Hardy v. Chemetron Corp., 870 F.2d 1007, 1010–12 (5th Cir. 1989) — persuasive, impeachment
 United States v. Hinkson, 585 F.3d 1247, 1261–62 (9th Cir. 2009) (en banc) — review of discretionary decision
-Johnson v. Liquor & Cannabis Bd., 197 Wn.2d 605, 621–22, 486 P.3d 125 (2021) — Washington substantive premises law
+Johnson v. Liquor & Cannabis Bd., 197 Wn.2d 605, 618–21, 486 P.3d 125 (2021) — Washington substantive premises law
 28 U.S.C. §§ 1291, 1332, 2111
 Fed. R. App. P. 3, 4(a)(1)(A)
 Fed. R. Civ. P. 61
@@ -89,7 +89,7 @@ If error is found, appellee accepts the civil prejudice framework stated in Barr
 
 <!-- PAGE 12 -->
 ARGUMENT I. FEASIBILITY UNDER RULE 407
-Fed. R. Evid. 407 bars a later precaution offered to prove negligence. The feasibility exception is conditioned on an actual dispute. Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986) is controlling circuit authority on the difference between conceded feasibility and disagreement over the tradeoffs of a safety device. The defendant there did not put feasibility in dispute simply by describing reasons not to adopt the precaution.
+Fed. R. Evid. 407 bars a later precaution offered to prove negligence. The feasibility exception is conditioned on an actual dispute. Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), as amended, 805 F.2d 337 (9th Cir. 1986) is controlling circuit authority on the difference between conceded feasibility and disagreement over the tradeoffs of a safety device. The defendant there did not put feasibility in dispute simply by describing reasons not to adopt the precaution.
 The testimony here distinguished the ability to put movable units on the floor from the need to accommodate receiving traffic. The manager did not deny the ability to alter staging. 2-ER-68 2-ER-69 Counsel confirmed in the separate conference that physical installation was conceded and Operations had discretion to consider different staging. 1-ER-10
 The evidence does not establish that a concrete alternative would accommodate the receiving demands then present. That is the practical judgment the jury was being asked to make in evaluating reasonable care. Appellant's proposed use risks proving the earlier operation unreasonable by showing the company later chose a different arrangement.
 
@@ -97,7 +97,7 @@ The evidence does not establish that a concrete alternative would accommodate th
 I. Continued — The limits of the asserted practical dispute
 Appellant relies on Anderson v. Malloy, 700 F.2d 1208, 1213–14 (8th Cir. 1983), an Eighth Circuit decision, where testimony effectively challenged whether safety devices could provide their intended security. The case is not binding here. Even if feasibility includes practical operation, a fact-specific distinction remains: the witness here qualified the statement by the former cart staging, and the proposed document identifies that staging was changed.
 There is no claim that the new arrangement operated without changed staging. 2-ER-121 Nor is there a measured comparison of earlier and later workload or throughput. 1-ER-9 The document shows a later choice under a revised arrangement; it does not refute the identified constraint under the former arrangement.
-The district court acknowledged appellant's broader contention and assumed it was within the exception for purposes of balancing. 1-ER-3 Thus even if this Court adopts appellant's reading of practical feasibility, the alternative decision must be addressed. Washington law regarding foreseeability, including Johnson v. Liquor & Cannabis Bd., 197 Wn.2d 605, 621–22, 486 P.3d 125 (2021), does not create an exception to the federal evidence rules or establish that every foreseeable risk is negligent.
+The district court acknowledged appellant's broader contention and assumed it was within the exception for purposes of balancing. 1-ER-3 Thus even if this Court adopts appellant's reading of practical feasibility, the alternative decision must be addressed. Washington law regarding foreseeability, including Johnson v. Liquor & Cannabis Bd., 197 Wn.2d 605, 618–21, 486 P.3d 125 (2021), does not create an exception to the federal evidence rules or establish that every foreseeable risk is negligent.
 
 <!-- PAGE 14 -->
 II. IMPEACHMENT DOES NOT SUPPLY A SEPARATE BASIS

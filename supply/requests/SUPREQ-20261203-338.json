@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "request_id": "SUPREQ-20261203-338",
+  "action": "progress",
+  "job_id": "CA9-SUP-000004",
+  "expected_status": "working",
+  "note": "Verified and retained 20 authorities (6 cases, 14 statutes/rules) and four distinct subsequent-treatment excerpts; Gauthier amendment and corrected Washington pinpoint in briefs. Bounded opinion review, no commercial citator; full occurrence audit and final gates still pending."
+}

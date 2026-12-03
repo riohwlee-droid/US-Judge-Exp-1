@@ -30,10 +30,10 @@ The appellant challenges the definitive July 22 order as merged into the final j
 TABLE OF AUTHORITIES
 Anderson v. Malloy, 700 F.2d 1208, 1213–14 (8th Cir. 1983) — persuasive, feasibility
 Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020) — standard of review and prejudice
-Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986) — feasibility and improper use
+Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), as amended, 805 F.2d 337 (9th Cir. 1986) — feasibility and improper use
 Hardy v. Chemetron Corp., 870 F.2d 1007, 1010–12 (5th Cir. 1989) — persuasive, impeachment
 United States v. Hinkson, 585 F.3d 1247, 1261–62 (9th Cir. 2009) (en banc) — review of discretionary decision
-Johnson v. Liquor & Cannabis Bd., 197 Wn.2d 605, 621–22, 486 P.3d 125 (2021) — Washington substantive premises law
+Johnson v. Liquor & Cannabis Bd., 197 Wn.2d 605, 618–21, 486 P.3d 125 (2021) — Washington substantive premises law
 28 U.S.C. §§ 1291, 1332, 2111
 Fed. R. App. P. 3, 4(a)(1)(A)
 Fed. R. Civ. P. 61
@@ -86,14 +86,14 @@ Fed. R. Evid. 103(a)(2) requires the substance of excluded evidence to be made k
 <!-- PAGE 12 -->
 ARGUMENT I. PRACTICAL FEASIBILITY REMAINED DISPUTED
 Fed. R. Evid. 407 protects the policy of encouraging repairs by forbidding the inference of negligence from a subsequent precaution. Its text permits other purposes, including feasibility when disputed. The rule's advisory notes confirm that a permissible purpose remains subject to ordinary evidentiary rules. The dispute must be identified with precision.
-In Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), the defendant conceded both technological and economic feasibility and argued that drawbacks made the proposed safety device undesirable. The Ninth Circuit rejected admission on feasibility grounds in that context. Appellant accepts that principle: a dispute about whether a feasible precaution ought to be adopted is not itself a dispute about feasibility.
+In Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), as amended, 805 F.2d 337 (9th Cir. 1986), the defendant conceded both technological and economic feasibility and argued that drawbacks made the proposed safety device undesirable. The Ninth Circuit rejected admission on feasibility grounds in that context. Appellant accepts that principle: a dispute about whether a feasible precaution ought to be adopted is not itself a dispute about feasibility.
 Here, however, Vale asserted a constraint on use while maintaining access. 2-ER-68 The objection was not that a linked boundary was inconvenient despite an agreed operational solution. The capability to put an object on the floor answers only part of the feasibility proposition. Whether the configuration can coexist with receiving work is another part. Appellee was free to contest the reasonableness of adopting it; appellant was entitled to seek evidence of the narrower practical proposition.
 
 <!-- PAGE 13 -->
 I. Continued — The limited operational proposition
 Anderson v. Malloy, 700 F.2d 1208, 1213–14 (8th Cir. 1983) is persuasive, not binding. There the Eighth Circuit recognized a feasibility dispute where testimony challenged whether safety devices could successfully serve their intended function. The analogy is not perfect: here the asserted constraint is cart access, and Vale expressly limited his answer to the former staging.
 That qualification does not eliminate the dispute over a precaution incorporating a staging adjustment. The offered completion record describes the boundary and an adjustment using existing premises, with connections that can be opened and units repositioned. 2-ER-121 The handover identifies coordination and limits of the comparison. 2-ER-122 The foundation testimony outside the jury's presence confirmed receiving continued under revised instructions. 1-ER-9
-Appellant concedes that the offer cannot establish equivalent staffing, receiving volume or operation with former staging unchanged. The narrower inference is that an arrangement using the same physical premises and modified staging was actually operated. This is probative of availability, not conclusive proof that the precaution should have been used earlier. The distinction is especially material in a claim about a facility's chosen method of operation. See Johnson v. Liquor & Cannabis Bd., 197 Wn.2d 605, 621–22, 486 P.3d 125 (2021) (notice and reasonably foreseeable unsafe conditions; not a federal evidence decision).
+Appellant concedes that the offer cannot establish equivalent staffing, receiving volume or operation with former staging unchanged. The narrower inference is that an arrangement using the same physical premises and modified staging was actually operated. This is probative of availability, not conclusive proof that the precaution should have been used earlier. The distinction is especially material in a claim about a facility's chosen method of operation. See Johnson v. Liquor & Cannabis Bd., 197 Wn.2d 605, 618–21, 486 P.3d 125 (2021) (notice and reasonably foreseeable unsafe conditions; not a federal evidence decision).
 
 <!-- PAGE 14 -->
 II. THE SPECIFIC IMPEACHMENT PURPOSE

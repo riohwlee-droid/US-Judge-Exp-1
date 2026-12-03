@@ -3794,7 +3794,568 @@
       "source_page": 4
     }
   ],
-  "authorities": [],
+  "authorities": [
+    {
+      "id": "GAUTH",
+      "origin": "real",
+      "authority_type": "case",
+      "citation": "Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), as amended, 805 F.2d 337 (9th Cir. 1986)",
+      "court": "ca9",
+      "decided_at": "1986-04-29",
+      "url": "https://www.courtlistener.com/opinion/468638/x/",
+      "verified_at": "2026-12-03",
+      "source_path": "factory/CA9-SUP-000004/v1/law/GAUTH.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "Majority, as amended November 28, 1986; the amendment adds third-party evidence analysis under Rule 403 and denies rehearing, without displacing the feasibility discussion. The case also addresses a preservation deficiency; distinguish the present specific offer. The 1997 Rule 407 amendment codified the product-defect bar. Raymond (1st Cir. 1991) distinguishes stipulated feasibility from other uses; Wanke (N.D. Ind. 1993) cites the amended decision; neither is binding.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "Majority, as amended November 28, 1986; the amendment adds third-party evidence analysis under Rule 403 and denies rehearing, without displacing the feasibility discussion. The case also addresses a preservation deficiency; distinguish the present specific offer. The 1997 Rule 407 amendment codified the product-defect bar. Raymond (1st Cir. 1991) distinguishes stipulated feasibility from other uses; Wanke (N.D. Ind. 1993) cites the amended decision; neither is binding.",
+        "checked_at": "2026-12-03",
+        "method": "CourtListener identity analysis 9540522c; search d71c0a36 or 4a61400a; public opinion and treatment text review."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "788 F.2d at 638",
+          "quote": "AMF conceded that the safety devices were technologically and economically feasible",
+          "proposition": "Conceded technological and economic feasibility is not put in dispute merely by evidence of tradeoffs."
+        }
+      ]
+    },
+    {
+      "id": "AND",
+      "origin": "real",
+      "authority_type": "case",
+      "citation": "Anderson v. Malloy, 700 F.2d 1208, 1213–14 (8th Cir. 1983)",
+      "court": "other_federal",
+      "decided_at": "1983-03-09",
+      "url": "https://www.courtlistener.com/opinion/414497/x/",
+      "verified_at": "2026-12-03",
+      "source_path": "factory/CA9-SUP-000004/v1/law/AND.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "Majority in Part IV; partial dissent expressly disagreed. Different motel-security record. Harrison (1st Cir. 1992) distinguishes specific impeachment statements from broad assertions; Anderson remains persuasive, not a categorical entitlement.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "Majority in Part IV; partial dissent expressly disagreed. Different motel-security record. Harrison (1st Cir. 1992) distinguishes specific impeachment statements from broad assertions; Anderson remains persuasive, not a categorical entitlement.",
+        "checked_at": "2026-12-03",
+        "method": "CourtListener identity analysis 9540522c; search d71c0a36 or 4a61400a; public opinion and treatment text review."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "700 F.2d at 1213–14",
+          "quote": "but also to its ultimate utility and success in its intended performance",
+          "proposition": "Practical effectiveness can be disputed feasibility; specific testimony of ineffective security measures justified later evidence."
+        }
+      ]
+    },
+    {
+      "id": "HARDY",
+      "origin": "real",
+      "authority_type": "case",
+      "citation": "Hardy v. Chemetron Corp., 870 F.2d 1007, 1010–12 (5th Cir. 1989)",
+      "court": "other_federal",
+      "decided_at": "1989-04-25",
+      "url": "https://www.courtlistener.com/opinion/520321/x/",
+      "verified_at": "2026-12-03",
+      "source_path": "factory/CA9-SUP-000004/v1/law/HARDY.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "Majority affirmed exclusion, distinguished Muzyka; dissent would have admitted more. Citation-analysis name-similarity warning resolved by reporter, full caption and majority text. Harrison (1st Cir. 1992) follows the narrow-nexus approach; nonbinding.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "Majority affirmed exclusion, distinguished Muzyka; dissent would have admitted more. Citation-analysis name-similarity warning resolved by reporter, full caption and majority text. Harrison (1st Cir. 1992) follows the narrow-nexus approach; nonbinding.",
+        "checked_at": "2026-12-03",
+        "method": "CourtListener identity analysis 9540522c; search d71c0a36 or 4a61400a; public opinion and treatment text review."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "870 F.2d at 1010–12",
+          "quote": "Evidence of subsequent measures is no more admissible to rebut a claim of non-negligence than it is to prove negligence directly.",
+          "proposition": "General denial of negligence cannot become impeachment merely by relabeling; genuinely specific contradiction is different."
+        }
+      ]
+    },
+    {
+      "id": "BARR",
+      "origin": "real",
+      "authority_type": "case",
+      "citation": "Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020)",
+      "court": "ca9",
+      "decided_at": "2020-03-12",
+      "url": "https://www.courtlistener.com/opinion/4735232/x/",
+      "verified_at": "2026-12-03",
+      "source_path": "factory/CA9-SUP-000004/v1/law/BARR.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "Published panel affirmed challenged evidentiary decisions, reversed separate monetary award. Do not infer reversal for every error. Ninth Circuit published standards-of-review guide cites this proposition; Kelly v. Turner, No. 25-3638 (9th Cir. May 5, 2026) also cites 1127. Bennett concerns separate equitable-remedy proposition, not displacement of this evidentiary standard.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "Published panel affirmed challenged evidentiary decisions, reversed separate monetary award. Do not infer reversal for every error. Ninth Circuit published standards-of-review guide cites this proposition; Kelly v. Turner, No. 25-3638 (9th Cir. May 5, 2026) also cites 1127. Bennett concerns separate equitable-remedy proposition, not displacement of this evidentiary standard.",
+        "checked_at": "2026-12-03",
+        "method": "CourtListener identity analysis 9540522c; search d71c0a36 or 4a61400a; public opinion and treatment text review."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "952 F.3d at 1127",
+          "quote": "we must presume prejudice unless it is more probable than not that the error did not materially affect the verdict.",
+          "proposition": "Civil evidentiary review requires error and prejudice; after error, presume prejudice subject to the more-probable-than-not harmlessness test."
+        }
+      ]
+    },
+    {
+      "id": "HINK",
+      "origin": "real",
+      "authority_type": "case",
+      "citation": "United States v. Hinkson, 585 F.3d 1247, 1261–62 (9th Cir. 2009) (en banc)",
+      "court": "ca9",
+      "decided_at": "2009-11-05",
+      "url": "https://www.courtlistener.com/opinion/1191667/x/",
+      "verified_at": "2026-12-03",
+      "source_path": "factory/CA9-SUP-000004/v1/law/HINK.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "En banc majority, not dissent; criminal new-trial setting but general discretionary standard. United States v. Maier amended July 18, 2011 and later civil opinions apply two-step test. No substitution of appellate preferred weighing.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "En banc majority, not dissent; criminal new-trial setting but general discretionary standard. United States v. Maier amended July 18, 2011 and later civil opinions apply two-step test. No substitution of appellate preferred weighing.",
+        "checked_at": "2026-12-03",
+        "method": "CourtListener identity analysis 9540522c; search d71c0a36 or 4a61400a; public opinion and treatment text review."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "585 F.3d at 1261–62",
+          "quote": "determine de novo whether the trial court identified the correct legal rule to apply to the relief requested.",
+          "proposition": "Two-step abuse-of-discretion inquiry: correct legal rule, then whether application is illogical, implausible or unsupported by record inferences."
+        }
+      ]
+    },
+    {
+      "id": "JOHN",
+      "origin": "real",
+      "authority_type": "case",
+      "citation": "Johnson v. Liquor & Cannabis Bd., 197 Wn.2d 605, 618–21, 486 P.3d 125 (2021)",
+      "court": "state_highest",
+      "decided_at": "2021-05-13",
+      "url": "https://www.courtlistener.com/opinion/10797886/x/",
+      "verified_at": "2026-12-03",
+      "source_path": "factory/CA9-SUP-000004/v1/law/JOHN.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "Washington Supreme Court en banc majority; published reporter verified through reproduced reporter text, official May 13 opinion and CourtListener name/date/docket (reporter index lookup did not find case, name-text lookup matched). Galassi v. Lowe's Home Centers, LLC, 4 Wn.3d 425, 565 P.3d 116 (2025) reaffirms fact-specific exception without strict liability; no shift in negligence burden. State substantive law only; federal evidentiary question distinct.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "Washington Supreme Court en banc majority; published reporter verified through reproduced reporter text, official May 13 opinion and CourtListener name/date/docket (reporter index lookup did not find case, name-text lookup matched). Galassi v. Lowe's Home Centers, LLC, 4 Wn.3d 425, 565 P.3d 116 (2025) reaffirms fact-specific exception without strict liability; no shift in negligence burden. State substantive law only; federal evidentiary question distinct.",
+        "checked_at": "2026-12-03",
+        "method": "CourtListener identity analysis 9540522c; search d71c0a36 or 4a61400a; public opinion and treatment text review."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "197 Wn.2d at 618–21",
+          "quote": "Proof of a dangerous condition remains an element of a premises liability claim.",
+          "proposition": "Washington reasonable foreseeability exception extends beyond self-service, but does not eliminate unsafe-condition proof or other elements."
+        }
+      ]
+    },
+    {
+      "id": "J1291",
+      "origin": "real",
+      "authority_type": "statute",
+      "citation": "28 U.S.C. § 1291",
+      "court": "federal_law",
+      "decided_at": "1982-10-01",
+      "url": "https://uscode.house.gov/us/usc/t28/s1291/",
+      "verified_at": "2026-12-03",
+      "source_path": "factory/CA9-SUP-000004/v1/law/J1291.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "Current OLRC text effective at cutoff; 1982 amendment effective October 1, 1982.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "Current OLRC text effective at cutoff; 1982 amendment effective October 1, 1982.",
+        "checked_at": "2026-12-03",
+        "method": "Official code/current rule text and amendment notes reviewed."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "section 1291",
+          "quote": "jurisdiction of appeals from all final decisions of the district courts",
+          "proposition": "Final district judgment appeal jurisdiction."
+        }
+      ]
+    },
+    {
+      "id": "J1332",
+      "origin": "real",
+      "authority_type": "statute",
+      "citation": "28 U.S.C. § 1332",
+      "court": "federal_law",
+      "decided_at": "2012-01-06",
+      "url": "https://uscode.house.gov/us/usc/t28/s1332/",
+      "verified_at": "2026-12-03",
+      "source_path": "factory/CA9-SUP-000004/v1/law/J1332.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "OLRC through November 23, 2026; 2011 amendment effective after 30 days; 1996 threshold amendment already effective.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "OLRC through November 23, 2026; 2011 amendment effective after 30 days; 1996 threshold amendment already effective.",
+        "checked_at": "2026-12-03",
+        "method": "Official code/current rule text and amendment notes reviewed."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "subsections (a), (c)",
+          "quote": "exceeds the sum or value of $75,000, exclusive of interest and costs",
+          "proposition": "Complete diversity and amount exceeding $75,000; corporate incorporation and principal place of business."
+        }
+      ]
+    },
+    {
+      "id": "J2111",
+      "origin": "real",
+      "authority_type": "statute",
+      "citation": "28 U.S.C. § 2111",
+      "court": "federal_law",
+      "decided_at": "1949-05-24",
+      "url": "https://uscode.house.gov/us/usc/t28/s2111/",
+      "verified_at": "2026-12-03",
+      "source_path": "factory/CA9-SUP-000004/v1/law/J2111.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "OLRC text through November 23, 2026; original 1949 enactment.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "OLRC text through November 23, 2026; original 1949 enactment.",
+        "checked_at": "2026-12-03",
+        "method": "Official code/current rule text and amendment notes reviewed."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "section 2111",
+          "quote": "without regard to errors or defects which do not affect the substantial rights of the parties.",
+          "proposition": "Appellate harmless-error statute."
+        }
+      ]
+    },
+    {
+      "id": "A3",
+      "origin": "real",
+      "authority_type": "rule",
+      "citation": "Fed. R. App. P. 3",
+      "court": "federal_rule",
+      "decided_at": "2021-12-01",
+      "url": "https://www.law.cornell.edu/rules/frap/rule_3",
+      "verified_at": "2026-12-03",
+      "source_path": "factory/CA9-SUP-000004/v1/law/A3.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "Rule 3(c)(4) merger clarification effective December 1, 2021; relevant text in current rule and committee notes.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "Rule 3(c)(4) merger clarification effective December 1, 2021; relevant text in current rule and committee notes.",
+        "checked_at": "2026-12-03",
+        "method": "Official code/current rule text and amendment notes reviewed."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "Rule 3(c)(4)",
+          "quote": "The notice of appeal encompasses all orders that, for purposes of appeal, merge into the designated judgment or appealable order.",
+          "proposition": "Notice encompasses merged interlocutory rulings."
+        }
+      ]
+    },
+    {
+      "id": "A4",
+      "origin": "real",
+      "authority_type": "rule",
+      "citation": "Fed. R. App. P. 4",
+      "court": "federal_rule",
+      "decided_at": "2016-12-01",
+      "url": "https://www.law.cornell.edu/rules/frap/rule_4",
+      "verified_at": "2026-12-03",
+      "source_path": "factory/CA9-SUP-000004/v1/law/A4.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "Current text and amendment notes through cutoff; 2016 amendment effective December 1.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "Current text and amendment notes through cutoff; 2016 amendment effective December 1.",
+        "checked_at": "2026-12-03",
+        "method": "Official code/current rule text and amendment notes reviewed."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "Rule 4(a)(1)(A)",
+          "quote": "within 30 days after entry of the judgment or order appealed from.",
+          "proposition": "Ordinary civil notice deadline, exceptions not triggered on this record."
+        }
+      ]
+    },
+    {
+      "id": "A32",
+      "origin": "real",
+      "authority_type": "rule",
+      "citation": "Fed. R. App. P. 32",
+      "court": "federal_rule",
+      "decided_at": "2019-12-01",
+      "url": "https://www.law.cornell.edu/rules/frap/rule_32",
+      "verified_at": "2026-12-03",
+      "source_path": "factory/CA9-SUP-000004/v1/law/A32.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "Current text and notes, 2019 amendment effective December 1; fictional logical page format, not actual court filing certification.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "Current text and notes, 2019 amendment effective December 1; fictional logical page format, not actual court filing certification.",
+        "checked_at": "2026-12-03",
+        "method": "Official code/current rule text and amendment notes reviewed."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "Rule 32(a)(7)(B)(i)–(ii)",
+          "quote": "contains no more than 13,000 words",
+          "proposition": "Principal brief federal word ceiling 13,000; reply half, 6,500; separate circuit rule may permit more."
+        }
+      ]
+    },
+    {
+      "id": "C49",
+      "origin": "real",
+      "authority_type": "rule",
+      "citation": "Fed. R. Civ. P. 49",
+      "court": "federal_rule",
+      "decided_at": "2007-12-01",
+      "url": "https://www.law.cornell.edu/rules/frcp/rule_49",
+      "verified_at": "2026-12-03",
+      "source_path": "factory/CA9-SUP-000004/v1/law/C49.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "2007 restyling effective December 1; no later amendment identified in reviewed text.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "2007 restyling effective December 1; no later amendment identified in reviewed text.",
+        "checked_at": "2026-12-03",
+        "method": "Official code/current rule text and amendment notes reviewed."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "Rule 49(a)(1)–(2)",
+          "quote": "The court may require a jury to return only a special verdict",
+          "proposition": "Written special verdict and necessary instructions; unanswered conditional questions are not actually returned findings."
+        }
+      ]
+    },
+    {
+      "id": "C58",
+      "origin": "real",
+      "authority_type": "rule",
+      "citation": "Fed. R. Civ. P. 58",
+      "court": "federal_rule",
+      "decided_at": "2007-12-01",
+      "url": "https://www.law.cornell.edu/rules/frcp/rule_58",
+      "verified_at": "2026-12-03",
+      "source_path": "factory/CA9-SUP-000004/v1/law/C58.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "2007 restyling; no later amendment identified in reviewed text.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "2007 restyling; no later amendment identified in reviewed text.",
+        "checked_at": "2026-12-03",
+        "method": "Official code/current rule text and amendment notes reviewed."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "Rule 58(a), (b)(2), (c), (e)",
+          "quote": "Every judgment and amended judgment must be set out in a separate document",
+          "proposition": "Separate judgment; court approves form on special verdict; docket entry and separate document establish entry, costs ordinarily do not delay."
+        }
+      ]
+    },
+    {
+      "id": "C61",
+      "origin": "real",
+      "authority_type": "rule",
+      "citation": "Fed. R. Civ. P. 61",
+      "court": "federal_rule",
+      "decided_at": "2007-12-01",
+      "url": "https://www.law.cornell.edu/rules/frcp/rule_61",
+      "verified_at": "2026-12-03",
+      "source_path": "factory/CA9-SUP-000004/v1/law/C61.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "2007 restyling effective December 1; no later amendment identified in reviewed text.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "2007 restyling effective December 1; no later amendment identified in reviewed text.",
+        "checked_at": "2026-12-03",
+        "method": "Official code/current rule text and amendment notes reviewed."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "Rule 61",
+          "quote": "the court must disregard all errors and defects that do not affect any party's substantial rights.",
+          "proposition": "Civil harmlessness, including exclusion or admission errors."
+        }
+      ]
+    },
+    {
+      "id": "R103",
+      "origin": "real",
+      "authority_type": "rule",
+      "citation": "Fed. R. Evid. 103",
+      "court": "federal_rule",
+      "decided_at": "2011-12-01",
+      "url": "https://www.law.cornell.edu/rules/fre/rule_103",
+      "verified_at": "2026-12-03",
+      "source_path": "factory/CA9-SUP-000004/v1/law/R103.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "GovInfo 2024 Rule 103 and 2011 restyled text; no later material amendment identified through cutoff.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "GovInfo 2024 Rule 103 and 2011 restyled text; no later material amendment identified through cutoff.",
+        "checked_at": "2026-12-03",
+        "method": "Official code/current rule text and amendment notes reviewed."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "Rule 103(a)(2), (b)",
+          "quote": "a party need not renew an objection or offer of proof to preserve a claim of error for appeal.",
+          "proposition": "Substantial rights, specific offer for excluded evidence, no renewal following definitive ruling."
+        }
+      ]
+    },
+    {
+      "id": "R105",
+      "origin": "real",
+      "authority_type": "rule",
+      "citation": "Fed. R. Evid. 105",
+      "court": "federal_rule",
+      "decided_at": "2011-12-01",
+      "url": "https://www.law.cornell.edu/rules/fre/rule_105",
+      "verified_at": "2026-12-03",
+      "source_path": "factory/CA9-SUP-000004/v1/law/R105.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "2011 restyling, relevant text and advisory notes regarding Rule 403.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "2011 restyling, relevant text and advisory notes regarding Rule 403.",
+        "checked_at": "2026-12-03",
+        "method": "Official code/current rule text and amendment notes reviewed."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "Rule 105",
+          "quote": "the court, on timely request, must restrict the evidence to its proper scope and instruct the jury accordingly.",
+          "proposition": "If evidence admitted for limited purpose, timely request requires restriction and instruction; not independent entitlement to admission."
+        }
+      ]
+    },
+    {
+      "id": "R402",
+      "origin": "real",
+      "authority_type": "rule",
+      "citation": "Fed. R. Evid. 402",
+      "court": "federal_rule",
+      "decided_at": "2011-12-01",
+      "url": "https://www.law.cornell.edu/rules/fre/rule_402",
+      "verified_at": "2026-12-03",
+      "source_path": "factory/CA9-SUP-000004/v1/law/R402.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "2011 restyling; GovInfo 2023 text verified.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "2011 restyling; GovInfo 2023 text verified.",
+        "checked_at": "2026-12-03",
+        "method": "Official code/current rule text and amendment notes reviewed."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "Rule 402",
+          "quote": "Relevant evidence is admissible unless any of the following provides otherwise:",
+          "proposition": "General relevance admission subject to listed legal exclusions; irrelevant evidence inadmissible."
+        }
+      ]
+    },
+    {
+      "id": "R403",
+      "origin": "real",
+      "authority_type": "rule",
+      "citation": "Fed. R. Evid. 403",
+      "court": "federal_rule",
+      "decided_at": "2011-12-01",
+      "url": "https://www.law.cornell.edu/rules/fre/rule_403",
+      "verified_at": "2026-12-03",
+      "source_path": "factory/CA9-SUP-000004/v1/law/R403.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "2011 restyling; relevant text and advisory notes reviewed.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "2011 restyling; relevant text and advisory notes reviewed.",
+        "checked_at": "2026-12-03",
+        "method": "Official code/current rule text and amendment notes reviewed."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "Rule 403",
+          "quote": "its probative value is substantially outweighed by a danger of one or more of the following:",
+          "proposition": "Substantial outweighing by enumerated dangers; individualized discretionary balance, consider alternatives."
+        }
+      ]
+    },
+    {
+      "id": "R407",
+      "origin": "real",
+      "authority_type": "rule",
+      "citation": "Fed. R. Evid. 407",
+      "court": "federal_rule",
+      "decided_at": "2011-12-01",
+      "url": "https://www.law.cornell.edu/rules/fre/rule_407",
+      "verified_at": "2026-12-03",
+      "source_path": "factory/CA9-SUP-000004/v1/law/R407.txt",
+      "source_sha256": "server_computed",
+      "source_reviewed": true,
+      "source_review_note": "1997 amendment adds product defect prohibition, 2011 restyling. Current operative text; separate Rule 403 analysis remains necessary.",
+      "subsequent_treatment": {
+        "status": "limited_check",
+        "scope": "1997 amendment adds product defect prohibition, 2011 restyling. Current operative text; separate Rule 403 analysis remains necessary.",
+        "checked_at": "2026-12-03",
+        "method": "Official code/current rule text and amendment notes reviewed."
+      },
+      "pins": [
+        {
+          "id": "P1",
+          "locator": "Rule 407",
+          "quote": "But the court may admit this evidence for another purpose, such as impeachment or — if disputed — proving ownership, control, or the feasibility of precautionary measures.",
+          "proposition": "No proof of prior negligence via subsequent measures; discretionary admission for other proper purposes, including disputed feasibility and genuine impeachment."
+        }
+      ]
+    }
+  ],
   "arguments": [],
   "timeliness_review": {
     "reviewed": true,
@@ -3802,15 +4363,1576 @@
   },
   "reviews": [],
   "unresolved_blockers": [
-    "Final record gate, excerpt format review, legal authority registry/pins and subsequent-treatment check, every legal and factual citation occurrence audit, independent release validation and seal remain pending."
+    "Every citation occurrence and authority annotation, brief sections and factual assertions, final record/semantic review, official briefs/review/seal gates pending."
   ],
   "legal_uses": [],
   "research": {
     "schema_version": 1,
     "cutoff": "2026-11-27",
-    "authority_reviews": [],
+    "authority_reviews": [
+      {
+        "id": "GAUTH",
+        "authority_id": "GAUTH",
+        "citation": "Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), as amended, 805 F.2d 337 (9th Cir. 1986)",
+        "decision_date": "1986-04-29",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-03",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "CourtListener citation analysis 9540522c and search d71c0a36 matched reporter, case, date, lead opinion.",
+        "scope_note": "Majority, as amended November 28, 1986; the amendment adds third-party evidence analysis under Rule 403 and denies rehearing, without displacing the feasibility discussion. The case also addresses a preservation deficiency; distinguish the present specific offer. The 1997 Rule 407 amendment codified the product-defect bar. Raymond (1st Cir. 1991) distinguishes stipulated feasibility from other uses; Wanke (N.D. Ind. 1993) cites the amended decision; neither is binding.",
+        "source_kind": "courtlistener",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000004/v1/law/GAUTH.txt",
+          "sha256": "server_computed",
+          "url": "https://www.courtlistener.com/opinion/468638/x/"
+        },
+        "court_level": "ca9",
+        "opinion_kind": "combined_reviewed",
+        "publication": "published",
+        "panel_kind": "panel",
+        "identity_lookup": {
+          "provider": "courtlistener",
+          "status": "found",
+          "basis": "Citation or name/date search and public original opinion text",
+          "canonical_name": "Gauthier v. AMF, Inc.",
+          "matched_citation": "788 F.2d 634",
+          "cluster_id": 468638,
+          "opinion_id": 468638,
+          "alternate_clusters": []
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "788 F.2d at 638",
+            "proposition": "Conceded technological and economic feasibility is not put in dispute merely by evidence of tradeoffs.",
+            "character": "holding",
+            "status": "usable_limited",
+            "weight": "binding",
+            "reasoning": "Majority, as amended November 28, 1986; the amendment adds third-party evidence analysis under Rule 403 and denies rehearing, without displacing the feasibility discussion. The case also addresses a preservation deficiency; distinguish the present specific offer. The 1997 Rule 407 amendment codified the product-defect bar. Raymond (1st Cir. 1991) distinguishes stipulated feasibility from other uses; Wanke (N.D. Ind. 1993) cites the amended decision; neither is binding.",
+            "applicability": "Apply only reviewed proposition in its procedural and factual context; both parties' arguments remain open.",
+            "limitation": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material."
+          }
+        ],
+        "searches": [
+          {
+            "id": "GAUTH-direct_history",
+            "kind": "direct_history",
+            "provider": "CourtListener identity and public opinion-text / case-citation searches",
+            "query": "788 F.2d 634 rehearing amendment certiorari",
+            "scope": "Majority, as amended November 28, 1986; the amendment adds third-party evidence analysis under Rule 403 and denies rehearing, without displacing the feasibility discussion. The case also addresses a preservation deficiency; distinguish the present specific offer. The 1997 Rule 407 amendment codified the product-defect bar. Raymond (1st Cir. 1991) distinguishes stipulated feasibility from other uses; Wanke (N.D. Ind. 1993) cites the amended decision; neither is binding.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "GAUTH-negative_treatment",
+            "kind": "negative_treatment",
+            "provider": "CourtListener identity and public opinion-text / case-citation searches",
+            "query": "788 F.2d 634 overruled vacated superseded distinguished",
+            "scope": "Majority, as amended November 28, 1986; the amendment adds third-party evidence analysis under Rule 403 and denies rehearing, without displacing the feasibility discussion. The case also addresses a preservation deficiency; distinguish the present specific offer. The 1997 Rule 407 amendment codified the product-defect bar. Raymond (1st Cir. 1991) distinguishes stipulated feasibility from other uses; Wanke (N.D. Ind. 1993) cites the amended decision; neither is binding.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 0,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "GAUTH-later_citing",
+            "kind": "later_citing",
+            "provider": "CourtListener identity and public opinion-text / case-citation searches",
+            "query": "788 F.2d 634 subsequent citing applications of relevant proposition",
+            "scope": "Majority, as amended November 28, 1986; the amendment adds third-party evidence analysis under Rule 403 and denies rehearing, without displacing the feasibility discussion. The case also addresses a preservation deficiency; distinguish the present specific offer. The 1997 Rule 407 amendment codified the product-defect bar. Raymond (1st Cir. 1991) distinguishes stipulated feasibility from other uses; Wanke (N.D. Ind. 1993) cites the amended decision; neither is binding.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [
+          {
+            "search_id": "GAUTH-direct_history",
+            "pin_id": "P1",
+            "citation": "Gauthier v. AMF, Inc., 805 F.2d 337 (9th Cir. 1986)",
+            "court": "ca9",
+            "date": "1986-11-28",
+            "relation": "amended",
+            "operative": false,
+            "locator": "805 F.2d at 338",
+            "quote": "The petition for rehearing is denied, and the suggestion for rehearing en banc is rejected.",
+            "analysis": "Amends third-party evidence discussion and denies rehearing; feasibility reasoning retained.",
+            "source": {
+              "path": "factory/CA9-SUP-000004/v1/law/GAUTH-amend.txt",
+              "sha256": "server_computed",
+              "url": "https://www.courtlistener.com/opinion/479252/x/"
+            }
+          }
+        ]
+      },
+      {
+        "id": "AND",
+        "authority_id": "AND",
+        "citation": "Anderson v. Malloy, 700 F.2d 1208, 1213–14 (8th Cir. 1983)",
+        "decision_date": "1983-03-09",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-03",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "CourtListener citation analysis 9540522c and search d71c0a36 matched reporter, case, date, lead opinion.",
+        "scope_note": "Majority in Part IV; partial dissent expressly disagreed. Different motel-security record. Harrison (1st Cir. 1992) distinguishes specific impeachment statements from broad assertions; Anderson remains persuasive, not a categorical entitlement.",
+        "source_kind": "courtlistener",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000004/v1/law/AND.txt",
+          "sha256": "server_computed",
+          "url": "https://www.courtlistener.com/opinion/414497/x/"
+        },
+        "court_level": "other_federal",
+        "opinion_kind": "majority",
+        "publication": "published",
+        "panel_kind": "panel",
+        "identity_lookup": {
+          "provider": "courtlistener",
+          "status": "found",
+          "basis": "Citation or name/date search and public original opinion text",
+          "canonical_name": "Anderson v. Malloy",
+          "matched_citation": "700 F.2d 1208",
+          "cluster_id": 414497,
+          "opinion_id": 9470329,
+          "alternate_clusters": []
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "700 F.2d at 1213–14",
+            "proposition": "Practical effectiveness can be disputed feasibility; specific testimony of ineffective security measures justified later evidence.",
+            "character": "holding",
+            "status": "usable_limited",
+            "weight": "persuasive",
+            "reasoning": "Majority in Part IV; partial dissent expressly disagreed. Different motel-security record. Harrison (1st Cir. 1992) distinguishes specific impeachment statements from broad assertions; Anderson remains persuasive, not a categorical entitlement.",
+            "applicability": "Apply only reviewed proposition in its procedural and factual context; both parties' arguments remain open.",
+            "limitation": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material."
+          }
+        ],
+        "searches": [
+          {
+            "id": "AND-direct_history",
+            "kind": "direct_history",
+            "provider": "CourtListener identity and public opinion-text / case-citation searches",
+            "query": "700 F.2d 1208 rehearing amendment certiorari",
+            "scope": "Majority in Part IV; partial dissent expressly disagreed. Different motel-security record. Harrison (1st Cir. 1992) distinguishes specific impeachment statements from broad assertions; Anderson remains persuasive, not a categorical entitlement.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 0,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "AND-negative_treatment",
+            "kind": "negative_treatment",
+            "provider": "CourtListener identity and public opinion-text / case-citation searches",
+            "query": "700 F.2d 1208 overruled vacated superseded distinguished",
+            "scope": "Majority in Part IV; partial dissent expressly disagreed. Different motel-security record. Harrison (1st Cir. 1992) distinguishes specific impeachment statements from broad assertions; Anderson remains persuasive, not a categorical entitlement.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 0,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "AND-later_citing",
+            "kind": "later_citing",
+            "provider": "CourtListener identity and public opinion-text / case-citation searches",
+            "query": "700 F.2d 1208 subsequent citing applications of relevant proposition",
+            "scope": "Majority in Part IV; partial dissent expressly disagreed. Different motel-security record. Harrison (1st Cir. 1992) distinguishes specific impeachment statements from broad assertions; Anderson remains persuasive, not a categorical entitlement.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [
+          {
+            "search_id": "AND-later_citing",
+            "pin_id": "P1",
+            "citation": "Harrison v. Sears, Roebuck & Co., 981 F.2d 25 (1st Cir. 1992)",
+            "court": "other_federal",
+            "date": "1992-12-09",
+            "relation": "distinguished",
+            "operative": false,
+            "locator": "981 F.2d at 31",
+            "quote": "cases which have admitted subsequent remedial measure evidence for impeachment purposes tend to involve a greater nexus",
+            "analysis": "Distinguishes Anderson's specific statements from generalized impeachment; persuasive.",
+            "source": {
+              "path": "factory/CA9-SUP-000004/v1/law/HARRISON.txt",
+              "sha256": "server_computed",
+              "url": "https://www.courtlistener.com/opinion/596397/x/"
+            }
+          }
+        ]
+      },
+      {
+        "id": "HARDY",
+        "authority_id": "HARDY",
+        "citation": "Hardy v. Chemetron Corp., 870 F.2d 1007, 1010–12 (5th Cir. 1989)",
+        "decision_date": "1989-04-25",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-03",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "CourtListener citation analysis and lead opinion search; automated name flag resolved by complete case caption and matching reporter.",
+        "scope_note": "Majority affirmed exclusion, distinguished Muzyka; dissent would have admitted more. Citation-analysis name-similarity warning resolved by reporter, full caption and majority text. Harrison (1st Cir. 1992) follows the narrow-nexus approach; nonbinding.",
+        "source_kind": "courtlistener",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000004/v1/law/HARDY.txt",
+          "sha256": "server_computed",
+          "url": "https://www.courtlistener.com/opinion/520321/x/"
+        },
+        "court_level": "other_federal",
+        "opinion_kind": "majority",
+        "publication": "published",
+        "panel_kind": "panel",
+        "identity_lookup": {
+          "provider": "courtlistener",
+          "status": "found",
+          "basis": "Citation or name/date search and public original opinion text",
+          "canonical_name": "Hardy v. Chemetron Corp.",
+          "matched_citation": "870 F.2d 1007",
+          "cluster_id": 520321,
+          "opinion_id": 9478841,
+          "alternate_clusters": []
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "870 F.2d at 1010–12",
+            "proposition": "General denial of negligence cannot become impeachment merely by relabeling; genuinely specific contradiction is different.",
+            "character": "holding",
+            "status": "usable_limited",
+            "weight": "persuasive",
+            "reasoning": "Majority affirmed exclusion, distinguished Muzyka; dissent would have admitted more. Citation-analysis name-similarity warning resolved by reporter, full caption and majority text. Harrison (1st Cir. 1992) follows the narrow-nexus approach; nonbinding.",
+            "applicability": "Apply only reviewed proposition in its procedural and factual context; both parties' arguments remain open.",
+            "limitation": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material."
+          }
+        ],
+        "searches": [
+          {
+            "id": "HARDY-direct_history",
+            "kind": "direct_history",
+            "provider": "CourtListener identity and public opinion-text / case-citation searches",
+            "query": "870 F.2d 1007 rehearing amendment certiorari",
+            "scope": "Majority affirmed exclusion, distinguished Muzyka; dissent would have admitted more. Citation-analysis name-similarity warning resolved by reporter, full caption and majority text. Harrison (1st Cir. 1992) follows the narrow-nexus approach; nonbinding.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 0,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "HARDY-negative_treatment",
+            "kind": "negative_treatment",
+            "provider": "CourtListener identity and public opinion-text / case-citation searches",
+            "query": "870 F.2d 1007 overruled vacated superseded distinguished",
+            "scope": "Majority affirmed exclusion, distinguished Muzyka; dissent would have admitted more. Citation-analysis name-similarity warning resolved by reporter, full caption and majority text. Harrison (1st Cir. 1992) follows the narrow-nexus approach; nonbinding.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 0,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "HARDY-later_citing",
+            "kind": "later_citing",
+            "provider": "CourtListener identity and public opinion-text / case-citation searches",
+            "query": "870 F.2d 1007 subsequent citing applications of relevant proposition",
+            "scope": "Majority affirmed exclusion, distinguished Muzyka; dissent would have admitted more. Citation-analysis name-similarity warning resolved by reporter, full caption and majority text. Harrison (1st Cir. 1992) follows the narrow-nexus approach; nonbinding.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [
+          {
+            "search_id": "HARDY-later_citing",
+            "pin_id": "P1",
+            "citation": "Harrison v. Sears, Roebuck & Co., 981 F.2d 25 (1st Cir. 1992)",
+            "court": "other_federal",
+            "date": "1992-12-09",
+            "relation": "followed",
+            "operative": false,
+            "locator": "981 F.2d at 31",
+            "quote": "cases which have admitted subsequent remedial measure evidence for impeachment purposes tend to involve a greater nexus",
+            "analysis": "Cites Hardy approvingly; persuasive and limited to specific nexus.",
+            "source": {
+              "path": "factory/CA9-SUP-000004/v1/law/HARRISON.txt",
+              "sha256": "server_computed",
+              "url": "https://www.courtlistener.com/opinion/596397/x/"
+            }
+          }
+        ]
+      },
+      {
+        "id": "BARR",
+        "authority_id": "BARR",
+        "citation": "Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020)",
+        "decision_date": "2020-03-12",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-03",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "CourtListener citation analysis 9540522c and search d71c0a36 matched reporter, case, date, lead opinion.",
+        "scope_note": "Published panel affirmed challenged evidentiary decisions, reversed separate monetary award. Do not infer reversal for every error. Ninth Circuit published standards-of-review guide cites this proposition; Kelly v. Turner, No. 25-3638 (9th Cir. May 5, 2026) also cites 1127. Bennett concerns separate equitable-remedy proposition, not displacement of this evidentiary standard.",
+        "source_kind": "courtlistener",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000004/v1/law/BARR.txt",
+          "sha256": "server_computed",
+          "url": "https://www.courtlistener.com/opinion/4735232/x/"
+        },
+        "court_level": "ca9",
+        "opinion_kind": "majority",
+        "publication": "published",
+        "panel_kind": "panel",
+        "identity_lookup": {
+          "provider": "courtlistener",
+          "status": "found",
+          "basis": "Citation or name/date search and public original opinion text",
+          "canonical_name": "Barranco v. 3D Systems Corp.",
+          "matched_citation": "952 F.3d 1122",
+          "cluster_id": 4735232,
+          "opinion_id": 11640464,
+          "alternate_clusters": []
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "952 F.3d at 1127",
+            "proposition": "Civil evidentiary review requires error and prejudice; after error, presume prejudice subject to the more-probable-than-not harmlessness test.",
+            "character": "holding",
+            "status": "usable_limited",
+            "weight": "binding",
+            "reasoning": "Published panel affirmed challenged evidentiary decisions, reversed separate monetary award. Do not infer reversal for every error. Ninth Circuit published standards-of-review guide cites this proposition; Kelly v. Turner, No. 25-3638 (9th Cir. May 5, 2026) also cites 1127. Bennett concerns separate equitable-remedy proposition, not displacement of this evidentiary standard.",
+            "applicability": "Apply only reviewed proposition in its procedural and factual context; both parties' arguments remain open.",
+            "limitation": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material."
+          }
+        ],
+        "searches": [
+          {
+            "id": "BARR-direct_history",
+            "kind": "direct_history",
+            "provider": "CourtListener identity and public opinion-text / case-citation searches",
+            "query": "952 F.3d 1122 rehearing amendment certiorari",
+            "scope": "Published panel affirmed challenged evidentiary decisions, reversed separate monetary award. Do not infer reversal for every error. Ninth Circuit published standards-of-review guide cites this proposition; Kelly v. Turner, No. 25-3638 (9th Cir. May 5, 2026) also cites 1127. Bennett concerns separate equitable-remedy proposition, not displacement of this evidentiary standard.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 0,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "BARR-negative_treatment",
+            "kind": "negative_treatment",
+            "provider": "CourtListener identity and public opinion-text / case-citation searches",
+            "query": "952 F.3d 1122 overruled vacated superseded distinguished",
+            "scope": "Published panel affirmed challenged evidentiary decisions, reversed separate monetary award. Do not infer reversal for every error. Ninth Circuit published standards-of-review guide cites this proposition; Kelly v. Turner, No. 25-3638 (9th Cir. May 5, 2026) also cites 1127. Bennett concerns separate equitable-remedy proposition, not displacement of this evidentiary standard.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 0,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "BARR-later_citing",
+            "kind": "later_citing",
+            "provider": "CourtListener identity and public opinion-text / case-citation searches",
+            "query": "952 F.3d 1122 subsequent citing applications of relevant proposition",
+            "scope": "Published panel affirmed challenged evidentiary decisions, reversed separate monetary award. Do not infer reversal for every error. Ninth Circuit published standards-of-review guide cites this proposition; Kelly v. Turner, No. 25-3638 (9th Cir. May 5, 2026) also cites 1127. Bennett concerns separate equitable-remedy proposition, not displacement of this evidentiary standard.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": []
+      },
+      {
+        "id": "HINK",
+        "authority_id": "HINK",
+        "citation": "United States v. Hinkson, 585 F.3d 1247, 1261–62 (9th Cir. 2009) (en banc)",
+        "decision_date": "2009-11-05",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-03",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "CourtListener citation analysis 9540522c and search d71c0a36 matched reporter, case, date, lead opinion.",
+        "scope_note": "En banc majority, not dissent; criminal new-trial setting but general discretionary standard. United States v. Maier amended July 18, 2011 and later civil opinions apply two-step test. No substitution of appellate preferred weighing.",
+        "source_kind": "courtlistener",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000004/v1/law/HINK.txt",
+          "sha256": "server_computed",
+          "url": "https://www.courtlistener.com/opinion/1191667/x/"
+        },
+        "court_level": "ca9",
+        "opinion_kind": "majority",
+        "publication": "published",
+        "panel_kind": "en_banc",
+        "identity_lookup": {
+          "provider": "courtlistener",
+          "status": "found",
+          "basis": "Citation or name/date search and public original opinion text",
+          "canonical_name": "United States v. Hinkson",
+          "matched_citation": "585 F.3d 1247",
+          "cluster_id": 1191667,
+          "opinion_id": 9553950,
+          "alternate_clusters": []
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "585 F.3d at 1261–62",
+            "proposition": "Two-step abuse-of-discretion inquiry: correct legal rule, then whether application is illogical, implausible or unsupported by record inferences.",
+            "character": "holding",
+            "status": "usable_limited",
+            "weight": "binding",
+            "reasoning": "En banc majority, not dissent; criminal new-trial setting but general discretionary standard. United States v. Maier amended July 18, 2011 and later civil opinions apply two-step test. No substitution of appellate preferred weighing.",
+            "applicability": "Apply only reviewed proposition in its procedural and factual context; both parties' arguments remain open.",
+            "limitation": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material."
+          }
+        ],
+        "searches": [
+          {
+            "id": "HINK-direct_history",
+            "kind": "direct_history",
+            "provider": "CourtListener identity and public opinion-text / case-citation searches",
+            "query": "585 F.3d 1247 rehearing amendment certiorari",
+            "scope": "En banc majority, not dissent; criminal new-trial setting but general discretionary standard. United States v. Maier amended July 18, 2011 and later civil opinions apply two-step test. No substitution of appellate preferred weighing.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 0,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "HINK-negative_treatment",
+            "kind": "negative_treatment",
+            "provider": "CourtListener identity and public opinion-text / case-citation searches",
+            "query": "585 F.3d 1247 overruled vacated superseded distinguished",
+            "scope": "En banc majority, not dissent; criminal new-trial setting but general discretionary standard. United States v. Maier amended July 18, 2011 and later civil opinions apply two-step test. No substitution of appellate preferred weighing.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 0,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "HINK-later_citing",
+            "kind": "later_citing",
+            "provider": "CourtListener identity and public opinion-text / case-citation searches",
+            "query": "585 F.3d 1247 subsequent citing applications of relevant proposition",
+            "scope": "En banc majority, not dissent; criminal new-trial setting but general discretionary standard. United States v. Maier amended July 18, 2011 and later civil opinions apply two-step test. No substitution of appellate preferred weighing.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [
+          {
+            "search_id": "HINK-later_citing",
+            "pin_id": "P1",
+            "citation": "United States v. Maier, No. 09-10397 (9th Cir. July 18, 2011)",
+            "court": "ca9",
+            "date": "2011-07-18",
+            "relation": "followed",
+            "operative": false,
+            "locator": "July 18, 2011 amended opinion, abuse-of-discretion discussion",
+            "quote": "At this stage, we must determine whether the trial court s application of the correct legal standard",
+            "analysis": "Applies two-step test. Quotation retained as plain-text reproduction; not relying on April withdrawn opinion.",
+            "source": {
+              "path": "factory/CA9-SUP-000004/v1/law/MAIER.txt",
+              "sha256": "server_computed",
+              "url": "https://www.courtlistener.com/opinion/221158/x/"
+            }
+          }
+        ]
+      },
+      {
+        "id": "JOHN",
+        "authority_id": "JOHN",
+        "citation": "Johnson v. Liquor & Cannabis Bd., 197 Wn.2d 605, 618–21, 486 P.3d 125 (2021)",
+        "decision_date": "2021-05-13",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-03",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "CourtListener name/text search 4a61400a matched case, date, docket and lead opinion; parallel reporter independently verified from published reproduction and court text.",
+        "scope_note": "Washington Supreme Court en banc majority; published reporter verified through reproduced reporter text, official May 13 opinion and CourtListener name/date/docket (reporter index lookup did not find case, name-text lookup matched). Galassi v. Lowe's Home Centers, LLC, 4 Wn.3d 425, 565 P.3d 116 (2025) reaffirms fact-specific exception without strict liability; no shift in negligence burden. State substantive law only; federal evidentiary question distinct.",
+        "source_kind": "courtlistener",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000004/v1/law/JOHN.txt",
+          "sha256": "server_computed",
+          "url": "https://www.courtlistener.com/opinion/10797886/x/"
+        },
+        "court_level": "state_highest",
+        "opinion_kind": "majority",
+        "publication": "published",
+        "panel_kind": "full_court",
+        "identity_lookup": {
+          "provider": "courtlistener",
+          "status": "found",
+          "basis": "Citation or name/date search and public original opinion text",
+          "canonical_name": "Johnson v. Liquor & Cannabis Bd.",
+          "matched_citation": "197 Wn.2d 605",
+          "cluster_id": 10797886,
+          "opinion_id": 11264560,
+          "alternate_clusters": []
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "197 Wn.2d at 618–21",
+            "proposition": "Washington reasonable foreseeability exception extends beyond self-service, but does not eliminate unsafe-condition proof or other elements.",
+            "character": "holding",
+            "status": "usable_limited",
+            "weight": "binding",
+            "reasoning": "Washington Supreme Court en banc majority; published reporter verified through reproduced reporter text, official May 13 opinion and CourtListener name/date/docket (reporter index lookup did not find case, name-text lookup matched). Galassi v. Lowe's Home Centers, LLC, 4 Wn.3d 425, 565 P.3d 116 (2025) reaffirms fact-specific exception without strict liability; no shift in negligence burden. State substantive law only; federal evidentiary question distinct.",
+            "applicability": "Apply only reviewed proposition in its procedural and factual context; both parties' arguments remain open.",
+            "limitation": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "controlling_state_law_reviewed": true
+          }
+        ],
+        "searches": [
+          {
+            "id": "JOHN-direct_history",
+            "kind": "direct_history",
+            "provider": "CourtListener identity and public opinion-text / case-citation searches",
+            "query": "197 Wn.2d 605 rehearing amendment certiorari",
+            "scope": "Washington Supreme Court en banc majority; published reporter verified through reproduced reporter text, official May 13 opinion and CourtListener name/date/docket (reporter index lookup did not find case, name-text lookup matched). Galassi v. Lowe's Home Centers, LLC, 4 Wn.3d 425, 565 P.3d 116 (2025) reaffirms fact-specific exception without strict liability; no shift in negligence burden. State substantive law only; federal evidentiary question distinct.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 0,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "JOHN-negative_treatment",
+            "kind": "negative_treatment",
+            "provider": "CourtListener identity and public opinion-text / case-citation searches",
+            "query": "197 Wn.2d 605 overruled vacated superseded distinguished",
+            "scope": "Washington Supreme Court en banc majority; published reporter verified through reproduced reporter text, official May 13 opinion and CourtListener name/date/docket (reporter index lookup did not find case, name-text lookup matched). Galassi v. Lowe's Home Centers, LLC, 4 Wn.3d 425, 565 P.3d 116 (2025) reaffirms fact-specific exception without strict liability; no shift in negligence burden. State substantive law only; federal evidentiary question distinct.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 0,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "JOHN-later_citing",
+            "kind": "later_citing",
+            "provider": "CourtListener identity and public opinion-text / case-citation searches",
+            "query": "197 Wn.2d 605 subsequent citing applications of relevant proposition",
+            "scope": "Washington Supreme Court en banc majority; published reporter verified through reproduced reporter text, official May 13 opinion and CourtListener name/date/docket (reporter index lookup did not find case, name-text lookup matched). Galassi v. Lowe's Home Centers, LLC, 4 Wn.3d 425, 565 P.3d 116 (2025) reaffirms fact-specific exception without strict liability; no shift in negligence burden. State substantive law only; federal evidentiary question distinct.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [
+          {
+            "search_id": "JOHN-later_citing",
+            "pin_id": "P1",
+            "citation": "Galassi v. Lowe's Home Centers, LLC, 4 Wn.3d 425, 565 P.3d 116 (2025)",
+            "court": "state_highest",
+            "date": "2025-03-13",
+            "relation": "followed",
+            "operative": false,
+            "locator": "slip op. 9–10",
+            "quote": "the reasonable foreseeability exception applies equally to falling merchandise, slip-and-falls, or other incidents where business invitees are injured by alleged unsafe conditions.",
+            "analysis": "Reaffirms exception is fact-specific and does not shift burdens or eliminate unsafe-condition proof.",
+            "source": {
+              "path": "factory/CA9-SUP-000004/v1/law/GALASSI.txt",
+              "sha256": "server_computed",
+              "url": "https://www.courtlistener.com/opinion/10356162/x/"
+            }
+          }
+        ]
+      },
+      {
+        "id": "J1291",
+        "authority_id": "J1291",
+        "citation": "28 U.S.C. § 1291",
+        "decision_date": "1982-10-01",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-03",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "Current official code or Cornell reproduction of operative federal rules and amendment notes reviewed.",
+        "scope_note": "Current OLRC text effective at cutoff; 1982 amendment effective October 1, 1982.",
+        "source_kind": "official",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000004/v1/law/J1291.txt",
+          "sha256": "server_computed",
+          "url": "https://uscode.house.gov/us/usc/t28/s1291/"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "section 1291",
+            "proposition": "Final district judgment appeal jurisdiction.",
+            "character": "text",
+            "status": "usable_limited",
+            "weight": "text",
+            "reasoning": "Current OLRC text effective at cutoff; 1982 amendment effective October 1, 1982.",
+            "applicability": "Applicable federal civil procedure/evidence/jurisdiction in the simulated case.",
+            "limitation": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material."
+          }
+        ],
+        "searches": [
+          {
+            "id": "J1291-version_history",
+            "kind": "version_history",
+            "provider": "Official US Code/GovInfo and Cornell federal-rule text and notes",
+            "query": "28 U.S.C. § 1291 version_history",
+            "scope": "Current OLRC text effective at cutoff; 1982 amendment effective October 1, 1982.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "J1291-amendments",
+            "kind": "amendments",
+            "provider": "Official US Code/GovInfo and Cornell federal-rule text and notes",
+            "query": "28 U.S.C. § 1291 amendments",
+            "scope": "Current OLRC text effective at cutoff; 1982 amendment effective October 1, 1982.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "version_basis": "Current OLRC text effective at cutoff; 1982 amendment effective October 1, 1982.",
+        "jurisdiction_basis": "Federal civil action and represented Ninth Circuit appeal.",
+        "effective_from": "1982-10-01",
+        "effective_to": null
+      },
+      {
+        "id": "J1332",
+        "authority_id": "J1332",
+        "citation": "28 U.S.C. § 1332",
+        "decision_date": "2012-01-06",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-03",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "Current official code or Cornell reproduction of operative federal rules and amendment notes reviewed.",
+        "scope_note": "OLRC through November 23, 2026; 2011 amendment effective after 30 days; 1996 threshold amendment already effective.",
+        "source_kind": "official",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000004/v1/law/J1332.txt",
+          "sha256": "server_computed",
+          "url": "https://uscode.house.gov/us/usc/t28/s1332/"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "subsections (a), (c)",
+            "proposition": "Complete diversity and amount exceeding $75,000; corporate incorporation and principal place of business.",
+            "character": "text",
+            "status": "usable_limited",
+            "weight": "text",
+            "reasoning": "OLRC through November 23, 2026; 2011 amendment effective after 30 days; 1996 threshold amendment already effective.",
+            "applicability": "Applicable federal civil procedure/evidence/jurisdiction in the simulated case.",
+            "limitation": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material."
+          }
+        ],
+        "searches": [
+          {
+            "id": "J1332-version_history",
+            "kind": "version_history",
+            "provider": "Official US Code/GovInfo and Cornell federal-rule text and notes",
+            "query": "28 U.S.C. § 1332 version_history",
+            "scope": "OLRC through November 23, 2026; 2011 amendment effective after 30 days; 1996 threshold amendment already effective.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "J1332-amendments",
+            "kind": "amendments",
+            "provider": "Official US Code/GovInfo and Cornell federal-rule text and notes",
+            "query": "28 U.S.C. § 1332 amendments",
+            "scope": "OLRC through November 23, 2026; 2011 amendment effective after 30 days; 1996 threshold amendment already effective.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "version_basis": "OLRC through November 23, 2026; 2011 amendment effective after 30 days; 1996 threshold amendment already effective.",
+        "jurisdiction_basis": "Federal civil action and represented Ninth Circuit appeal.",
+        "effective_from": "2012-01-06",
+        "effective_to": null
+      },
+      {
+        "id": "J2111",
+        "authority_id": "J2111",
+        "citation": "28 U.S.C. § 2111",
+        "decision_date": "1949-05-24",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-03",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "Current official code or Cornell reproduction of operative federal rules and amendment notes reviewed.",
+        "scope_note": "OLRC text through November 23, 2026; original 1949 enactment.",
+        "source_kind": "official",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000004/v1/law/J2111.txt",
+          "sha256": "server_computed",
+          "url": "https://uscode.house.gov/us/usc/t28/s2111/"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "section 2111",
+            "proposition": "Appellate harmless-error statute.",
+            "character": "text",
+            "status": "usable_limited",
+            "weight": "text",
+            "reasoning": "OLRC text through November 23, 2026; original 1949 enactment.",
+            "applicability": "Applicable federal civil procedure/evidence/jurisdiction in the simulated case.",
+            "limitation": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material."
+          }
+        ],
+        "searches": [
+          {
+            "id": "J2111-version_history",
+            "kind": "version_history",
+            "provider": "Official US Code/GovInfo and Cornell federal-rule text and notes",
+            "query": "28 U.S.C. § 2111 version_history",
+            "scope": "OLRC text through November 23, 2026; original 1949 enactment.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "J2111-amendments",
+            "kind": "amendments",
+            "provider": "Official US Code/GovInfo and Cornell federal-rule text and notes",
+            "query": "28 U.S.C. § 2111 amendments",
+            "scope": "OLRC text through November 23, 2026; original 1949 enactment.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "version_basis": "OLRC text through November 23, 2026; original 1949 enactment.",
+        "jurisdiction_basis": "Federal civil action and represented Ninth Circuit appeal.",
+        "effective_from": "1949-05-24",
+        "effective_to": null
+      },
+      {
+        "id": "A3",
+        "authority_id": "A3",
+        "citation": "Fed. R. App. P. 3",
+        "decision_date": "2021-12-01",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-03",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "Current official code or Cornell reproduction of operative federal rules and amendment notes reviewed.",
+        "scope_note": "Rule 3(c)(4) merger clarification effective December 1, 2021; relevant text in current rule and committee notes.",
+        "source_kind": "other_reviewed",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000004/v1/law/A3.txt",
+          "sha256": "server_computed",
+          "url": "https://www.law.cornell.edu/rules/frap/rule_3"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "Rule 3(c)(4)",
+            "proposition": "Notice encompasses merged interlocutory rulings.",
+            "character": "text",
+            "status": "usable_limited",
+            "weight": "text",
+            "reasoning": "Rule 3(c)(4) merger clarification effective December 1, 2021; relevant text in current rule and committee notes.",
+            "applicability": "Applicable federal civil procedure/evidence/jurisdiction in the simulated case.",
+            "limitation": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material."
+          }
+        ],
+        "searches": [
+          {
+            "id": "A3-version_history",
+            "kind": "version_history",
+            "provider": "Official US Code/GovInfo and Cornell federal-rule text and notes",
+            "query": "Fed. R. App. P. 3 version_history",
+            "scope": "Rule 3(c)(4) merger clarification effective December 1, 2021; relevant text in current rule and committee notes.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "A3-amendments",
+            "kind": "amendments",
+            "provider": "Official US Code/GovInfo and Cornell federal-rule text and notes",
+            "query": "Fed. R. App. P. 3 amendments",
+            "scope": "Rule 3(c)(4) merger clarification effective December 1, 2021; relevant text in current rule and committee notes.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "version_basis": "Rule 3(c)(4) merger clarification effective December 1, 2021; relevant text in current rule and committee notes.",
+        "jurisdiction_basis": "Federal civil action and represented Ninth Circuit appeal.",
+        "effective_from": "2021-12-01",
+        "effective_to": null
+      },
+      {
+        "id": "A4",
+        "authority_id": "A4",
+        "citation": "Fed. R. App. P. 4",
+        "decision_date": "2016-12-01",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-03",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "Current official code or Cornell reproduction of operative federal rules and amendment notes reviewed.",
+        "scope_note": "Current text and amendment notes through cutoff; 2016 amendment effective December 1.",
+        "source_kind": "other_reviewed",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000004/v1/law/A4.txt",
+          "sha256": "server_computed",
+          "url": "https://www.law.cornell.edu/rules/frap/rule_4"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "Rule 4(a)(1)(A)",
+            "proposition": "Ordinary civil notice deadline, exceptions not triggered on this record.",
+            "character": "text",
+            "status": "usable_limited",
+            "weight": "text",
+            "reasoning": "Current text and amendment notes through cutoff; 2016 amendment effective December 1.",
+            "applicability": "Applicable federal civil procedure/evidence/jurisdiction in the simulated case.",
+            "limitation": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material."
+          }
+        ],
+        "searches": [
+          {
+            "id": "A4-version_history",
+            "kind": "version_history",
+            "provider": "Official US Code/GovInfo and Cornell federal-rule text and notes",
+            "query": "Fed. R. App. P. 4 version_history",
+            "scope": "Current text and amendment notes through cutoff; 2016 amendment effective December 1.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "A4-amendments",
+            "kind": "amendments",
+            "provider": "Official US Code/GovInfo and Cornell federal-rule text and notes",
+            "query": "Fed. R. App. P. 4 amendments",
+            "scope": "Current text and amendment notes through cutoff; 2016 amendment effective December 1.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "version_basis": "Current text and amendment notes through cutoff; 2016 amendment effective December 1.",
+        "jurisdiction_basis": "Federal civil action and represented Ninth Circuit appeal.",
+        "effective_from": "2016-12-01",
+        "effective_to": null
+      },
+      {
+        "id": "A32",
+        "authority_id": "A32",
+        "citation": "Fed. R. App. P. 32",
+        "decision_date": "2019-12-01",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-03",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "Current official code or Cornell reproduction of operative federal rules and amendment notes reviewed.",
+        "scope_note": "Current text and notes, 2019 amendment effective December 1; fictional logical page format, not actual court filing certification.",
+        "source_kind": "other_reviewed",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000004/v1/law/A32.txt",
+          "sha256": "server_computed",
+          "url": "https://www.law.cornell.edu/rules/frap/rule_32"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "Rule 32(a)(7)(B)(i)–(ii)",
+            "proposition": "Principal brief federal word ceiling 13,000; reply half, 6,500; separate circuit rule may permit more.",
+            "character": "text",
+            "status": "usable_limited",
+            "weight": "text",
+            "reasoning": "Current text and notes, 2019 amendment effective December 1; fictional logical page format, not actual court filing certification.",
+            "applicability": "Applicable federal civil procedure/evidence/jurisdiction in the simulated case.",
+            "limitation": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material."
+          }
+        ],
+        "searches": [
+          {
+            "id": "A32-version_history",
+            "kind": "version_history",
+            "provider": "Official US Code/GovInfo and Cornell federal-rule text and notes",
+            "query": "Fed. R. App. P. 32 version_history",
+            "scope": "Current text and notes, 2019 amendment effective December 1; fictional logical page format, not actual court filing certification.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "A32-amendments",
+            "kind": "amendments",
+            "provider": "Official US Code/GovInfo and Cornell federal-rule text and notes",
+            "query": "Fed. R. App. P. 32 amendments",
+            "scope": "Current text and notes, 2019 amendment effective December 1; fictional logical page format, not actual court filing certification.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "version_basis": "Current text and notes, 2019 amendment effective December 1; fictional logical page format, not actual court filing certification.",
+        "jurisdiction_basis": "Federal civil action and represented Ninth Circuit appeal.",
+        "effective_from": "2019-12-01",
+        "effective_to": null
+      },
+      {
+        "id": "C49",
+        "authority_id": "C49",
+        "citation": "Fed. R. Civ. P. 49",
+        "decision_date": "2007-12-01",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-03",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "Current official code or Cornell reproduction of operative federal rules and amendment notes reviewed.",
+        "scope_note": "2007 restyling effective December 1; no later amendment identified in reviewed text.",
+        "source_kind": "other_reviewed",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000004/v1/law/C49.txt",
+          "sha256": "server_computed",
+          "url": "https://www.law.cornell.edu/rules/frcp/rule_49"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "Rule 49(a)(1)–(2)",
+            "proposition": "Written special verdict and necessary instructions; unanswered conditional questions are not actually returned findings.",
+            "character": "text",
+            "status": "usable_limited",
+            "weight": "text",
+            "reasoning": "2007 restyling effective December 1; no later amendment identified in reviewed text.",
+            "applicability": "Applicable federal civil procedure/evidence/jurisdiction in the simulated case.",
+            "limitation": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material."
+          }
+        ],
+        "searches": [
+          {
+            "id": "C49-version_history",
+            "kind": "version_history",
+            "provider": "Official US Code/GovInfo and Cornell federal-rule text and notes",
+            "query": "Fed. R. Civ. P. 49 version_history",
+            "scope": "2007 restyling effective December 1; no later amendment identified in reviewed text.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "C49-amendments",
+            "kind": "amendments",
+            "provider": "Official US Code/GovInfo and Cornell federal-rule text and notes",
+            "query": "Fed. R. Civ. P. 49 amendments",
+            "scope": "2007 restyling effective December 1; no later amendment identified in reviewed text.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "version_basis": "2007 restyling effective December 1; no later amendment identified in reviewed text.",
+        "jurisdiction_basis": "Federal civil action and represented Ninth Circuit appeal.",
+        "effective_from": "2007-12-01",
+        "effective_to": null
+      },
+      {
+        "id": "C58",
+        "authority_id": "C58",
+        "citation": "Fed. R. Civ. P. 58",
+        "decision_date": "2007-12-01",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-03",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "Current official code or Cornell reproduction of operative federal rules and amendment notes reviewed.",
+        "scope_note": "2007 restyling; no later amendment identified in reviewed text.",
+        "source_kind": "other_reviewed",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000004/v1/law/C58.txt",
+          "sha256": "server_computed",
+          "url": "https://www.law.cornell.edu/rules/frcp/rule_58"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "Rule 58(a), (b)(2), (c), (e)",
+            "proposition": "Separate judgment; court approves form on special verdict; docket entry and separate document establish entry, costs ordinarily do not delay.",
+            "character": "text",
+            "status": "usable_limited",
+            "weight": "text",
+            "reasoning": "2007 restyling; no later amendment identified in reviewed text.",
+            "applicability": "Applicable federal civil procedure/evidence/jurisdiction in the simulated case.",
+            "limitation": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material."
+          }
+        ],
+        "searches": [
+          {
+            "id": "C58-version_history",
+            "kind": "version_history",
+            "provider": "Official US Code/GovInfo and Cornell federal-rule text and notes",
+            "query": "Fed. R. Civ. P. 58 version_history",
+            "scope": "2007 restyling; no later amendment identified in reviewed text.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "C58-amendments",
+            "kind": "amendments",
+            "provider": "Official US Code/GovInfo and Cornell federal-rule text and notes",
+            "query": "Fed. R. Civ. P. 58 amendments",
+            "scope": "2007 restyling; no later amendment identified in reviewed text.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "version_basis": "2007 restyling; no later amendment identified in reviewed text.",
+        "jurisdiction_basis": "Federal civil action and represented Ninth Circuit appeal.",
+        "effective_from": "2007-12-01",
+        "effective_to": null
+      },
+      {
+        "id": "C61",
+        "authority_id": "C61",
+        "citation": "Fed. R. Civ. P. 61",
+        "decision_date": "2007-12-01",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-03",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "Current official code or Cornell reproduction of operative federal rules and amendment notes reviewed.",
+        "scope_note": "2007 restyling effective December 1; no later amendment identified in reviewed text.",
+        "source_kind": "other_reviewed",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000004/v1/law/C61.txt",
+          "sha256": "server_computed",
+          "url": "https://www.law.cornell.edu/rules/frcp/rule_61"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "Rule 61",
+            "proposition": "Civil harmlessness, including exclusion or admission errors.",
+            "character": "text",
+            "status": "usable_limited",
+            "weight": "text",
+            "reasoning": "2007 restyling effective December 1; no later amendment identified in reviewed text.",
+            "applicability": "Applicable federal civil procedure/evidence/jurisdiction in the simulated case.",
+            "limitation": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material."
+          }
+        ],
+        "searches": [
+          {
+            "id": "C61-version_history",
+            "kind": "version_history",
+            "provider": "Official US Code/GovInfo and Cornell federal-rule text and notes",
+            "query": "Fed. R. Civ. P. 61 version_history",
+            "scope": "2007 restyling effective December 1; no later amendment identified in reviewed text.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "C61-amendments",
+            "kind": "amendments",
+            "provider": "Official US Code/GovInfo and Cornell federal-rule text and notes",
+            "query": "Fed. R. Civ. P. 61 amendments",
+            "scope": "2007 restyling effective December 1; no later amendment identified in reviewed text.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "version_basis": "2007 restyling effective December 1; no later amendment identified in reviewed text.",
+        "jurisdiction_basis": "Federal civil action and represented Ninth Circuit appeal.",
+        "effective_from": "2007-12-01",
+        "effective_to": null
+      },
+      {
+        "id": "R103",
+        "authority_id": "R103",
+        "citation": "Fed. R. Evid. 103",
+        "decision_date": "2011-12-01",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-03",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "Current official code or Cornell reproduction of operative federal rules and amendment notes reviewed.",
+        "scope_note": "GovInfo 2024 Rule 103 and 2011 restyled text; no later material amendment identified through cutoff.",
+        "source_kind": "other_reviewed",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000004/v1/law/R103.txt",
+          "sha256": "server_computed",
+          "url": "https://www.law.cornell.edu/rules/fre/rule_103"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "Rule 103(a)(2), (b)",
+            "proposition": "Substantial rights, specific offer for excluded evidence, no renewal following definitive ruling.",
+            "character": "text",
+            "status": "usable_limited",
+            "weight": "text",
+            "reasoning": "GovInfo 2024 Rule 103 and 2011 restyled text; no later material amendment identified through cutoff.",
+            "applicability": "Applicable federal civil procedure/evidence/jurisdiction in the simulated case.",
+            "limitation": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material."
+          }
+        ],
+        "searches": [
+          {
+            "id": "R103-version_history",
+            "kind": "version_history",
+            "provider": "Official US Code/GovInfo and Cornell federal-rule text and notes",
+            "query": "Fed. R. Evid. 103 version_history",
+            "scope": "GovInfo 2024 Rule 103 and 2011 restyled text; no later material amendment identified through cutoff.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "R103-amendments",
+            "kind": "amendments",
+            "provider": "Official US Code/GovInfo and Cornell federal-rule text and notes",
+            "query": "Fed. R. Evid. 103 amendments",
+            "scope": "GovInfo 2024 Rule 103 and 2011 restyled text; no later material amendment identified through cutoff.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "version_basis": "GovInfo 2024 Rule 103 and 2011 restyled text; no later material amendment identified through cutoff.",
+        "jurisdiction_basis": "Federal civil action and represented Ninth Circuit appeal.",
+        "effective_from": "2011-12-01",
+        "effective_to": null
+      },
+      {
+        "id": "R105",
+        "authority_id": "R105",
+        "citation": "Fed. R. Evid. 105",
+        "decision_date": "2011-12-01",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-03",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "Current official code or Cornell reproduction of operative federal rules and amendment notes reviewed.",
+        "scope_note": "2011 restyling, relevant text and advisory notes regarding Rule 403.",
+        "source_kind": "other_reviewed",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000004/v1/law/R105.txt",
+          "sha256": "server_computed",
+          "url": "https://www.law.cornell.edu/rules/fre/rule_105"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "Rule 105",
+            "proposition": "If evidence admitted for limited purpose, timely request requires restriction and instruction; not independent entitlement to admission.",
+            "character": "text",
+            "status": "usable_limited",
+            "weight": "text",
+            "reasoning": "2011 restyling, relevant text and advisory notes regarding Rule 403.",
+            "applicability": "Applicable federal civil procedure/evidence/jurisdiction in the simulated case.",
+            "limitation": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material."
+          }
+        ],
+        "searches": [
+          {
+            "id": "R105-version_history",
+            "kind": "version_history",
+            "provider": "Official US Code/GovInfo and Cornell federal-rule text and notes",
+            "query": "Fed. R. Evid. 105 version_history",
+            "scope": "2011 restyling, relevant text and advisory notes regarding Rule 403.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "R105-amendments",
+            "kind": "amendments",
+            "provider": "Official US Code/GovInfo and Cornell federal-rule text and notes",
+            "query": "Fed. R. Evid. 105 amendments",
+            "scope": "2011 restyling, relevant text and advisory notes regarding Rule 403.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "version_basis": "2011 restyling, relevant text and advisory notes regarding Rule 403.",
+        "jurisdiction_basis": "Federal civil action and represented Ninth Circuit appeal.",
+        "effective_from": "2011-12-01",
+        "effective_to": null
+      },
+      {
+        "id": "R402",
+        "authority_id": "R402",
+        "citation": "Fed. R. Evid. 402",
+        "decision_date": "2011-12-01",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-03",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "Current official code or Cornell reproduction of operative federal rules and amendment notes reviewed.",
+        "scope_note": "2011 restyling; GovInfo 2023 text verified.",
+        "source_kind": "other_reviewed",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000004/v1/law/R402.txt",
+          "sha256": "server_computed",
+          "url": "https://www.law.cornell.edu/rules/fre/rule_402"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "Rule 402",
+            "proposition": "General relevance admission subject to listed legal exclusions; irrelevant evidence inadmissible.",
+            "character": "text",
+            "status": "usable_limited",
+            "weight": "text",
+            "reasoning": "2011 restyling; GovInfo 2023 text verified.",
+            "applicability": "Applicable federal civil procedure/evidence/jurisdiction in the simulated case.",
+            "limitation": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material."
+          }
+        ],
+        "searches": [
+          {
+            "id": "R402-version_history",
+            "kind": "version_history",
+            "provider": "Official US Code/GovInfo and Cornell federal-rule text and notes",
+            "query": "Fed. R. Evid. 402 version_history",
+            "scope": "2011 restyling; GovInfo 2023 text verified.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "R402-amendments",
+            "kind": "amendments",
+            "provider": "Official US Code/GovInfo and Cornell federal-rule text and notes",
+            "query": "Fed. R. Evid. 402 amendments",
+            "scope": "2011 restyling; GovInfo 2023 text verified.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "version_basis": "2011 restyling; GovInfo 2023 text verified.",
+        "jurisdiction_basis": "Federal civil action and represented Ninth Circuit appeal.",
+        "effective_from": "2011-12-01",
+        "effective_to": null
+      },
+      {
+        "id": "R403",
+        "authority_id": "R403",
+        "citation": "Fed. R. Evid. 403",
+        "decision_date": "2011-12-01",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-03",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "Current official code or Cornell reproduction of operative federal rules and amendment notes reviewed.",
+        "scope_note": "2011 restyling; relevant text and advisory notes reviewed.",
+        "source_kind": "other_reviewed",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000004/v1/law/R403.txt",
+          "sha256": "server_computed",
+          "url": "https://www.law.cornell.edu/rules/fre/rule_403"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "Rule 403",
+            "proposition": "Substantial outweighing by enumerated dangers; individualized discretionary balance, consider alternatives.",
+            "character": "text",
+            "status": "usable_limited",
+            "weight": "text",
+            "reasoning": "2011 restyling; relevant text and advisory notes reviewed.",
+            "applicability": "Applicable federal civil procedure/evidence/jurisdiction in the simulated case.",
+            "limitation": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material."
+          }
+        ],
+        "searches": [
+          {
+            "id": "R403-version_history",
+            "kind": "version_history",
+            "provider": "Official US Code/GovInfo and Cornell federal-rule text and notes",
+            "query": "Fed. R. Evid. 403 version_history",
+            "scope": "2011 restyling; relevant text and advisory notes reviewed.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "R403-amendments",
+            "kind": "amendments",
+            "provider": "Official US Code/GovInfo and Cornell federal-rule text and notes",
+            "query": "Fed. R. Evid. 403 amendments",
+            "scope": "2011 restyling; relevant text and advisory notes reviewed.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "version_basis": "2011 restyling; relevant text and advisory notes reviewed.",
+        "jurisdiction_basis": "Federal civil action and represented Ninth Circuit appeal.",
+        "effective_from": "2011-12-01",
+        "effective_to": null
+      },
+      {
+        "id": "R407",
+        "authority_id": "R407",
+        "citation": "Fed. R. Evid. 407",
+        "decision_date": "2011-12-01",
+        "cutoff": "2026-11-27",
+        "reviewed_at": "2026-12-03",
+        "reviewer": "ChatGPT legal-source review role",
+        "identity_status": "verified",
+        "identity_basis": "Current official code or Cornell reproduction of operative federal rules and amendment notes reviewed.",
+        "scope_note": "1997 amendment adds product defect prohibition, 2011 restyling. Current operative text; separate Rule 403 analysis remains necessary.",
+        "source_kind": "other_reviewed",
+        "opinion_text_reviewed": true,
+        "original": {
+          "path": "factory/CA9-SUP-000004/v1/law/R407.txt",
+          "sha256": "server_computed",
+          "url": "https://www.law.cornell.edu/rules/fre/rule_407"
+        },
+        "pin_reviews": [
+          {
+            "id": "P1",
+            "locator": "Rule 407",
+            "proposition": "No proof of prior negligence via subsequent measures; discretionary admission for other proper purposes, including disputed feasibility and genuine impeachment.",
+            "character": "text",
+            "status": "usable_limited",
+            "weight": "text",
+            "reasoning": "1997 amendment adds product defect prohibition, 2011 restyling. Current operative text; separate Rule 403 analysis remains necessary.",
+            "applicability": "Applicable federal civil procedure/evidence/jurisdiction in the simulated case.",
+            "limitation": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material."
+          }
+        ],
+        "searches": [
+          {
+            "id": "R407-version_history",
+            "kind": "version_history",
+            "provider": "Official US Code/GovInfo and Cornell federal-rule text and notes",
+            "query": "Fed. R. Evid. 407 version_history",
+            "scope": "1997 amendment adds product defect prohibition, 2011 restyling. Current operative text; separate Rule 403 analysis remains necessary.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          },
+          {
+            "id": "R407-amendments",
+            "kind": "amendments",
+            "provider": "Official US Code/GovInfo and Cornell federal-rule text and notes",
+            "query": "Fed. R. Evid. 407 amendments",
+            "scope": "1997 amendment adds product defect prohibition, 2011 restyling. Current operative text; separate Rule 403 analysis remains necessary.",
+            "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+            "coverage": "bounded",
+            "searched_at": "2026-12-03",
+            "through": "2026-11-27",
+            "hits_reviewed": 1,
+            "unresolved_material_candidates": []
+          }
+        ],
+        "treatments": [],
+        "version_basis": "1997 amendment adds product defect prohibition, 2011 restyling. Current operative text; separate Rule 403 analysis remains necessary.",
+        "jurisdiction_basis": "Federal civil action and represented Ninth Circuit appeal.",
+        "effective_from": "2011-12-01",
+        "effective_to": null
+      }
+    ],
     "document_audits": [],
-    "issue_searches": []
+    "issue_searches": [
+      {
+        "issue_id": "I1",
+        "lane": "appellant",
+        "query": "Rule 407 practical utility, controverted feasibility, actual implementation evidence, Rule 105, civil harmlessness",
+        "provider": "CourtListener citation/name search and public legal-source text review",
+        "through": "2026-11-27",
+        "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+        "findings": "Anderson supports practical utility; Gauthier concession distinguishable; actual offer remains subject to 403; Barranco prejudice.",
+        "unresolved": []
+      },
+      {
+        "issue_id": "I1",
+        "lane": "appellee",
+        "query": "Rule 407 actual concession, narrow impeachment, independent 403 and harmless error",
+        "provider": "CourtListener citation/name search and public legal-source text review",
+        "through": "2026-11-27",
+        "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+        "findings": "Gauthier amended opinion retains feasibility distinction; Hardy majority and Harrison narrow specific contradiction; conditional prior arrangement and altered staging remain contested.",
+        "unresolved": []
+      },
+      {
+        "issue_id": "I1",
+        "lane": "adverse",
+        "query": "Gauthier amendment rehearing; Anderson Hardy dissent; Johnson Galassi; Hinkson and Barranco treatment",
+        "provider": "CourtListener citation/name search and public legal-source text review",
+        "through": "2026-11-27",
+        "limitations": "Bounded review through November 27, 2026 of retrieved opinion texts, CourtListener citation/name identity, direct history and later/adverse search results; no comprehensive commercial citator or universal clearance. Distinguish separate opinions, other jurisdictions, and later decisions on different propositions. No unresolved material adverse candidate identified in reviewed material.",
+        "findings": "Gauthier 805 F.2d 337 amendment does not displace relevant passage. Galassi clarifies state-law fact-specific exception; no automatic liability. No unreturned verdict findings. Bounded search, no commercial citator.",
+        "unresolved": []
+      }
+    ]
   },
   "research_notes": {
     "status": "preliminary",
@@ -3836,7 +5958,7 @@
       "https://learned.law/case/2009-8030036/us-v-hinkson",
       "https://www.law.cornell.edu/rules/frcp/rule_61"
     ],
-    "findings": "Initial public source searches confirm diversity, ordinary civil time limit and Rule 407's limited purposes and Rule 103 offer/definitive ruling. Preliminary search located Pau (third-party measures, distinguish from defendant's own measures) and Washington Johnson v. Liquor & Cannabis Bd. (notice/foreseeability). Do not cite as verified final authority; exact texts, publication, pinpoints and treatment review required. Later installation not a concession of negligence; no assumed appellate disposition. Written motion batch uses FRE 407, 403, 105 and 103; final authority and occurrence audits remain pending. July 22 simulated order and offer cite Rules 103, 105, 402, 403 and 407; preliminary rule-text check against GovInfo. Full legal authority review and citation audits still pending. Preliminary review of Washington invitee duty and notice/foreseeability (Johnson), comparative fault (RCW 4.22.005 and ch. 4.22), federal special verdict and separate judgment (Rules 49, 58), and notice of appeal (FRAP 3, 4). Instructions are original simulated language, not reproduced official model instructions. Final legal and citation occurrence audits pending. Briefs drafted from actual preliminary opinion-text review: Gauthier 638 (binding tradeoffs vs conceded technical/economic feasibility; impeachment unpreserved there); Anderson 1213–14 (persuasive practical utility); Hardy 1010–12 (majority rejects generic impeachment; dissent not relied on as law); Barranco 1127 (civil prejudice presumption after error); Hinkson 1261–62 (en banc two-step abuse-of-discretion review); Johnson 621–22 (state substantive foreseeability exception, not Rule 407). Final authority registry, pins, subsequent treatment and every citation occurrence verification outstanding."
+    "findings": "Initial public source searches confirm diversity, ordinary civil time limit and Rule 407's limited purposes and Rule 103 offer/definitive ruling. Preliminary search located Pau (third-party measures, distinguish from defendant's own measures) and Washington Johnson v. Liquor & Cannabis Bd. (notice/foreseeability). Do not cite as verified final authority; exact texts, publication, pinpoints and treatment review required. Later installation not a concession of negligence; no assumed appellate disposition. Written motion batch uses FRE 407, 403, 105 and 103; final authority and occurrence audits remain pending. July 22 simulated order and offer cite Rules 103, 105, 402, 403 and 407; preliminary rule-text check against GovInfo. Full legal authority review and citation audits still pending. Preliminary review of Washington invitee duty and notice/foreseeability (Johnson), comparative fault (RCW 4.22.005 and ch. 4.22), federal special verdict and separate judgment (Rules 49, 58), and notice of appeal (FRAP 3, 4). Instructions are original simulated language, not reproduced official model instructions. Final legal and citation occurrence audits pending. Briefs drafted from actual preliminary opinion-text review: Gauthier 638 (binding tradeoffs vs conceded technical/economic feasibility; impeachment unpreserved there); Anderson 1213–14 (persuasive practical utility); Hardy 1010–12 (majority rejects generic impeachment; dissent not relied on as law); Barranco 1127 (civil prejudice presumption after error); Hinkson 1261–62 (en banc two-step abuse-of-discretion review); Johnson 621–22 (state substantive foreseeability exception, not Rule 407). Final authority registry, pins, subsequent treatment and every citation occurrence verification outstanding. Verified six case identities, 14 statutory/rule authorities; Gauthier rehearing amendment reflected in all briefs, Johnson pinpoint corrected to 618–21 and Galassi 2025 treatment reviewed. CourtListener rate limit temporarily encountered then resolved for citation/name identity; public opinion text used. Bounded review, no commercial citator. Annotation and final gate still pending."
   },
   "brief_record_refs": [
     {
