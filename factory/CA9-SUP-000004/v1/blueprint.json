@@ -788,7 +788,7 @@
       "id": "I1",
       "question": "Whether exclusion of defendant's postincident linked-stanchion installation evidence, offered for disputed operational feasibility and specific impeachment rather than negligence, was erroneous under the federal evidence rules and prejudicial in light of the sequential verdict.",
       "standard_of_review": "Evidentiary rulings generally reviewed for abuse of discretion, underlying rule interpretation separately reviewed for legal error; preserved exclusion requires affected substantial rights. Review the precise disputed feasibility, limiting purpose, alternative proof and Rule 403 balancing; not a new fact trial.",
-      "preservation_status": "Written opposition and specific renewed offer made outside jury presence after manager testimony; selected source passages and proposed limiting instruction preserved in PROFFER pages 2–5; definitive oral and written adverse ruling in PROFFER page 6 and ORDER pages 1–4. Full trial transcript must reproduce the quoted jury-present exchange exactly and cross-reference separate conference.",
+      "preservation_status": "Written opposition and specific renewed offer outside jury presence; PROFFER pp. 2–5, definitive ruling p. 6 and ORDER pp. 1–4; TRIAL p. 57 exact quoted exchange and p. 60 conference cross-reference. Agreed charge preserved objection; no unreturned verdict answers assumed.",
       "ruling_document_id": "CA9-SUP-000004-ORDER",
       "ruling_page": 1,
       "ruling_quote": "The limited-purpose offer of Proffer Exhibit 6 is denied.",
@@ -3798,11 +3798,11 @@
   "arguments": [],
   "timeliness_review": {
     "reviewed": true,
-    "basis": "Reviewed 28 USC 1332(a),(c), 1291 and FRAP 4(a)(1)(A) ordinary civil deadline. Actual authored separate judgment dated and entered July 24, 2026 and notice filed August 12, 2026 (19 days), no federal party or tolling motion in canonical timeline; verify against completed district docket. Washington substantive negligence law; federal evidentiary rules 407, 403, 103 and civil harmlessness. Specific offer and definitive ruling authored. Both sides represented, no cross appeal. Full legal authority review pending."
+    "basis": "Reviewed 28 USC 1332(a),(c), 1291 and FRAP 4(a)(1)(A) ordinary civil deadline. Actual authored separate judgment dated and entered July 24, 2026 and notice filed August 12, 2026 (19 days), no federal party or tolling motion in canonical timeline; verify against completed district docket. Washington substantive negligence law; federal evidentiary rules 407, 403, 103 and civil harmlessness. Specific offer and definitive ruling authored. Both sides represented, no cross appeal. Full legal authority review pending. Completed district docket confirms final judgment July 24 and notice August 12; appellate docket records briefing completed November 20, no cross-appeal or merits panel."
   },
   "reviews": [],
   "unresolved_blockers": [
-    "Remaining original record, exact factual annotations and exhibit provenance, excerpts, adversarial briefs, full legal review, and seal not completed."
+    "Final record gate, excerpt format review, legal authority registry/pins and subsequent-treatment check, every legal and factual citation occurrence audit, independent release validation and seal remain pending."
   ],
   "legal_uses": [],
   "research": {
@@ -3828,13 +3828,794 @@
       "https://apps.leg.wa.gov/rcw/default.aspx?Cite=4.22&full=true",
       "https://www.law.cornell.edu/rules/frcp/rule_58",
       "https://www.law.cornell.edu/rules/frap/rule_3",
-      "https://www.govinfo.gov/content/pkg/USCODE-2024-title28/html/USCODE-2024-title28-app-federalru-dup1-other-dup6.htm"
+      "https://www.govinfo.gov/content/pkg/USCODE-2024-title28/html/USCODE-2024-title28-app-federalru-dup1-other-dup6.htm",
+      "https://law.justia.com/cases/federal/appellate-courts/F2/788/634/300431/",
+      "https://law.justia.com/cases/federal/appellate-courts/F2/700/1208/117288/",
+      "https://law.justia.com/cases/federal/appellate-courts/F2/870/1007/312197/",
+      "https://app.midpage.ai/document/ronald-barranco-v-3d-systems-4515579",
+      "https://learned.law/case/2009-8030036/us-v-hinkson",
+      "https://www.law.cornell.edu/rules/frcp/rule_61"
     ],
-    "findings": "Initial public source searches confirm diversity, ordinary civil time limit and Rule 407's limited purposes and Rule 103 offer/definitive ruling. Preliminary search located Pau (third-party measures, distinguish from defendant's own measures) and Washington Johnson v. Liquor & Cannabis Bd. (notice/foreseeability). Do not cite as verified final authority; exact texts, publication, pinpoints and treatment review required. Later installation not a concession of negligence; no assumed appellate disposition. Written motion batch uses FRE 407, 403, 105 and 103; final authority and occurrence audits remain pending. July 22 simulated order and offer cite Rules 103, 105, 402, 403 and 407; preliminary rule-text check against GovInfo. Full legal authority review and citation audits still pending. Preliminary review of Washington invitee duty and notice/foreseeability (Johnson), comparative fault (RCW 4.22.005 and ch. 4.22), federal special verdict and separate judgment (Rules 49, 58), and notice of appeal (FRAP 3, 4). Instructions are original simulated language, not reproduced official model instructions. Final legal and citation occurrence audits pending."
+    "findings": "Initial public source searches confirm diversity, ordinary civil time limit and Rule 407's limited purposes and Rule 103 offer/definitive ruling. Preliminary search located Pau (third-party measures, distinguish from defendant's own measures) and Washington Johnson v. Liquor & Cannabis Bd. (notice/foreseeability). Do not cite as verified final authority; exact texts, publication, pinpoints and treatment review required. Later installation not a concession of negligence; no assumed appellate disposition. Written motion batch uses FRE 407, 403, 105 and 103; final authority and occurrence audits remain pending. July 22 simulated order and offer cite Rules 103, 105, 402, 403 and 407; preliminary rule-text check against GovInfo. Full legal authority review and citation audits still pending. Preliminary review of Washington invitee duty and notice/foreseeability (Johnson), comparative fault (RCW 4.22.005 and ch. 4.22), federal special verdict and separate judgment (Rules 49, 58), and notice of appeal (FRAP 3, 4). Instructions are original simulated language, not reproduced official model instructions. Final legal and citation occurrence audits pending. Briefs drafted from actual preliminary opinion-text review: Gauthier 638 (binding tradeoffs vs conceded technical/economic feasibility; impeachment unpreserved there); Anderson 1213–14 (persuasive practical utility); Hardy 1010–12 (majority rejects generic impeachment; dissent not relied on as law); Barranco 1127 (civil prejudice presumption after error); Hinkson 1261–62 (en banc two-step abuse-of-discretion review); Johnson 621–22 (state substantive foreseeability exception, not Rule 407). Final authority registry, pins, subsequent treatment and every citation occurrence verification outstanding."
   },
-  "brief_record_refs": [],
+  "brief_record_refs": [
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 4,
+      "cite": "2-ER-162",
+      "quote": "Nora E. Kestrel v. Bracken Quay Equipment, Inc."
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 4,
+      "cite": "1-ER-1",
+      "quote": "Nora E. Kestrel v. Bracken Quay Equipment, Inc."
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 4,
+      "cite": "2-ER-167",
+      "quote": "Nora E. Kestrel v. Bracken Quay Equipment, Inc."
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 4,
+      "cite": "2-ER-171",
+      "quote": "19. 2026-07-23 — Returned special verdict. Record ID CA9-SUP-000004-VER."
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 5,
+      "cite": "1-ER-8",
+      "quote": "THE COURT: Identify the evidence and proposed form of presentation."
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 5,
+      "cite": "1-ER-10",
+      "quote": "THE COURT: Address the proposed limitation and the Rule 403 question."
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 5,
+      "cite": "1-ER-11",
+      "quote": "THE COURT: I have considered the written submissions, the testimony given before the jury, the additional foundation examination and the identified portions of Exhibit 6. For purpo"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 5,
+      "cite": "1-ER-2",
+      "quote": "Nora E. Kestrel v. Bracken Quay Equipment, Inc."
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 5,
+      "cite": "2-ER-112",
+      "quote": "Nora E. Kestrel v. Bracken Quay Equipment, Inc."
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 5,
+      "cite": "2-ER-113",
+      "quote": "QUESTION 3(a). Allocate the total fault attributable to plaintiff and defendant whose negligence was a proximate cause of the injury. The percentages must add up to 100 percent."
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 6,
+      "cite": "2-ER-163",
+      "quote": "A. Defendant operated the receiving facility at issue and controlled its visitor-routing procedures."
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 6,
+      "cite": "2-ER-144",
+      "quote": "RECEIVING OPERATIONS — VISITOR ROUTING BULLETIN"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 6,
+      "cite": "2-ER-145",
+      "quote": "SEA-01 — ROUTING DESCRIPTION ATTACHED TO BULLETIN"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 6,
+      "cite": "2-ER-146",
+      "quote": "RECEIVING DESK — APPOINTMENT INSTRUCTIONS"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 7,
+      "cite": "2-ER-141",
+      "quote": "RECEIVING VISITOR REGISTER — APRIL 18, 2024"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 7,
+      "cite": "2-ER-133",
+      "quote": "BRACKEN QUAY EQUIPMENT — INITIAL INCIDENT RECORD"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 7,
+      "cite": "2-ER-34",
+      "quote": "Q. Did you receive assistance at the facility?"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 7,
+      "cite": "2-ER-134",
+      "quote": "RECEIVING ATTENDANT OBSERVATION — JUNE A. IVES"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 7,
+      "cite": "2-ER-135",
+      "quote": "CARRIER DRIVER OBSERVATION — RINA S. DACE"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 7,
+      "cite": "2-ER-137",
+      "quote": "April 18, 2024 | Incident IR-240418-01"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 7,
+      "cite": "2-ER-139",
+      "quote": "BRACKEN QUAY EQUIPMENT — MAINTENANCE LOG"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 7,
+      "cite": "2-ER-128",
+      "quote": "TREATMENT RECORD EXTRACT — NORA E. KESTREL"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 7,
+      "cite": "2-ER-126",
+      "quote": "APPRAISAL RECORD — LIMITATIONS OF CLAIMED LOSS"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 8,
+      "cite": "2-ER-13",
+      "quote": "THE COURT: Before the panel arrives, we need to address the outstanding motion in limine. I have reviewed the motion, opposition and reply. The parties agree to an initial restrict"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 8,
+      "cite": "2-ER-68",
+      "quote": "Q. Before April 18 were you familiar with movable stanchions used to direct pedestrian traffic?"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 8,
+      "cite": "2-ER-69",
+      "quote": "Q. Would the task of changing cart staging require consideration of the receiving work?"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 8,
+      "cite": "1-ER-7",
+      "quote": "MR. SAYER: On cross-examination this morning I asked Mr. Vale whether a linked waiting boundary could be used while retaining access for receiving in the layout that existed in Apr"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 8,
+      "cite": "2-ER-121",
+      "quote": "Work performed: linked movable stanchions installed along visitor waiting boundary. Connections can be opened and the units can be repositioned to permit access when directed."
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 8,
+      "cite": "2-ER-122",
+      "quote": "April 24, 2024 | Work reference WO-240422-B"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 9,
+      "cite": "1-ER-3",
+      "quote": "I. RULE 407 AND THE FEASIBILITY OFFER"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 9,
+      "cite": "1-ER-4",
+      "quote": "II. IMPEACHMENT AND INDEPENDENT RULE 403 ANALYSIS"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 9,
+      "cite": "1-ER-5",
+      "quote": "III. SCOPE, LIMITING INSTRUCTION AND RECORD PRESERVATION"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 9,
+      "cite": "2-ER-71",
+      "quote": "REPORTER'S CROSS-REFERENCE: The separate six-page Offer of Proof and Evidentiary Conference transcript of July 22, 2026 records the proceedings at this juncture. It is preserved as"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 9,
+      "cite": "2-ER-78",
+      "quote": "(Proceedings continued outside the jury's presence.)"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 9,
+      "cite": "2-ER-86",
+      "quote": "MR. SAYER: The description at Exhibit 1, page 2, identifies the waiting position and the cart staging area. It is not a scale drawing. We cannot tell you an exact width from it. Bu"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 9,
+      "cite": "2-ER-92",
+      "quote": "MS. TERN: Plaintiff relies on the possibility of linked movable units. Please listen to the distinction in the manager's actual testimony. He did not say the units could not stand "
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 9,
+      "cite": "2-ER-112",
+      "quote": "Nora E. Kestrel v. Bracken Quay Equipment, Inc."
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 9,
+      "cite": "2-ER-113",
+      "quote": "QUESTION 3(a). Allocate the total fault attributable to plaintiff and defendant whose negligence was a proximate cause of the injury. The percentages must add up to 100 percent."
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 11,
+      "cite": "1-ER-7",
+      "quote": "MR. SAYER: On cross-examination this morning I asked Mr. Vale whether a linked waiting boundary could be used while retaining access for receiving in the layout that existed in Apr"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 11,
+      "cite": "1-ER-8",
+      "quote": "THE COURT: Identify the evidence and proposed form of presentation."
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 11,
+      "cite": "1-ER-10",
+      "quote": "THE COURT: Address the proposed limitation and the Rule 403 question."
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 11,
+      "cite": "1-ER-11",
+      "quote": "THE COURT: I have considered the written submissions, the testimony given before the jury, the additional foundation examination and the identified portions of Exhibit 6. For purpo"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 11,
+      "cite": "2-ER-84",
+      "quote": "THE COURT: Have counsel reviewed the final written instructions and the two-page special verdict form?"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 12,
+      "cite": "2-ER-68",
+      "quote": "Q. Before April 18 were you familiar with movable stanchions used to direct pedestrian traffic?"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 13,
+      "cite": "2-ER-121",
+      "quote": "Work performed: linked movable stanchions installed along visitor waiting boundary. Connections can be opened and the units can be repositioned to permit access when directed."
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 13,
+      "cite": "2-ER-122",
+      "quote": "April 24, 2024 | Work reference WO-240422-B"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 13,
+      "cite": "1-ER-9",
+      "quote": "THE COURT: I will allow a few questions to Mr. Vale for foundation and to clarify the offer, not as testimony to the jury."
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 14,
+      "cite": "2-ER-68",
+      "quote": "Q. Before April 18 were you familiar with movable stanchions used to direct pedestrian traffic?"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 14,
+      "cite": "1-ER-7",
+      "quote": "MR. SAYER: On cross-examination this morning I asked Mr. Vale whether a linked waiting boundary could be used while retaining access for receiving in the layout that existed in Apr"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 15,
+      "cite": "1-ER-4",
+      "quote": "II. IMPEACHMENT AND INDEPENDENT RULE 403 ANALYSIS"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 15,
+      "cite": "1-ER-5",
+      "quote": "III. SCOPE, LIMITING INSTRUCTION AND RECORD PRESERVATION"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 15,
+      "cite": "1-ER-8",
+      "quote": "THE COURT: Identify the evidence and proposed form of presentation."
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 15,
+      "cite": "1-ER-10",
+      "quote": "THE COURT: Address the proposed limitation and the Rule 403 question."
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 16,
+      "cite": "2-ER-92",
+      "quote": "MS. TERN: Plaintiff relies on the possibility of linked movable units. Please listen to the distinction in the manager's actual testimony. He did not say the units could not stand "
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 16,
+      "cite": "2-ER-116",
+      "quote": "Instruction No. 5 — Issues and stipulated status"
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 16,
+      "cite": "2-ER-113",
+      "quote": "QUESTION 3(a). Allocate the total fault attributable to plaintiff and defendant whose negligence was a proximate cause of the injury. The percentages must add up to 100 percent."
+    },
+    {
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 16,
+      "cite": "2-ER-111",
+      "quote": "(The deputy delivered the form to the Court.)"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 4,
+      "cite": "2-ER-162",
+      "quote": "Nora E. Kestrel v. Bracken Quay Equipment, Inc."
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 4,
+      "cite": "1-ER-1",
+      "quote": "Nora E. Kestrel v. Bracken Quay Equipment, Inc."
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 4,
+      "cite": "2-ER-167",
+      "quote": "Nora E. Kestrel v. Bracken Quay Equipment, Inc."
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 4,
+      "cite": "1-ER-8",
+      "quote": "THE COURT: Identify the evidence and proposed form of presentation."
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 4,
+      "cite": "1-ER-2",
+      "quote": "Nora E. Kestrel v. Bracken Quay Equipment, Inc."
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 5,
+      "cite": "1-ER-3",
+      "quote": "I. RULE 407 AND THE FEASIBILITY OFFER"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 5,
+      "cite": "1-ER-4",
+      "quote": "II. IMPEACHMENT AND INDEPENDENT RULE 403 ANALYSIS"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 5,
+      "cite": "1-ER-5",
+      "quote": "III. SCOPE, LIMITING INSTRUCTION AND RECORD PRESERVATION"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 5,
+      "cite": "2-ER-113",
+      "quote": "QUESTION 3(a). Allocate the total fault attributable to plaintiff and defendant whose negligence was a proximate cause of the injury. The percentages must add up to 100 percent."
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 6,
+      "cite": "2-ER-147",
+      "quote": "Subject: April 18 equipment appraisal appointment"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 6,
+      "cite": "2-ER-144",
+      "quote": "RECEIVING OPERATIONS — VISITOR ROUTING BULLETIN"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 6,
+      "cite": "2-ER-146",
+      "quote": "RECEIVING DESK — APPOINTMENT INSTRUCTIONS"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 6,
+      "cite": "2-ER-145",
+      "quote": "SEA-01 — ROUTING DESCRIPTION ATTACHED TO BULLETIN"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 6,
+      "cite": "2-ER-139",
+      "quote": "BRACKEN QUAY EQUIPMENT — MAINTENANCE LOG"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 6,
+      "cite": "2-ER-72",
+      "quote": "Q. Do you recognize the morning maintenance entry at Exhibit 2, page 1?"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 6,
+      "cite": "2-ER-73",
+      "quote": "Q. Exhibit 2, page 2, describes the maintenance record fields. What would you do if you identified a condition requiring prompt attention?"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 6,
+      "cite": "2-ER-33",
+      "quote": "Q. Did an employee come to take you to the equipment before the fall?"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 6,
+      "cite": "2-ER-37",
+      "quote": "Q. You were examined under oath in April of last year?"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 7,
+      "cite": "2-ER-142",
+      "quote": "Subject: Appraisal visitor waiting at receiving desk route"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 7,
+      "cite": "2-ER-44",
+      "quote": "Q. Please describe the moment you first became aware of a problem."
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 7,
+      "cite": "2-ER-48",
+      "quote": "Q. What brought you to the receiving facility on April 18, 2024?"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 7,
+      "cite": "2-ER-49",
+      "quote": "Q. Can you say why the visitor moved or turned?"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 7,
+      "cite": "2-ER-34",
+      "quote": "Q. Did you receive assistance at the facility?"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 7,
+      "cite": "2-ER-37",
+      "quote": "Q. You were examined under oath in April of last year?"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 7,
+      "cite": "2-ER-133",
+      "quote": "BRACKEN QUAY EQUIPMENT — INITIAL INCIDENT RECORD"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 7,
+      "cite": "2-ER-137",
+      "quote": "April 18, 2024 | Incident IR-240418-01"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 7,
+      "cite": "2-ER-131",
+      "quote": "Patient reports further improvement in ordinary handling of tools but continued discomfort during some prolonged or heavier tasks. Patient states that some appraisal activity has r"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 7,
+      "cite": "2-ER-126",
+      "quote": "APPRAISAL RECORD — LIMITATIONS OF CLAIMED LOSS"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 8,
+      "cite": "2-ER-64",
+      "quote": "Q. Please identify the routing description at page 2."
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 8,
+      "cite": "2-ER-66",
+      "quote": "Q. Did your review include Mr. Arlen's report of the inspection?"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 8,
+      "cite": "2-ER-68",
+      "quote": "Q. Before April 18 were you familiar with movable stanchions used to direct pedestrian traffic?"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 8,
+      "cite": "2-ER-69",
+      "quote": "Q. Would the task of changing cart staging require consideration of the receiving work?"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 8,
+      "cite": "2-ER-70",
+      "quote": "Q. Mr. Vale, you have explained that movable units can stand on the existing floor. Is your concern about the staging space different from the physical possibility of placement?"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 8,
+      "cite": "2-ER-121",
+      "quote": "Work performed: linked movable stanchions installed along visitor waiting boundary. Connections can be opened and the units can be repositioned to permit access when directed."
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 8,
+      "cite": "2-ER-122",
+      "quote": "April 24, 2024 | Work reference WO-240422-B"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 8,
+      "cite": "1-ER-8",
+      "quote": "THE COURT: Identify the evidence and proposed form of presentation."
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 8,
+      "cite": "1-ER-9",
+      "quote": "THE COURT: I will allow a few questions to Mr. Vale for foundation and to clarify the offer, not as testimony to the jury."
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 9,
+      "cite": "1-ER-3",
+      "quote": "I. RULE 407 AND THE FEASIBILITY OFFER"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 9,
+      "cite": "1-ER-4",
+      "quote": "II. IMPEACHMENT AND INDEPENDENT RULE 403 ANALYSIS"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 9,
+      "cite": "1-ER-4",
+      "quote": "II. IMPEACHMENT AND INDEPENDENT RULE 403 ANALYSIS"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 9,
+      "cite": "1-ER-5",
+      "quote": "III. SCOPE, LIMITING INSTRUCTION AND RECORD PRESERVATION"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 9,
+      "cite": "2-ER-86",
+      "quote": "MR. SAYER: The description at Exhibit 1, page 2, identifies the waiting position and the cart staging area. It is not a scale drawing. We cannot tell you an exact width from it. Bu"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 9,
+      "cite": "2-ER-112",
+      "quote": "Nora E. Kestrel v. Bracken Quay Equipment, Inc."
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 9,
+      "cite": "2-ER-113",
+      "quote": "QUESTION 3(a). Allocate the total fault attributable to plaintiff and defendant whose negligence was a proximate cause of the injury. The percentages must add up to 100 percent."
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 9,
+      "cite": "1-ER-1",
+      "quote": "Nora E. Kestrel v. Bracken Quay Equipment, Inc."
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 11,
+      "cite": "1-ER-11",
+      "quote": "THE COURT: I have considered the written submissions, the testimony given before the jury, the additional foundation examination and the identified portions of Exhibit 6. For purpo"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 11,
+      "cite": "1-ER-10",
+      "quote": "THE COURT: Address the proposed limitation and the Rule 403 question."
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 12,
+      "cite": "2-ER-68",
+      "quote": "Q. Before April 18 were you familiar with movable stanchions used to direct pedestrian traffic?"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 12,
+      "cite": "2-ER-69",
+      "quote": "Q. Would the task of changing cart staging require consideration of the receiving work?"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 12,
+      "cite": "1-ER-10",
+      "quote": "THE COURT: Address the proposed limitation and the Rule 403 question."
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 13,
+      "cite": "2-ER-121",
+      "quote": "Work performed: linked movable stanchions installed along visitor waiting boundary. Connections can be opened and the units can be repositioned to permit access when directed."
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 13,
+      "cite": "1-ER-9",
+      "quote": "THE COURT: I will allow a few questions to Mr. Vale for foundation and to clarify the offer, not as testimony to the jury."
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 13,
+      "cite": "1-ER-3",
+      "quote": "I. RULE 407 AND THE FEASIBILITY OFFER"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 14,
+      "cite": "2-ER-68",
+      "quote": "Q. Before April 18 were you familiar with movable stanchions used to direct pedestrian traffic?"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 14,
+      "cite": "1-ER-8",
+      "quote": "THE COURT: Identify the evidence and proposed form of presentation."
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 14,
+      "cite": "1-ER-4",
+      "quote": "II. IMPEACHMENT AND INDEPENDENT RULE 403 ANALYSIS"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 15,
+      "cite": "1-ER-4",
+      "quote": "II. IMPEACHMENT AND INDEPENDENT RULE 403 ANALYSIS"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 15,
+      "cite": "1-ER-5",
+      "quote": "III. SCOPE, LIMITING INSTRUCTION AND RECORD PRESERVATION"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 16,
+      "cite": "2-ER-68",
+      "quote": "Q. Before April 18 were you familiar with movable stanchions used to direct pedestrian traffic?"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 16,
+      "cite": "2-ER-86",
+      "quote": "MR. SAYER: The description at Exhibit 1, page 2, identifies the waiting position and the cart staging area. It is not a scale drawing. We cannot tell you an exact width from it. Bu"
+    },
+    {
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 16,
+      "cite": "2-ER-92",
+      "quote": "MS. TERN: Plaintiff relies on the possibility of linked movable units. Please listen to the distinction in the manager's actual testimony. He did not say the units could not stand "
+    },
+    {
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 3,
+      "cite": "2-ER-68",
+      "quote": "Q. Before April 18 were you familiar with movable stanchions used to direct pedestrian traffic?"
+    },
+    {
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 3,
+      "cite": "1-ER-7",
+      "quote": "MR. SAYER: On cross-examination this morning I asked Mr. Vale whether a linked waiting boundary could be used while retaining access for receiving in the layout that existed in Apr"
+    },
+    {
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 3,
+      "cite": "2-ER-121",
+      "quote": "Work performed: linked movable stanchions installed along visitor waiting boundary. Connections can be opened and the units can be repositioned to permit access when directed."
+    },
+    {
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 4,
+      "cite": "1-ER-8",
+      "quote": "THE COURT: Identify the evidence and proposed form of presentation."
+    },
+    {
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 4,
+      "cite": "1-ER-10",
+      "quote": "THE COURT: Address the proposed limitation and the Rule 403 question."
+    },
+    {
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 5,
+      "cite": "1-ER-4",
+      "quote": "II. IMPEACHMENT AND INDEPENDENT RULE 403 ANALYSIS"
+    },
+    {
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 5,
+      "cite": "1-ER-5",
+      "quote": "III. SCOPE, LIMITING INSTRUCTION AND RECORD PRESERVATION"
+    },
+    {
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 5,
+      "cite": "1-ER-8",
+      "quote": "THE COURT: Identify the evidence and proposed form of presentation."
+    },
+    {
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 6,
+      "cite": "2-ER-86",
+      "quote": "MR. SAYER: The description at Exhibit 1, page 2, identifies the waiting position and the cart staging area. It is not a scale drawing. We cannot tell you an exact width from it. Bu"
+    },
+    {
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 6,
+      "cite": "2-ER-92",
+      "quote": "MS. TERN: Plaintiff relies on the possibility of linked movable units. Please listen to the distinction in the manager's actual testimony. He did not say the units could not stand "
+    },
+    {
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 6,
+      "cite": "2-ER-113",
+      "quote": "QUESTION 3(a). Allocate the total fault attributable to plaintiff and defendant whose negligence was a proximate cause of the injury. The percentages must add up to 100 percent."
+    }
+  ],
   "production_progress": {
-    "status": "initial_originals_authored",
+    "status": "all_originals_authored",
     "originals_authored": [
       "CA9-SUP-000004-COM",
       "CA9-SUP-000004-ANS",
@@ -3860,14 +4641,17 @@
       "CA9-SUP-000004-TRIAL",
       "CA9-SUP-000004-TD",
       "CA9-SUP-000004-BRORD",
-      "CA9-SUP-000004-AD"
+      "CA9-SUP-000004-AD",
+      "CA9-SUP-000004-OPEN",
+      "CA9-SUP-000004-ANSWER",
+      "CA9-SUP-000004-REPLY"
     ],
-    "original_pages": 215,
+    "original_pages": 259,
     "planned_original_documents": 28,
     "planned_original_pages": 259,
     "planned_excerpt_pages": 171,
     "planned_index_pages": 6,
-    "note": "Authored both docket snapshots and appellate briefing order (7 original logical pages); created both record excerpt volumes (171 source pages) and six-page index, with one-to-one source mappings. Appellate docket includes planned later filings; actual briefs still pending in production. Twenty-five originals/215 pages; no seal.",
+    "note": "Completed all 28 original documents / 259 logical pages and 177 excerpt/index pages. Authored opposed opening and answering briefs and responsive reply, using real preliminary-reviewed cases and rules and mapped excerpts. No merits disposition. Final legal authority pins, occurrence audits, subsequent treatment, record gate and sealing remain pending.",
     "trial_draft": {
       "path": "records/CA9-SUP-000004/v1/TRIAL.md",
       "pages_authored": 100,
