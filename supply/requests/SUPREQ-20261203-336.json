@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "request_id": "SUPREQ-20261203-336",
+  "action": "retry",
+  "job_id": "CA9-SUP-000004",
+  "expected_status": "rework",
+  "note": "Repair index to explicitly enumerate every citation page (171 entries). No source pages or citation numbers changed."
+}
