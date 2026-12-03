@@ -1,0 +1,9 @@
+{
+  "request_id": "SUPREQ-20261203-335",
+  "request_sha256": "84d990d624945bb5567b0741466aaab6fe5884e55aa1ec669bdb91429b2d4690",
+  "status": "rework",
+  "job_id": "CA9-SUP-000004",
+  "job_status": "rework",
+  "stage_index": 2,
+  "reason": "excerpts: missing excerpt index entry 1-ER-3"
+}
