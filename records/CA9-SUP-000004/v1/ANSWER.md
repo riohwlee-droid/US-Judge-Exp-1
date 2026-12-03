@@ -30,12 +30,12 @@ The defendant does not contend that the plaintiff waived the exact offer made ou
 
 <!-- PAGE 3 -->
 TABLE OF AUTHORITIES
-Anderson v. Malloy, 700 F.2d 1208, 1213–14 (8th Cir. 1983) — persuasive, feasibility
-Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020) — standard of review and prejudice
-Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), as amended, 805 F.2d 337 (9th Cir. 1986) — feasibility and improper use
-Hardy v. Chemetron Corp., 870 F.2d 1007, 1010–12 (5th Cir. 1989) — persuasive, impeachment
-United States v. Hinkson, 585 F.3d 1247, 1261–62 (9th Cir. 2009) (en banc) — review of discretionary decision
-Johnson v. Liquor & Cannabis Bd., 197 Wn.2d 605, 618–21, 486 P.3d 125 (2021) — Washington substantive premises law
+Anderson v. Malloy, 700 F.2d 1208, 1213–14 (8th Cir. 1983) — distinguished in Argument I, p. 13
+Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020) — review and prejudice, pp. 11, 16
+Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), as amended, 805 F.2d 337 (9th Cir. 1986) — concession and tradeoffs, p. 12
+Hardy v. Chemetron Corp., 870 F.2d 1007, 1010–12 (5th Cir. 1989) — specific contradiction, p. 14
+United States v. Hinkson, 585 F.3d 1247, 1261–62 (9th Cir. 2009) (en banc) — discretionary review, p. 11
+Johnson v. Liquor & Cannabis Bd., 197 Wn.2d 605, 618–21, 486 P.3d 125 (2021) — substantive duty, p. 13
 28 U.S.C. §§ 1291, 1332, 2111
 Fed. R. App. P. 3, 4(a)(1)(A)
 Fed. R. Civ. P. 61
