@@ -364,6 +364,11 @@
           "action": "progress",
           "note": "Authored trial draft pages 31–60 (6482 words), completed day two including Ives, Dace, Wren and recalled plaintiff, recorded admission of Exhibits 4–5 and plaintiff resting; day three Vale testimony, exact two jury-present answers from PROFFER page 2 at trial draft page 57, separate conference cross-reference and opening of Arlen testimony. Exhibit 6 excluded, not jury evidence. Incomplete draft 60/100 pages; 21 completed originals/108 pages unchanged.",
           "revision": 104
+        },
+        {
+          "action": "progress",
+          "note": "Completed 100-page trial transcript by authoring pages 61–100 (7493 words including verbatim charge). Finalized defense testimony, charge conference, adversarial closings, all 11 substantive written instructions, sequential verdict and individual unanimity confirmation. Five exhibit admissions linked to exact transcript pages; Exhibit 6 excluded; both depositions not admitted wholesale. Eleven factual anchors verified. Completed originals 22/28, 208/259 logical pages. Draft superseded by final certified original; docket and briefing order still pending; no record gate requested.",
+          "revision": 104
         }
       ]
     }
@@ -784,6 +789,14 @@
     "SUPREQ-20261203-330": {
       "request_id": "SUPREQ-20261203-330",
       "request_sha256": "5db01cac833256076ea87c6b597f36a81baef8d42cb38d7218309472d1c283a3",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000004",
+      "job_status": "working",
+      "stage_index": 1
+    },
+    "SUPREQ-20261203-331": {
+      "request_id": "SUPREQ-20261203-331",
+      "request_sha256": "b9bb1d765e8719629341c8b0b8b7b31edf0348ae7a282950a09b0d2900c765d7",
       "status": "accepted",
       "job_id": "CA9-SUP-000004",
       "job_status": "working",
