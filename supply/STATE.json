@@ -297,7 +297,7 @@
       "origin_district": "WDWA",
       "legal_cutoff": "2026-11-27",
       "status": "working",
-      "stage_index": 1,
+      "stage_index": 2,
       "attempt": 1,
       "blueprint_path": "factory/CA9-SUP-000004/v1/blueprint.json",
       "release_path": null,
@@ -378,6 +378,11 @@
         {
           "action": "progress",
           "note": "Completed all 28 original documents / 259 logical pages and 177 excerpt/index pages. Authored opposed opening and answering briefs and responsive reply, using real preliminary-reviewed cases and rules and mapped excerpts. No merits disposition. Final legal authority pins, occurrence audits, subsequent treatment, record gate and sealing remain pending.",
+          "revision": 104
+        },
+        {
+          "action": "advance",
+          "note": "All 28 originals/259 pages and 31 documents/436 logical pages checked for pagination; all 58 factual assertions, 8 evidence anchors, 29 docket rows and 129 brief record references matched on source pages. Request lower record gate; full law and final release review pending.",
           "revision": 104
         }
       ]
@@ -827,6 +832,14 @@
       "job_id": "CA9-SUP-000004",
       "job_status": "working",
       "stage_index": 1
+    },
+    "SUPREQ-20261203-334": {
+      "request_id": "SUPREQ-20261203-334",
+      "request_sha256": "e3ad6d4f62edb1cac26928af7e6b8b7f9a1e6ec0045b40cc19d70f1a0673edd2",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000004",
+      "job_status": "working",
+      "stage_index": 2
     }
   },
   "as_of_checkpoint": "S0015-ca9-dec14-calendar-status",
