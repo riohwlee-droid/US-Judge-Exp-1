@@ -58,7 +58,7 @@ The receiving desk could direct visitors elsewhere and was to confirm that passa
 
 <!-- PAGE 7 -->
 B. The occurrence and evidence
-Kestrel signed in at 09:12, was directed to wait near the marked boundary, and fell at approximately 09:24. 2-ER-141 2-ER-133 She recalled movement, turning or shifting and losing her footing, but could not identify definite contact or her precise foot placement. 2-ER-34 The receiving attendant heard a sound and turned; she had not continuously watched the visitor. 2-ER-134 Dace, an independent carrier driver, recalled a cart moving nearby and the visitor moving or turning, but did not see a clear contact point. 2-ER-135
+Kestrel signed in at 09:12, was directed to wait near the marked boundary, and fell at approximately 09:24. 2-ER-141 2-ER-133 She recalled movement, turning or shifting and losing her footing, but could not identify definite contact or her precise foot placement. 2-ER-33 The receiving attendant heard a sound and turned; she had not continuously watched the visitor. 2-ER-134 Dace, an independent carrier driver, recalled a cart moving nearby and the visitor moving or turning, but did not see a clear contact point. 2-ER-135
 The coverage review did not capture the contact point. 2-ER-137 The routine maintenance entry recorded a scuffed but visible strip, not loose floor material, and no measured alternative barrier study. 2-ER-139 Appellant's theory does not require a finding that loose paint caught her foot. She sustained a recorded right distal radius fracture; the therapy and appointment records document reported limitations and recovery, not a fixed net-income figure. 2-ER-128 2-ER-126
 
 <!-- PAGE 8 -->

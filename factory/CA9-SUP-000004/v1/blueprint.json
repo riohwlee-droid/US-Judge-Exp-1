@@ -3938,8 +3938,8 @@
     {
       "document_id": "CA9-SUP-000004-OPEN",
       "page": 7,
-      "cite": "2-ER-34",
-      "quote": "Q. Did you receive assistance at the facility?"
+      "cite": "2-ER-33",
+      "quote": "I was aware of movement nearby. I remember turning or shifting and then losing my footing."
     },
     {
       "document_id": "CA9-SUP-000004-OPEN",
@@ -4280,14 +4280,14 @@
     {
       "document_id": "CA9-SUP-000004-ANSWER",
       "page": 6,
-      "cite": "2-ER-33",
-      "quote": "Q. Did an employee come to take you to the equipment before the fall?"
+      "cite": "2-ER-32",
+      "quote": "Yes, I could see that there was a marked route."
     },
     {
       "document_id": "CA9-SUP-000004-ANSWER",
       "page": 6,
-      "cite": "2-ER-37",
-      "quote": "Q. You were examined under oath in April of last year?"
+      "cite": "2-ER-36",
+      "quote": "You could see that the floor was marked?"
     },
     {
       "document_id": "CA9-SUP-000004-ANSWER",
@@ -4316,8 +4316,8 @@
     {
       "document_id": "CA9-SUP-000004-ANSWER",
       "page": 7,
-      "cite": "2-ER-34",
-      "quote": "Q. Did you receive assistance at the facility?"
+      "cite": "2-ER-33",
+      "quote": "I cannot say I saw contact."
     },
     {
       "document_id": "CA9-SUP-000004-ANSWER",
@@ -4651,7 +4651,7 @@
     "planned_original_pages": 259,
     "planned_excerpt_pages": 171,
     "planned_index_pages": 6,
-    "note": "Completed all 28 original documents / 259 logical pages and 177 excerpt/index pages. Authored opposed opening and answering briefs and responsive reply, using real preliminary-reviewed cases and rules and mapped excerpts. No merits disposition. Final legal authority pins, occurrence audits, subsequent treatment, record gate and sealing remain pending.",
+    "note": "Completed all 28 original documents / 259 logical pages and 177 excerpt/index pages. Authored opposed opening and answering briefs and responsive reply, using real preliminary-reviewed cases and rules and mapped excerpts. No merits disposition. Final legal authority pins, occurrence audits, subsequent treatment, record gate and sealing remain pending. Targeted post-write citation correction: four citations now point to the actual witness answers on the corresponding trial pages.",
     "trial_draft": {
       "path": "records/CA9-SUP-000004/v1/TRIAL.md",
       "pages_authored": 100,

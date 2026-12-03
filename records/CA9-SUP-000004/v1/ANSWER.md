@@ -54,13 +54,13 @@ No challenge to the final jury instructions is before the Court. Appellee accept
 STATEMENT OF THE CASE
 A. Visitor procedures
 The defendant invited Kestrel to appraise equipment and required check-in before independent entry into the receiving bay. 2-ER-147 A painted strip and movable cones identified the route. The procedure included attendant directions, an escort process and coordination before crossing cart movements. 2-ER-144 2-ER-146 The facility was an operating receiving area with staging demands and variable available space. 2-ER-145
-The maintenance supervisor reported the strip scuffed but visible; no loose floor material was reported on the morning inspection. 2-ER-139 He did not purport to document all subsequent movements or perform an engineering study. 2-ER-72 2-ER-73 The plaintiff acknowledged she could see the route and knew that receiving work was continuing. 2-ER-33 2-ER-37
+The maintenance supervisor reported the strip scuffed but visible; no loose floor material was reported on the morning inspection. 2-ER-139 He did not purport to document all subsequent movements or perform an engineering study. 2-ER-72 2-ER-73 The plaintiff acknowledged she could see the route and knew that receiving work was continuing. 2-ER-32 2-ER-36
 The existence of the routes' intersection was known. It was addressed by the coordination procedure, which the jury could consider as evidence of reasonable care.
 
 <!-- PAGE 7 -->
 B. What the witnesses did and did not observe
 The attendant directed Kestrel to wait and notified Operations. 2-ER-142 She heard a sound and turned, and could not describe the preceding instant. 2-ER-44 The driver remembered cart movement and the visitor moving or turning, but did not know why the visitor moved or whether contact occurred. 2-ER-48 2-ER-49
-Kestrel could not establish definite cart contact, precise foot position or a reliable distance. 2-ER-34 She acknowledged possible loss of balance while shifting position. 2-ER-37 The manager arrived after notification. The incident report did not select a mechanism. 2-ER-133 The camera review establishes only that the contact point was not captured. 2-ER-137
+Kestrel could not establish definite cart contact, precise foot position or a reliable distance. 2-ER-33 She acknowledged possible loss of balance while shifting position. 2-ER-37 The manager arrived after notification. The incident report did not select a mechanism. 2-ER-133 The camera review establishes only that the contact point was not captured. 2-ER-137
 The injury is documented, but the therapy records do not identify legal cause or a permanent impairment rating. 2-ER-131 The schedule lacks a complete calculation of net loss. 2-ER-126 Appellee includes those limits as context, not as findings the jury returned.
 
 <!-- PAGE 8 -->
