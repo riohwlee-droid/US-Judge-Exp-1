@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "job_id": "CA9-SUP-000004",
+  "request_id": "SUPREQ-20261203-342",
+  "action": "retry",
+  "expected_status": "rework",
+  "note": "Expand seven lower-record Id. short references to explicit record-document names; these are record references, not case citations. Recompute authority offsets and exact corresponding excerpts."
+}

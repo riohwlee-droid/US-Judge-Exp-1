@@ -8440,7 +8440,7 @@
           {
             "id": "O7",
             "page": 4,
-            "offset": 966,
+            "offset": 972,
             "text": "Rule 407",
             "authority_id": "R407",
             "pin_id": "P1",
@@ -8449,7 +8449,7 @@
           {
             "id": "O8",
             "page": 4,
-            "offset": 976,
+            "offset": 982,
             "text": "Rule 403",
             "authority_id": "R403",
             "pin_id": "P1",
@@ -8741,7 +8741,7 @@
           {
             "id": "O6",
             "page": 2,
-            "offset": 2174,
+            "offset": 2189,
             "text": "Rule 407",
             "authority_id": "R407",
             "pin_id": "P1",
