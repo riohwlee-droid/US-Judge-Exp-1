@@ -1,0 +1,60 @@
+[
+  {
+    "id": "EV-20270128-CA9-DENSLOW-ARGUMENT-TIME-03",
+    "type": "time.advance",
+    "payload": {
+      "user_authorized": true,
+      "minutes": 4
+    }
+  },
+  {
+    "id": "EV-20270128-CA9-DENSLOW-ARGUMENT-DOC-03",
+    "type": "document.register",
+    "payload": {
+      "document": {
+        "id": "CA9-SUP-000001-ARGUMENT-APPELLANT-03",
+        "case_id": "CA9-SUP-000001",
+        "title": "Oral argument — appellant segment 3",
+        "kind": "correspondence",
+        "path": "records/CA9-SUP-000001/hearings/ARGUMENT-APPELLANT-03-v1.md",
+        "sha256": "562ea5503d4cd72a83e238dd683967728cdad2b0e9af1b8ce5d3bf4a95f328ea",
+        "pages": 1,
+        "page_system": "stable_logical_pages",
+        "access": "judge",
+        "status": "internal",
+        "filed_at": "2027-01-28T10:07:00-08:00",
+        "supersedes": null,
+        "citations": [
+          {
+            "document_id": "CA9-SUP-000001-ARGUMENT-APPELLANT-02",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 52
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 55
+          },
+          {
+            "document_id": "CA9-SUP-000001-TRIAL",
+            "page": 26
+          },
+          {
+            "document_id": "CA9-SUP-000001-OPEN",
+            "page": 13
+          },
+          {
+            "document_id": "CA9-SUP-000001-OPEN",
+            "page": 14
+          },
+          {
+            "document_id": "CA9-SUP-000001-OPEN",
+            "page": 16
+          }
+        ]
+      }
+    }
+  }
+]

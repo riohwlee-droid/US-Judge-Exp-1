@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "S0022-ca9-denslow-appellant-03",
+  "parent": "S0021-ca9-denslow-appellant-02",
+  "parent_manifest_sha256": "50f1676f06de1af5647b21a751e98e45bdf918e36a4c46ed5da174df2df94b52",
+  "base_revision": 125,
+  "revision": 127,
+  "state_path": "saves/S0022-ca9-denslow-appellant-03/state.json",
+  "events_path": "saves/S0022-ca9-denslow-appellant-03/events.json",
+  "state_digest": "f2e06fe577c7042243a6eb05df11fc9daef561b408d2bc8dce5e5974acd2995a",
+  "events_digest": "b4870568064ef9827260949f47de8886269963b82c79e03043161b04fad128d3"
+}
