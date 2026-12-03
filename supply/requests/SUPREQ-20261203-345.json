@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "job_id": "CA9-SUP-000004",
+  "request_id": "SUPREQ-20261203-345",
+  "action": "seal",
+  "expected_status": "reviewed",
+  "stage": "review",
+  "note": "Generate immutable release only after successful official final review. Do not admit or assign the case."
+}

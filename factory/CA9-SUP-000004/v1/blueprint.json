@@ -6431,7 +6431,92 @@
     "reviewed": true,
     "basis": "Reviewed 28 USC 1332(a),(c), 1291 and FRAP 4(a)(1)(A) ordinary civil deadline. Actual authored separate judgment dated and entered July 24, 2026 and notice filed August 12, 2026 (19 days), no federal party or tolling motion in canonical timeline; verify against completed district docket. Washington substantive negligence law; federal evidentiary rules 407, 403, 103 and civil harmlessness. Specific offer and definitive ruling authored. Both sides represented, no cross appeal. Full legal authority review pending. Completed district docket confirms final judgment July 24 and notice August 12; appellate docket records briefing completed November 20, no cross-appeal or merits panel."
   },
-  "reviews": [],
+  "reviews": [
+    {
+      "id": "chronology",
+      "status": "passed",
+      "reviewer": "ChatGPT record continuity review",
+      "basis": "Checked the fixed world chronology, lower record, verdict and final judgment, appeal notice and briefing sequence against the docket and record-as-of date. No later event or appellate disposition introduced. Review roles are performed by the same assistant, not independent human reviewers.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "identity_amounts_units",
+      "status": "passed",
+      "reviewer": "ChatGPT record continuity review",
+      "basis": "Checked actors, jurisdictional facts, dates, amounts and units in fact ledger and 61 anchored assertions. Distinguish contested accident mechanism, claimed losses and unanswered verdict questions from established findings. Review roles are performed by the same assistant, not independent human reviewers.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "knowledge_and_access",
+      "status": "passed",
+      "reviewer": "ChatGPT record continuity review",
+      "basis": "Reviewed the separation of witness knowledge, deposition and trial testimony, admitted exhibits, excluded proffer and party arguments. No world-only fact or privileged information is asserted as judicial fact. Review roles are performed by the same assistant, not independent human reviewers.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "docket_and_evidence",
+      "status": "passed",
+      "reviewer": "ChatGPT record continuity review",
+      "basis": "Checked 29 docket entries and eight evidence provenance/admission anchors, both depositions, trial transcript and separate proffer. Exact excerpts synchronized following citation annotations and expansion of record shorthand; both record and briefs gates passed. Review roles are performed by the same assistant, not independent human reviewers.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "jurisdiction_and_timeliness",
+      "status": "passed",
+      "reviewer": "ChatGPT procedural review",
+      "basis": "Verified final judgment diversity appeal, finality and notice filed 19 days after judgment, briefing dates and jurisdictional amount allegation. No tolling motion or interlocutory appeal assumed. Review roles are performed by the same assistant, not independent human reviewers.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "preservation_and_review_standard",
+      "status": "passed",
+      "reviewer": "ChatGPT legal research review",
+      "basis": "Checked the actual particular offer, excluded passages, proposed limiting instruction and definitive ruling. Distinct admissibility purposes, discretionary balancing and material prejudice arguments remain open. Review roles are performed by the same assistant, not independent human reviewers.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "record_pinpoints",
+      "status": "passed",
+      "reviewer": "ChatGPT record continuity review",
+      "basis": "Checked 129 record-reference rows and all 171 excerpt source mappings; repaired initial index failure by explicit enumeration of every citation page. Four factual record citation targets corrected during authoring; no missing source pages or duplicate mappings. Three brief assertions added with source anchors. Review roles are performed by the same assistant, not independent human reviewers.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "legal_pinpoints_and_treatment",
+      "status": "passed",
+      "reviewer": "ChatGPT legal research review",
+      "basis": "20 reviewed authorities (six opinions and 14 statutes/rules), 24 distinct source snapshots including four treatment snapshots; 156 occurrences audited in 28 originals. Five treatment entries include shared source. Reviewed direct history amendment and corrected state pinpoint. Bounded through November 27, 2026; no comprehensive commercial citator or universal negative-treatment clearance. Formal briefs gate accepted request SUPREQ-20261203-343. Review roles are performed by the same assistant, not independent human reviewers.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "adversarial_balance",
+      "status": "passed",
+      "reviewer": "ChatGPT adversarial review",
+      "basis": "Read both principal briefs and responsive reply, distinct scope of disputed feasibility, limited impeachment, independent prejudice balance and harmless-error arguments. Both sides have real legal and record support; no predetermined resolution. Review roles are performed by the same assistant, not independent human reviewers.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "no_predetermined_appellate_result",
+      "status": "passed",
+      "reviewer": "ChatGPT adversarial review",
+      "basis": "The lower verdict and judgment are historical record facts only. No expected appellate winner, correct disposition, outcome probability, panel vote or judge-specific outcome fixed. Review roles are performed by the same assistant, not independent human reviewers.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "length_and_originality",
+      "status": "passed",
+      "reviewer": "ChatGPT record continuity review",
+      "basis": "28 authored original documents, 259 logical pages; 171 excerpt pages and six index pages, 436 total. Identical authority-index page was flagged, replaced with actual appellee-specific argument page locators and offsets recalculated. Seven record-only Id. references expanded. Revalidation passed. Excerpt duplication is intentional exact source reproduction, not new original text. Review roles are performed by the same assistant, not independent human reviewers.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "local_rule_compliance",
+      "status": "passed",
+      "reviewer": "ChatGPT procedural review",
+      "basis": "Reviewed Ninth Circuit rules on excerpts and briefing structure: Volume 1 judgment, written ruling and oral offer/ruling discussion; Volume 2 grouped trial materials and exhibits ending with notice and docket. Continuous citation pagination, distinct index, and principal/reply brief structure and word counts checked. Logical simulation pages only; physical PDF covers, fonts, actual ECF acceptance and other filing formalities are not certified. Review roles are performed by the same assistant, not independent human reviewers.",
+      "checked_at": "2026-12-03"
+    }
+  ],
   "unresolved_blockers": [],
   "legal_uses": [
     {
@@ -10816,7 +10901,7 @@
     }
   ],
   "production_progress": {
-    "status": "all_originals_authored",
+    "status": "semantic_review_complete_pending_official_review",
     "originals_authored": [
       "CA9-SUP-000004-COM",
       "CA9-SUP-000004-ANS",
@@ -10852,7 +10937,7 @@
     "planned_original_pages": 259,
     "planned_excerpt_pages": 171,
     "planned_index_pages": 6,
-    "note": "Completed all 28 original documents / 259 logical pages and 177 excerpt/index pages. Authored opposed opening and answering briefs and responsive reply, using real preliminary-reviewed cases and rules and mapped excerpts. No merits disposition. Final legal authority pins, occurrence audits, subsequent treatment, record gate and sealing remain pending. Targeted post-write citation correction: four citations now point to the actual witness answers on the corresponding trial pages.",
+    "note": "All 28 originals authored and audited; official record, excerpts and briefs gates passed. Index enumeration, party-specific authority index and explicit record-reference corrections completed and revalidated. Final 12 semantic checks completed; formal review and seal requested, no seal claimed before receipt.",
     "trial_draft": {
       "path": "records/CA9-SUP-000004/v1/TRIAL.md",
       "pages_authored": 100,
@@ -10888,6 +10973,21 @@
       ]
     },
     "excerpts_authored_pages": 171,
-    "index_authored_pages": 6
+    "index_authored_pages": 6,
+    "legal_review": {
+      "status": "semantic_review_complete_pending_official_review",
+      "authorities": 20,
+      "case_identity_verified": 6,
+      "treatments": 5,
+      "source_snapshots": 24,
+      "audited_documents": 28,
+      "citation_occurrences": 156,
+      "brief_uses": 107,
+      "nonbrief_uses": 31,
+      "limitations": "Bounded source, identity, direct-history, adverse and later-citing review through 2026-11-27; not comprehensive commercial citator clearance. Same assistant performed separate review roles.",
+      "remaining": [
+        "Official review and seal gates"
+      ]
+    }
   }
 }
