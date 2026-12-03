@@ -374,6 +374,11 @@
           "action": "progress",
           "note": "Authored both docket snapshots and appellate briefing order (7 original logical pages); created both record excerpt volumes (171 source pages) and six-page index, with one-to-one source mappings. Appellate docket includes planned later filings; actual briefs still pending in production. Twenty-five originals/215 pages; no seal.",
           "revision": 104
+        },
+        {
+          "action": "progress",
+          "note": "Completed all 28 original documents / 259 logical pages and 177 excerpt/index pages. Authored opposed opening and answering briefs and responsive reply, using real preliminary-reviewed cases and rules and mapped excerpts. No merits disposition. Final legal authority pins, occurrence audits, subsequent treatment, record gate and sealing remain pending.",
+          "revision": 104
         }
       ]
     }
@@ -810,6 +815,14 @@
     "SUPREQ-20261203-332": {
       "request_id": "SUPREQ-20261203-332",
       "request_sha256": "ab10a5a031bc47efca9b579d44ca15eb28a88ac84edaf80669201d752212d0dc",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000004",
+      "job_status": "working",
+      "stage_index": 1
+    },
+    "SUPREQ-20261203-333": {
+      "request_id": "SUPREQ-20261203-333",
+      "request_sha256": "bf716a4697db8e8401f39a176a8b861805311a7ec09228e061da3796268925f8",
       "status": "accepted",
       "job_id": "CA9-SUP-000004",
       "job_status": "working",
