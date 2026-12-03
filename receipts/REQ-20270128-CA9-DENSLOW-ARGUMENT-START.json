@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "request_id": "REQ-20270128-CA9-DENSLOW-ARGUMENT-START",
+  "request_sha256": "2250d9a3b85f962d87942c53f4ce41b5ab85f9ff0622ad538374b6fac9e8a1cf",
+  "status": "accepted",
+  "checkpoint": "S0020-ca9-denslow-argument-start",
+  "revision": 123
+}

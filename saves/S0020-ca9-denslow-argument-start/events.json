@@ -1,0 +1,52 @@
+[
+  {
+    "id": "EV-20270128-CA9-COURTROOM-ENTRY",
+    "type": "scene.set",
+    "payload": {
+      "scene": "oral_argument_denslow_sf_2027_01_28"
+    }
+  },
+  {
+    "id": "EV-20270128-CA9-DENSLOW-HEARING-START",
+    "type": "hearing.start",
+    "payload": {
+      "case_id": "CA9-SUP-000001",
+      "hearing_id": "H-CA9-SUP-000001-20270128",
+      "kind": "oral_argument"
+    }
+  },
+  {
+    "id": "EV-20270128-CA9-DENSLOW-OPENING-SEGMENT",
+    "type": "document.register",
+    "payload": {
+      "document": {
+        "id": "CA9-SUP-000001-ARGUMENT-OPENING-01",
+        "case_id": "CA9-SUP-000001",
+        "title": "Oral argument — opening segment",
+        "kind": "correspondence",
+        "path": "records/CA9-SUP-000001/hearings/ARGUMENT-OPENING-01-v1.md",
+        "sha256": "c15e6315c3f72a0ab6b96eda0aa88adf58ed3cddd41c15e9093813b9c86caca4",
+        "pages": 1,
+        "page_system": "stable_logical_pages",
+        "access": "judge",
+        "status": "internal",
+        "filed_at": "2027-01-28T10:00:00-08:00",
+        "supersedes": null,
+        "citations": [
+          {
+            "document_id": "CA9-SUP-000001-ORAL-ARGUMENT-NOTICE-01",
+            "page": 1
+          },
+          {
+            "document_id": "CA9-SUP-000001-OPEN",
+            "page": 7
+          },
+          {
+            "document_id": "CA9-SUP-000001-OPEN",
+            "page": 11
+          }
+        ]
+      }
+    }
+  }
+]
