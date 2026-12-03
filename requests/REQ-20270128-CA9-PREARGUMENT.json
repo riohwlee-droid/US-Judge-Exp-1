@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "request_id": "REQ-20270128-CA9-PREARGUMENT",
+  "base_checkpoint": "S0016-ca9-final-argument-calendar",
+  "base_revision": 108,
+  "checkpoint": "S0017-ca9-jan28-preargument",
+  "events": [
+    {
+      "id": "EV-20270128-CA9-TIME-1",
+      "type": "time.advance",
+      "payload": {
+        "user_authorized": true,
+        "minutes": 5340
+      }
+    },
+    {
+      "id": "EV-20270128-CA9-ADMIN-1",
+      "type": "document.register",
+      "payload": {
+        "document": {
+          "id": "CA9-SUP-000001-CLERK-CUSTODY-STATUS-01",
+          "case_id": "CA9-SUP-000001",
+          "title": "Clerk — administrative custody status confirmation",
+          "kind": "correspondence",
+          "path": "records/CA9-SUP-000001/chambers/CLERK-CUSTODY-STATUS-01-v1.md",
+          "sha256": "server_computed",
+          "pages": 1,
+          "page_system": "stable_logical_pages",
+          "access": "judge",
+          "status": "internal",
+          "filed_at": "2026-12-18T10:00:00-08:00",
+          "supersedes": null,
+          "author_id": "U-CLERK-03",
+          "citations": [
+            {
+              "document_id": "CA9-SUP-000001-JUD",
+              "page": 2
+            },
+            {
+              "document_id": "CA9-SUP-000001-JUD",
+              "page": 4
+            },
+            {
+              "document_id": "CA9-SUP-000001-ORAL-ARGUMENT-NOTICE-01",
+              "page": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "EV-20270128-CA9-TIME-2",
+      "type": "time.advance",
+      "payload": {
+        "user_authorized": true,
+        "minutes": 4560
+      }
+    },
+    {
+      "id": "EV-20270128-CA9-ADMIN-2",
+      "type": "document.register",
+      "payload": {
+        "document": {
+          "id": "CA9-SUP-000001-ARGUMENT-ACKNOWLEDGMENT-01",
+          "case_id": "CA9-SUP-000001",
+          "title": "Oral argument notice — acknowledgments of counsel",
+          "kind": "correspondence",
+          "path": "records/CA9-SUP-000001/chambers/ARGUMENT-ACKNOWLEDGMENT-01-v1.md",
+          "sha256": "server_computed",
+          "pages": 1,
+          "page_system": "stable_logical_pages",
+          "access": "judge",
+          "status": "filed",
+          "filed_at": "2026-12-21T14:00:00-08:00",
+          "supersedes": null,
+          "author_id": "U-CLERK-03",
+          "citations": [
+            {
+              "document_id": "CA9-SUP-000001-ORAL-ARGUMENT-NOTICE-01",
+              "page": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "EV-20270128-CA9-TIME-3",
+      "type": "time.advance",
+      "payload": {
+        "user_authorized": true,
+        "minutes": 2880
+      }
+    },
+    {
+      "id": "EV-20270128-CA9-ADMIN-3",
+      "type": "document.register",
+      "payload": {
+        "document": {
+          "id": "CA9-26-001-ARGUMENT-ACKNOWLEDGMENT-01",
+          "case_id": "CA9-26-001",
+          "title": "Oral argument notice — acknowledgments of counsel",
+          "kind": "correspondence",
+          "path": "records/CA9-26-001/chambers/ARGUMENT-ACKNOWLEDGMENT-01-v1.md",
+          "sha256": "server_computed",
+          "pages": 1,
+          "page_system": "stable_logical_pages",
+          "access": "judge",
+          "status": "filed",
+          "filed_at": "2026-12-23T14:00:00-08:00",
+          "supersedes": null,
+          "author_id": "U-CLERK-03",
+          "citations": [
+            {
+              "document_id": "CA9-26-001-ORAL-ARGUMENT-NOTICE-01",
+              "page": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "EV-20270128-CA9-TIME-4",
+      "type": "time.advance",
+      "payload": {
+        "user_authorized": true,
+        "minutes": 50520
+      }
+    },
+    {
+      "id": "EV-20270128-CA9-ADMIN-4",
+      "type": "document.register",
+      "payload": {
+        "document": {
+          "id": "CA9-26-001-CLERK-PREARGUMENT-STATUS-01",
+          "case_id": "CA9-26-001",
+          "title": "Clerk — final pre-argument calendar confirmation",
+          "kind": "correspondence",
+          "path": "records/CA9-26-001/chambers/CLERK-PREARGUMENT-STATUS-01-v1.md",
+          "sha256": "server_computed",
+          "pages": 2,
+          "page_system": "stable_logical_pages",
+          "access": "judge",
+          "status": "internal",
+          "filed_at": "2027-01-27T16:00:00-08:00",
+          "supersedes": null,
+          "author_id": "U-CLERK-03",
+          "citations": [
+            {
+              "document_id": "CA9-26-001-ORAL-ARGUMENT-NOTICE-01",
+              "page": 1
+            },
+            {
+              "document_id": "CA9-SUP-000001-ORAL-ARGUMENT-NOTICE-01",
+              "page": 1
+            },
+            {
+              "document_id": "CA9-SUP-000001-CLERK-CUSTODY-STATUS-01",
+              "page": 1
+            },
+            {
+              "document_id": "CA9-SUP-000001-ARGUMENT-ACKNOWLEDGMENT-01",
+              "page": 1
+            },
+            {
+              "document_id": "CA9-26-001-ARGUMENT-ACKNOWLEDGMENT-01",
+              "page": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "EV-20270128-CA9-TIME-5",
+      "type": "time.advance",
+      "payload": {
+        "user_authorized": true,
+        "minutes": 1065
+      }
+    },
+    {
+      "id": "EV-20270128-CA9-SCENE",
+      "type": "scene.set",
+      "payload": {
+        "scene": "pre_oral_argument_sf_2027_01_28"
+      }
+    }
+  ]
+}
