@@ -298,7 +298,7 @@
       "legal_cutoff": "2026-11-27",
       "status": "rework",
       "stage_index": 3,
-      "attempt": 2,
+      "attempt": 3,
       "blueprint_path": "factory/CA9-SUP-000004/v1/blueprint.json",
       "release_path": null,
       "release_digest": null,
@@ -408,6 +408,16 @@
         {
           "action": "validation_failed",
           "note": "briefs: duplicate substantive page CA9-SUP-000004-ANSWER",
+          "revision": 104
+        },
+        {
+          "action": "retry",
+          "note": "Replace duplicated common authority-index page with appellee-specific substantive page locators; recalculate affected citation offsets.",
+          "revision": 104
+        },
+        {
+          "action": "validation_failed",
+          "note": "briefs: unreviewed reporter/short cite on page 2",
           "revision": 104
         }
       ]
@@ -907,6 +917,23 @@
       "job_status": "rework",
       "stage_index": 3,
       "reason": "briefs: duplicate substantive page CA9-SUP-000004-ANSWER"
+    },
+    "SUPREQ-20261203-340": {
+      "request_id": "SUPREQ-20261203-340",
+      "request_sha256": "f11c8285404e4d2c75008194f8ac6367607a856dd1c7651ea6667d13ee61091c",
+      "status": "accepted",
+      "job_id": "CA9-SUP-000004",
+      "job_status": "working",
+      "stage_index": 3
+    },
+    "SUPREQ-20261203-341": {
+      "request_id": "SUPREQ-20261203-341",
+      "request_sha256": "ffb1f63d3c2660018ce2ff2106ba69f44be1d1577e112ec43a8789eca1bcef19",
+      "status": "rework",
+      "job_id": "CA9-SUP-000004",
+      "job_status": "rework",
+      "stage_index": 3,
+      "reason": "briefs: unreviewed reporter/short cite on page 2"
     }
   },
   "as_of_checkpoint": "S0015-ca9-dec14-calendar-status",
