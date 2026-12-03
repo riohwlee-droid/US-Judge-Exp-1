@@ -589,4 +589,727 @@ MR. SAYER: We will do so.
 MS. TERN: Yes, Your Honor.
 THE COURT: We are in recess until tomorrow.
 (The proceedings of July 20, 2026 concluded.)
-[End of day one. Continuation begins at logical page 31; reporter's certification will appear only upon completion of all proceedings.]
+
+<!-- PAGE 31 -->
+July 21, 2026 — Day Two
+(Proceedings resumed in open court, jury absent.)
+THE COURT: Good morning. We will resume the testimony of Ms. Ives. Any preliminary matters?
+MR. SAYER: We have conferred about the treatment file. Defendant does not object to the referral and therapy entries being received with their respective sources identified, subject to the limits we discussed. We will lay the foundation through Mr. Wren. For the appointment records, we will recall Ms. Kestrel briefly.
+MS. TERN: Correct. We reserve objections to individual questions and do not stipulate to the amount of any loss or to an opinion on the mechanism of the accident.
+THE COURT: Those matters remain for the evidence and the instructions. No ruling admitting either exhibit has yet been made.
+(The jury entered.)
+THE COURT: Good morning. Ms. Ives, please resume the stand. You remain under oath.
+CONTINUED DIRECT EXAMINATION BY MR. SAYER
+Q. Yesterday you said that receiving work was in progress when Ms. Kestrel arrived. Could you describe what the receiving desk was responsible for when a cart needed to cross the visitor route?
+A. We were supposed to coordinate with the receiving staff and have visitors wait clear of the crossing.
+Q. Was that an instruction that existed at the time of the visit?
+A. Yes.
+
+<!-- PAGE 32 -->
+Q. Did the marked route run near the transition to the bay?
+A. Yes. The waiting position was on the desk side of the strip near that transition.
+Q. Was the strip a physical barrier to a cart?
+A. No.
+Q. Were the cones fixed in place?
+A. No. They were movable.
+Q. Did you have authority to direct Ms. Kestrel to wait somewhere else if receiving activity made the ordinary waiting position unsuitable?
+A. Yes.
+Q. Do you recall giving a second waiting direction to her that morning?
+A. I recall the direction I gave at check-in. I do not recall the exact words of any further direction.
+Q. Can you say that you warned her about a specific cart immediately before the fall?
+A. I cannot say that I did.
+Q. Were you able to keep the waiting area in your field of view for the entire period between check-in and the fall?
+A. No. I was also attending to receiving work.
+Q. Did the register have a field for each time a cart crossed the route?
+A. No.
+Q. Did the separate desk entry in Exhibit 2 record each cart movement?
+A. No.
+Q. Are you able to identify every receiving employee working near the transition from your recollection now?
+A. No, not every person who may have been there during that period.
+
+<!-- PAGE 33 -->
+Q. Please describe the moment you first became aware of a problem.
+A. I heard a sound and turned toward the transition. I saw Ms. Kestrel down near the edge of the route.
+Q. Did you see a cart in the receiving area?
+A. Yes.
+Q. Had you been looking at Ms. Kestrel continuously before hearing that sound?
+A. No.
+Q. Did you see what made her lose her balance?
+A. No.
+Q. Did you see a cart strike her?
+A. I did not see a cart strike her.
+Q. Does that mean you can exclude contact between a cart and her body?
+MS. TERN: Objection, calls for speculation.
+THE COURT: The witness may describe the limits of her observation.
+A. I cannot tell you what happened before I turned.
+Q. Did you see where both of her feet were immediately before the fall?
+A. No.
+Q. Could you identify the position of the cones at that moment?
+A. Not their exact position.
+Q. What did you do upon seeing her down?
+A. I asked for assistance and notified Operations.
+Q. What did she report to you?
+A. She indicated that her right wrist hurt.
+Q. Did you ask for a detailed account at that time?
+A. No. We were arranging assistance.
+
+<!-- PAGE 34 -->
+Q. Turn to Exhibit 3, page 2. Is the entry your own statement?
+A. Yes.
+Q. Was the statement made in connection with the incident on April 18?
+A. Yes.
+Q. Did anyone supply you with a reconstruction that you adopted as your own observation?
+A. No.
+Q. Did you include your uncertainty about the position of her foot?
+A. Yes. I said I could not tell whether her foot crossed the strip immediately before she fell.
+Q. Can you supply that information today from any independent recollection?
+A. No.
+Q. Did the route procedure require staff to permit pedestrians to clear a crossing when a cart needed to cross it?
+A. Yes.
+Q. Does your statement establish that every cart movement was coordinated with you in the interval before the fall?
+A. No. It does not list the movements.
+Q. Does the statement say Ms. Kestrel refused to wait where you directed?
+A. No.
+Q. Did you make a finding that the visitor was responsible?
+A. No.
+Q. Were you responsible for redesigning the receiving layout?
+A. No. That was not my authority. I could give directions within the operating procedure.
+MR. SAYER: No further questions.
+THE COURT: Ms. Tern.
+CROSS-EXAMINATION BY MS. TERN
+Q. The direction to wait was given to her at check-in?
+A. Yes.
+
+<!-- PAGE 35 -->
+Q. Was there a visual marking at the boundary you identified?
+A. Yes, a painted strip and cones.
+Q. Were you telling her to enter an active unloading lane?
+A. No.
+Q. Did you understand the purpose of an escort to be keeping the visitor from proceeding through receiving independently?
+A. Yes.
+Q. Could a visitor see that receiving work was occurring in that area?
+A. Receiving activity was visible from the general waiting area.
+Q. Can you say that this visitor was watching every cart?
+A. No.
+Q. Was the usual procedure to coordinate with receiving personnel rather than rely solely on cones?
+A. Yes.
+Q. When work interrupted the ordinary route, were you authorized to ask a visitor to wait?
+A. Yes.
+Q. Is there anything in your desk record stating that you instructed her to walk across in front of a moving cart?
+A. No.
+Q. Do you have any independent recollection of doing that?
+A. No.
+Q. Did you see a liquid spill at the place where she was down?
+A. I do not recall seeing one.
+Q. Did you make a measured inspection of the area?
+A. No. My task was to obtain assistance.
+Q. Are you claiming to know why she fell?
+A. No.
+
+<!-- PAGE 36 -->
+Q. You are still unable to identify any cart operator as responsible for the event?
+A. Correct.
+Q. The time of arrival came from the register and not a measurement of her location?
+A. Yes.
+Q. The occurrence time in the incident form is approximate?
+A. Yes.
+Q. Does the fact that you heard a sound tell you what produced it?
+A. Not with certainty.
+MS. TERN: Nothing further.
+REDIRECT EXAMINATION BY MR. SAYER
+Q. Was a visitor required to know the facility's internal cart staging plan to follow your direction?
+A. No. We were supposed to direct visitors.
+Q. Did you give this visitor authority to decide when a cart should move?
+A. No.
+Q. Were the cones intended physically to stop carts?
+A. No, they indicated a boundary.
+Q. Is a direction in the manual proof by itself that each cart movement actually complied with it?
+MS. TERN: Objection, argumentative.
+THE COURT: Sustained. Counsel may ask what the witness observed.
+Q. Did you personally observe and record every cart movement in the relevant waiting interval?
+A. No.
+MR. SAYER: Thank you.
+THE COURT: Any recross?
+MS. TERN: No.
+THE COURT: The witness is excused.
+MR. SAYER: Plaintiff calls Rina S. Dace.
+
+<!-- PAGE 37 -->
+(The witness was sworn.)
+DIRECT EXAMINATION BY MR. SAYER
+Q. Please state your name.
+A. Rina S. Dace.
+Q. What brought you to the receiving facility on April 18, 2024?
+A. I was there in connection with a delivery for a carrier.
+Q. Were you an employee of Bracken Quay?
+A. No.
+Q. Did your work give you authority to direct that company's visitors?
+A. No.
+Q. Where were you when the visitor fell?
+A. Near the receiving area. I was attending to the delivery.
+Q. Did you know the visitor before that day?
+A. No.
+Q. Did you have a view of the entire waiting route from where you were?
+A. Not of every part at all times.
+Q. What do you remember about the activity immediately before you saw her down?
+A. I remember a cart moving in the vicinity of the transition shortly before the fall. I recall the visitor moving or turning.
+Q. Were you watching her continuously before that?
+A. No.
+Q. Can you identify the distance between her and the cart?
+A. I cannot give a measured distance.
+Q. Was the cart near enough that you noticed both the cart movement and the visitor?
+A. Yes. They were in the same general area I was looking toward.
+
+<!-- PAGE 38 -->
+Q. Can you say why the visitor moved or turned?
+A. No. I do not know whether she was responding to the cart or was simply changing her position.
+Q. Did you see her shoe make contact with an object?
+A. No.
+Q. Could you see both her feet and the closest edge of the cart throughout that sequence?
+A. No.
+Q. Did you see a clear point of contact between the cart and her body?
+A. No.
+Q. Did you see her on the floor afterward?
+A. Yes.
+Q. What did you do?
+A. I stopped and notified the receiving staff.
+Q. Were you the person who gave her the original instruction to wait?
+A. No.
+Q. Did you hear what she had been told at check-in?
+A. No.
+Q. Did you inspect the floor after the fall?
+A. No.
+Q. Do you know where every cone was before the fall?
+A. No.
+Q. Please identify Exhibit 3, page 3.
+A. That is the statement I gave about what I saw.
+Q. Does it fairly record the limitations of your view?
+A. Yes.
+Q. Did you write that you knew exactly who had operated the cart?
+A. No. I did not identify a particular operator.
+Q. Has any measurement made afterward supplied an exact distance that you can verify yourself?
+A. No.
+
+<!-- PAGE 39 -->
+Q. What was the relationship between your observation of a cart moving and your observation of the person on the floor?
+A. I remember the movement shortly before I saw her down. I cannot put an exact number of seconds to it.
+Q. Did you intend your statement to say that there was no possibility of a cart being involved?
+A. No. I intended to say what I observed and what I did not see.
+Q. Did you intend it to say that a cart definitely hit her?
+A. No.
+Q. Did anyone at the facility ask you to reach a conclusion about the cause?
+A. I provided my own account. I did not make a cause determination.
+Q. Did you have responsibility for selecting the arrangement of the visitor route?
+A. No.
+Q. Are you familiar with moving equipment as part of delivery work?
+A. Yes, in the general sense of working around receiving operations.
+Q. Did you conduct any test of the receiving layout at this facility before this event?
+A. No.
+MR. SAYER: No further questions.
+CROSS-EXAMINATION BY MS. TERN
+Q. You were performing your own work when this happened?
+A. Yes.
+Q. Your attention was not directed exclusively to Ms. Kestrel?
+A. Correct.
+Q. And you had no way to see what she was thinking when she moved?
+A. Correct.
+
+<!-- PAGE 40 -->
+Q. Could she have adjusted her stance for a reason unrelated to the cart?
+A. That is possible. I do not know.
+Q. Did you see her actually cross the painted boundary?
+A. I cannot identify the position of her feet throughout the event.
+Q. Did you see a company employee tell her to cross?
+A. No.
+Q. Did you observe an employee knowingly move a cart into her body?
+A. No.
+Q. You cannot identify from your own observation an employee who was responsible for her fall?
+A. No.
+Q. Was your written observation made in connection with the incident?
+A. Yes.
+Q. Did you say in that statement that you could not see both the visitor's feet and the closest edge of the cart at all times?
+A. Yes.
+Q. Is that still accurate?
+A. Yes.
+Q. Did you record measurements of the area or of the cart?
+A. No.
+Q. Did you examine the floor to determine whether she tripped on a defect?
+A. No.
+Q. Are you offering a professional opinion on whether the receiving facility should have adopted a particular kind of barrier?
+A. No.
+MS. TERN: No further questions.
+THE COURT: Redirect?
+MR. SAYER: Briefly.
+
+<!-- PAGE 41 -->
+REDIRECT EXAMINATION BY MR. SAYER
+Q. You cannot identify the specific cause of the fall. Does that change your recollection of a cart moving in the vicinity?
+A. No. I remember that movement.
+Q. Did you have any reason to exaggerate what you saw for either party?
+A. No.
+Q. If you could not see the contact point, are you now saying that you established that no contact occurred?
+A. No. I did not establish that.
+Q. Can you give an exact speed of the cart?
+A. No.
+MR. SAYER: Nothing further.
+MS. TERN: Nothing further, Your Honor.
+THE COURT: Thank you. You may step down.
+(The witness was excused.)
+THE COURT: Members of the jury, we will recess. Please do not discuss the testimony.
+(The jury left the courtroom.)
+MR. SAYER: Our next witness is Mr. Wren. We have the five-page treatment exhibit ready for identification.
+MS. TERN: As discussed, we do not object to the records being received on the agreed foundation. We ask that the original diagnosis remain identified as a referral diagnosis and that patient history remain identified as such.
+THE COURT: The witness should distinguish those matters in examination. I will rule when the exhibit is offered.
+(Recess taken.)
+
+<!-- PAGE 42 -->
+(Proceedings resumed, jury present.)
+MR. SAYER: Plaintiff calls Corin P. Wren.
+(The witness was sworn.)
+DIRECT EXAMINATION BY MR. SAYER
+Q. State your name and professional occupation.
+A. Corin P. Wren. I am a physical therapist.
+Q. Did you provide therapy to Ms. Kestrel in 2024?
+A. Yes.
+Q. Did you see her at the time of the fall?
+A. No.
+Q. Did you conduct the initial examination diagnosing the fracture?
+A. No. That diagnosis came to me in the referral materials.
+Q. When did you first assess her in connection with this treatment?
+A. May 20, 2024.
+Q. What records did you keep?
+A. The clinical referral and my assessment and follow-up entries. I documented patient history separately from the observations made during therapy.
+Q. I am showing you Exhibit 4. What does page 1 reproduce?
+A. The April 19 clinical summary retained with the referral.
+Q. What do the next three pages reproduce?
+A. My May 20 intake, June 17 progress entry and July 15 follow-up.
+Q. Were those entries made in connection with the respective visits?
+A. Yes.
+Q. Is the final page your identification of the selected file?
+A. Yes.
+
+<!-- PAGE 43 -->
+Q. Is Exhibit 4 an accurate reproduction of the selected clinical and therapy records?
+A. Yes.
+Q. Are you claiming to have independently interpreted original diagnostic images in preparing this exhibit?
+A. No.
+MR. SAYER: We offer Exhibit 4.
+MS. TERN: No objection on the agreed foundation. The source of the diagnosis and reported history should remain identified.
+THE COURT: Exhibit 4 is admitted on the agreement stated. The referral diagnosis is not the therapist's independent diagnosis, and the records do not determine legal responsibility.
+(Exhibit 4 received in evidence.)
+Q. What diagnosis was documented in the referral?
+A. Right distal radius fracture.
+Q. What history was supplied with that diagnosis?
+A. Wrist pain and impaired movement after a reported fall on April 18.
+Q. Did the referral identify the precise mechanism by which she fell?
+A. No.
+Q. At your initial therapy assessment, what did she report about her work?
+A. She reported difficulty handling inspection tools, carrying equipment and maintaining grip for extended tasks.
+Q. What did you observe in the course of the assessment?
+A. Guarded use of the right wrist and discomfort reported during some functional movements.
+Q. Did you observe her performing a full appraisal at a client's site?
+A. No. I saw her in the treatment setting.
+
+<!-- PAGE 44 -->
+Q. What did you intend the treatment to accomplish?
+A. A gradual improvement in functional use within the treating clinician's restrictions. We discussed appropriate home exercises and reassessment of symptoms.
+Q. Were her reported work activities relevant to the therapy goals?
+A. Yes. We wanted to understand the tasks for which she needed wrist function.
+Q. Did you assign an income loss figure to those tasks?
+A. No.
+Q. By June 17 what change was documented?
+A. She reported improved use of the hand in ordinary activities but continued difficulty with sustained grip and carrying a heavier tool case.
+Q. What did you observe during that visit?
+A. Improved willingness to use the hand in supervised tasks. There was still discomfort reported with some movements involving repeated wrist loading.
+Q. Did she tell you she had been changing some of her inspection appointments?
+A. Yes. That is a reported history.
+Q. Did you check her appointment contracts?
+A. No.
+Q. What did your July 15 entry record?
+A. Further reported improvement and improved observed functional performance, with some discomfort during prolonged or heavier tasks.
+Q. Did she report that some appraisal work had resumed?
+A. Yes.
+Q. Does that establish that she had recovered every aspect of wrist function by July 15?
+A. No. It describes the status at that visit.
+
+<!-- PAGE 45 -->
+Q. Did the therapy file identify a permanent impairment rating?
+A. No quantified permanent impairment rating appears in these entries.
+Q. Did you certify that she was unable to perform any work between April and July?
+A. No.
+Q. Can a person have difficulty with certain manual tasks while still being able to do other work?
+A. Yes.
+Q. Is the existence of a limitation the same thing as a calculation of the amount earned or lost?
+A. No.
+Q. Did you inspect the defendant's facility?
+A. No.
+Q. Are you offering an opinion about the facility's visitor-route arrangement?
+A. No.
+MR. SAYER: No further questions.
+CROSS-EXAMINATION BY MS. TERN
+Q. The initial diagnosis entry was dated April 19, not May 20?
+A. Yes.
+Q. You did not make that original diagnosis?
+A. Correct.
+Q. Did the referral specify that a cart had collided with Ms. Kestrel?
+A. It records the reported fall, not a specific mechanism.
+Q. Would your therapy observations establish whether she lost her balance while turning or was reacting to a cart?
+A. No.
+Q. Did you independently investigate the conditions on April 18?
+A. No.
+Q. The information about her occupation and tools came from her description?
+A. Yes.
+
+<!-- PAGE 46 -->
+Q. Did you determine the weight of every tool case she used?
+A. No.
+Q. Did you examine the demands of every appointment on the schedule?
+A. No.
+Q. The observations on May 20, June 17 and July 15 do not provide a daily account of her abilities in between, do they?
+A. No.
+Q. Did you review her invoices or expense records?
+A. No.
+Q. Did you decide whether an appointment that was changed was eventually completed and paid?
+A. No.
+Q. Does the selected treatment exhibit establish the full amount of her medical expenses?
+A. No. It is not a complete expense statement.
+Q. Did you tell her that all appraisal tasks were prohibited for the whole period?
+A. No.
+Q. Your records describe improvement over the visits?
+A. Yes.
+Q. And you have not assigned a quantified permanent impairment in those records?
+A. Correct.
+MS. TERN: No further questions.
+REDIRECT EXAMINATION BY MR. SAYER
+Q. Does improvement at one visit mean that every prior symptom was absent?
+A. No.
+Q. Did you personally observe guarded wrist use at intake and improvement in functional performance over the visits?
+A. Yes.
+Q. Are those observations independent of the patient's report of earnings?
+A. Yes.
+MR. SAYER: Thank you.
+THE COURT: The witness may step down.
+
+<!-- PAGE 47 -->
+MR. SAYER: With the Court's permission, plaintiff recalls Ms. Kestrel briefly to identify the business records.
+THE COURT: You may.
+(Nora E. Kestrel resumed the stand, previously sworn.)
+DIRECT EXAMINATION BY MR. SAYER
+Q. I am showing you Exhibit 5, the four-page appointment and correspondence extract. Do you recognize the records?
+A. Yes. I prepared the extract from my appointment records and correspondence.
+Q. Did you ordinarily keep those records to arrange appraisal work?
+A. Yes.
+Q. Did you retain the April 23 message concerning the need to change an appointment?
+A. Yes, it was correspondence with a client.
+Q. Is the first page a complete statement of your income?
+A. No. It is an extract of appointment status.
+Q. Does page 3 explain the scope and limitations of the records?
+A. Yes. I prepared that explanation to identify what the records do and do not show.
+Q. Are the selected appointment entries and correspondence accurately reproduced?
+A. Yes.
+MR. SAYER: We offer Exhibit 5 with the limitations on its scope.
+MS. TERN: No objection to admission for the agreed purpose of showing the schedule, correspondence and claimed interruption. We do not stipulate to causation, completeness or amount.
+THE COURT: Exhibit 5 is admitted on that basis. It is not a certified accounting or a stipulation as to the amount of damages.
+(Exhibit 5 received in evidence.)
+
+<!-- PAGE 48 -->
+Q. What happened to the April 18 appointment itself?
+A. It was interrupted when I fell.
+Q. What do the entries between April 22 and May 10 show?
+A. Planned work and changes in the schedule, including postponed, reassigned or incomplete appointments.
+Q. Does every one of those entries identify why the appointment was changed?
+A. No.
+Q. What prompted the April 23 message?
+A. My wrist injury and difficulty managing the usual tool case and inspection tasks on the original schedule.
+Q. What did the client respond?
+A. We could discuss moving the inspection, but another arrangement might be needed if an earlier report was required.
+Q. Is there a final fee recorded in that exchange?
+A. No.
+Q. Did you make efforts to retain work by rescheduling?
+A. Yes.
+Q. Was some appraisal work performed with adjusted arrangements during May and June?
+A. Yes.
+Q. Did the schedule reflect some resumption of work in July?
+A. Yes.
+Q. Is your explanation at page 3 intended to say every scheduled fee was lost?
+A. No.
+Q. What else would be needed to compute a net loss?
+A. The payments actually received, the expenses not incurred and the work that was eventually completed.
+MR. SAYER: No further questions.
+
+<!-- PAGE 49 -->
+CROSS-EXAMINATION BY MS. TERN
+Q. The schedule does not provide the final payment received on each entry?
+A. Correct.
+Q. You have not attached a complete income and expense ledger to Exhibit 5?
+A. No.
+Q. Does the April 23 client response say another appraiser was definitely hired?
+A. No. It describes a possibility.
+Q. You cannot conclude from that correspondence alone that you lost a particular amount?
+A. Correct.
+Q. The fee you would have charged for a visit is not necessarily your net income on that visit?
+A. Correct.
+Q. Does the schedule establish that all appointments you did not perform on their original date were lost permanently?
+A. No.
+Q. Do you have a final net earnings calculation based solely on these four pages?
+A. No.
+Q. The exhibit also does not include a complete medical expense statement?
+A. Correct.
+MS. TERN: No further questions.
+REDIRECT EXAMINATION BY MR. SAYER
+Q. Even though the exhibit does not give a final net loss figure, did you actually experience difficulty performing manual inspection work during recovery?
+A. Yes.
+Q. Did you try to resume the work as you were able?
+A. Yes.
+MR. SAYER: No further questions.
+THE COURT: Thank you. The witness may resume her seat at counsel table.
+
+<!-- PAGE 50 -->
+THE COURT: Counsel, what is the status of plaintiff's presentation?
+MR. SAYER: Subject to the possibility of appropriate rebuttal after defendant's presentation, plaintiff rests.
+THE COURT: Ms. Tern, are you prepared to begin your presentation tomorrow morning?
+MS. TERN: Yes. We will begin with Mr. Vale and then call Mr. Arlen. We anticipate completing our evidence tomorrow.
+THE COURT: Any exhibits that require attention before we adjourn?
+MS. TERN: None of the admitted exhibits requires a new ruling now. The issue reserved under the motion in limine remains as previously stated.
+MR. SAYER: Correct.
+THE COURT: Members of the jury, you have heard plaintiff's presentation. That does not mean that either party has established any disputed proposition. Defendant will present its evidence. Do not form or express an opinion before all evidence and the instructions have been received. Please follow the same restrictions on discussions and outside information.
+(The jury was excused for the day.)
+THE COURT: The record should reflect that Exhibits 1 through 5 have been admitted, with the source and scope limitations stated when they were received. No discovery transcript has been admitted in its entirety. The separately identified exhibit remains subject to the initial restriction. Counsel will advise the Court before any reference to that exhibit in the jury's presence.
+MR. SAYER: Understood.
+MS. TERN: Understood.
+THE COURT: We are in recess until tomorrow.
+(The proceedings of July 21, 2026 concluded.)
+
+<!-- PAGE 51 -->
+July 22, 2026 — Day Three
+(Proceedings resumed outside the jury's presence.)
+THE COURT: Good morning. Ms. Tern, you indicated Mr. Vale will be first.
+MS. TERN: Yes, Your Honor. We will examine him about the operating procedures and layout in effect on April 18. We have advised him of the continuing restriction.
+MR. SAYER: We will cross-examine about the relationship of the existing layout and cart staging to possible precautions. If the testimony creates an issue requiring a further offer, we will request a conference rather than mention the restricted material.
+THE COURT: That is the proper procedure. Bring in the jury.
+(The jury entered.)
+MS. TERN: Defendant calls Marek D. Vale.
+(The witness was sworn.)
+DIRECT EXAMINATION BY MS. TERN
+Q. State your name and the position you held at the Seattle facility in April 2024.
+A. Marek D. Vale. I was the operations manager.
+Q. What did that involve?
+A. Coordinating receiving work, supervising the operating procedures and arranging for visitors who needed to inspect equipment.
+Q. Did you work at the receiving desk continuously?
+A. No. Ms. Ives was the attendant.
+Q. Was maintenance under the supervision of Mr. Arlen?
+A. Yes.
+Q. Did Operations have responsibility for the visitor route?
+A. Yes.
+
+<!-- PAGE 52 -->
+Q. Turn to Exhibit 1, page 1. Did you prepare that routing bulletin?
+A. Yes. It was effective February 1, 2024.
+Q. Why did you have a designated route?
+A. We had visitors coming to inspect equipment while receiving work continued. We needed a way to direct them from the desk to the inspection area.
+Q. How were visitors to begin that process?
+A. Check in at the desk and wait for the assigned person to meet them.
+Q. What marked the visitor boundary?
+A. A painted floor strip and movable cones.
+Q. Were those meant to be used without any instructions from employees?
+A. No. They were visual markings used together with employee directions.
+Q. What did the bulletin direct receiving personnel to do when a cart movement required crossing the pedestrian route?
+A. Coordinate with the desk and allow pedestrians to clear the crossing.
+Q. Could an attendant direct a visitor to wait at another location when the receiving work required it?
+A. Yes.
+Q. Did the procedure authorize a visitor to proceed independently into an active unloading lane?
+A. No.
+Q. Were the cones intended as a rigid obstruction that could stop a moving load?
+A. No. They were indicators of the boundary.
+Q. Was their ability to be moved part of their usefulness?
+A. Yes, we could adjust the waiting location as necessary.
+
+<!-- PAGE 53 -->
+Q. Please identify the routing description at page 2.
+A. It describes the relation of the receiving desk, the waiting route, the bay, the staging area and the inspection area.
+Q. Could you describe how the receiving work used that area?
+A. Incoming equipment was moved through the doorway, staged where space was available and moved toward the inspection area. The staging changed depending on the work.
+Q. Did the visitor route meet the cart path?
+A. At the transition, yes.
+Q. Why were the coordination instructions included?
+A. Because of the interaction of visitors and receiving work.
+Q. Could the width available to pass through the receiving area vary?
+A. Yes, depending on how carts were staged.
+Q. Does the description state exact passage widths?
+A. No.
+Q. Was it intended to be a surveyed engineering drawing?
+A. No.
+Q. Before April 18 did you have a measured engineering study of every possible boundary design?
+A. Not one I can identify in the retained records.
+Q. What informed the operating procedure?
+A. Our knowledge of the facility, the need for access to receiving and the way staff coordinated with visitors.
+Q. Did you consider those procedures sufficient if followed?
+A. Yes, that was my judgment as Operations manager.
+Q. Were you guaranteeing that no injury could ever occur?
+A. No.
+
+<!-- PAGE 54 -->
+Q. Were you at the transition at the instant Ms. Kestrel fell?
+A. No.
+Q. When did you learn about it?
+A. When the receiving desk notified me.
+Q. What action did you take?
+A. I directed that work near the waiting location be paused while assistance was provided.
+Q. Did you open an incident record?
+A. Yes.
+Q. What does Exhibit 3, page 1, give as the approximate occurrence time?
+A. Approximately 09:24.
+Q. Is that a time you measured while watching the incident?
+A. No.
+Q. What location was reported?
+A. Near the pedestrian route and receiving bay transition.
+Q. What injury was reported?
+A. Her right wrist.
+Q. Did the incident record determine a cause?
+A. No. It remained undetermined.
+Q. Did you review the camera coverage with records support?
+A. Yes.
+Q. What was the limitation?
+A. The contact point was not captured.
+Q. Did you obtain a reliable reconstruction of the cart's distance from the visitor?
+A. No.
+Q. Can you tell the jury whether a cart definitely contacted her?
+A. No.
+Q. Can you tell the jury that a particular employee's action definitely caused the fall?
+A. No.
+
+<!-- PAGE 55 -->
+Q. Did your review include Mr. Arlen's report of the inspection?
+A. Yes.
+Q. What did the morning maintenance entry record about the floor strip?
+A. It was scuffed but visible.
+Q. Did it report loose floor material?
+A. No.
+Q. Was that your own observation on the morning inspection?
+A. No. That was Mr. Arlen's entry.
+Q. Was the incident response entry a determination that every employee complied with the procedure?
+A. No.
+Q. Did the company make a cause determination that Ms. Kestrel ignored the waiting instructions?
+A. No, not in that record.
+Q. Can you describe the effect a barrier occupying cart staging space would have on receiving access?
+A. If it occupied space needed for the carts, it would interfere with staging or access unless the work arrangement accommodated it.
+Q. Was the need to maintain receiving access part of your decision about the original procedure?
+A. Yes.
+Q. Would a movable marker, in your experience, be easier to adjust when a cart needed to pass than a line occupying that same space?
+A. It could be, depending on the arrangement. A line may need to be opened or the space cleared.
+Q. Were employees authorized to coordinate movements so visitors could clear the crossing?
+A. Yes.
+MS. TERN: No further questions.
+THE COURT: Cross-examination.
+
+<!-- PAGE 56 -->
+CROSS-EXAMINATION BY MR. SAYER
+Q. You knew before April 18 that visitors and receiving traffic could meet at the transition?
+A. Yes.
+Q. That was not a condition that first arose when Ms. Kestrel fell?
+A. No. The bulletin addressed that situation.
+Q. One purpose of the coordination instructions was to keep pedestrians out of the path of moving equipment?
+A. Yes.
+Q. Did the painted strip physically prevent a cart from entering the visitor waiting space?
+A. No.
+Q. Did the cones physically prevent a visitor from stepping into receiving space?
+A. No.
+Q. Were you aware before April 18 that an attendant had other duties besides watching visitors?
+A. Yes.
+Q. Was someone assigned to watch each visitor's feet continuously?
+A. No. The attendant coordinated receiving and visitor access.
+Q. Could the desk ask a visitor to wait away from the transition if the receiving operation required it?
+A. Yes.
+Q. Can you identify a retained record of each cart crossing in the waiting period on April 18?
+A. No.
+Q. Can you establish that each movement was coordinated with the desk?
+A. Not from my own observations.
+Q. Did you observe this visitor intentionally entering an active unloading lane?
+A. No.
+Q. So your opinion of the original procedure is not based on seeing her disregard a specific direction?
+A. Correct.
+
+<!-- PAGE 57 -->
+Q. Before April 18 were you familiar with movable stanchions used to direct pedestrian traffic?
+A. Yes.
+Q. Were such units capable of standing on the existing floor without wall construction?
+A. Physically, yes.
+Q. Could a connection between movable units be opened or the units repositioned depending on their design?
+A. Yes.
+Q. Did simply placing a movable unit on the floor require changing the doorway?
+A. No.
+Q. What was the difficulty you identified on direct examination?
+A. The space required for carts and receiving access.
+Q. Did you have measured turning radii of the carts and the width needed for a proposed boundary?
+A. Not measured figures I can identify in those records.
+Q. Could a linked waiting boundary be used while retaining access for receiving in the layout that existed in April 2024?
+MS. TERN: Objection, ambiguous as to layout.
+THE COURT: The witness may explain what he understands the conditions to be.
+A. With the cart staging we had then, a linked boundary would not work while keeping the receiving passage available.
+Q. Was the obstacle structural?
+A. No. The obstacle was how we used the receiving space.
+Q. Did Operations have discretion to change cart staging within the facility?
+A. Yes, within the space available.
+Q. Did you conduct a measured test before the incident of a linked boundary with alternative staging?
+A. No measured test that I can identify.
+
+<!-- PAGE 58 -->
+Q. Would the task of changing cart staging require consideration of the receiving work?
+A. Yes. We could not simply remove the carts without considering the loads.
+Q. Do you have an exact comparison of the capacity of the existing staging area and another arrangement under the conditions of April 18?
+A. No.
+Q. Did the bulletin require you to conduct a test of an alternative before adopting the original route?
+A. No such requirement is stated in that bulletin.
+Q. Did you have authority to consider a change in the location where carts waited?
+A. Operations did have that authority within the space and needs of the work.
+Q. Have you identified a contemporaneous assessment of a particular alternative staging plan?
+A. No retained assessment that I can identify.
+Q. Is your testimony that a movable unit could not physically stand within the building?
+A. No.
+Q. Your view that a linked boundary would not work depends on the cart staging and use of the receiving space?
+A. Yes.
+Q. Did you prepare a formal assessment of all alternative arrangements before the incident?
+A. Not one that I can identify.
+MR. SAYER: Your Honor, I request a conference outside the jury's presence after this examination.
+THE COURT: We will address that request without the jury. Any further questions that can be asked without reference to the reserved matter?
+MR. SAYER: No further questions on this cross at present.
+
+<!-- PAGE 59 -->
+REDIRECT EXAMINATION BY MS. TERN
+Q. Mr. Vale, you have explained that movable units can stand on the existing floor. Is your concern about the staging space different from the physical possibility of placement?
+A. Yes.
+Q. Did you need to consider whether space would remain available for receiving operations?
+A. Yes.
+Q. Did the original procedure depend exclusively on the existence of a painted strip?
+A. No. It also depended on employees giving directions and coordinating movement.
+Q. Does the lack of a measured study mean that there were no operating procedures?
+A. No.
+Q. Are you claiming that the record establishes precisely where the visitor's feet were at the time she fell?
+A. No.
+Q. Did the incident record establish the positions of all carts at that moment?
+A. No.
+MS. TERN: No further questions.
+THE COURT: Further cross-examination?
+MR. SAYER: One question.
+Q. You have not identified a measured preincident test of a linked boundary operated with changed staging, correct?
+A. Correct.
+MR. SAYER: No further questions in front of the jury.
+THE COURT: Mr. Vale, remain available outside the courtroom. Members of the jury, we will recess. Do not discuss the evidence.
+(The jury was excused. The witness remained available for further proceedings.)
+
+<!-- PAGE 60 -->
+(Outside the jury's presence.)
+REPORTER'S CROSS-REFERENCE: The separate six-page Offer of Proof and Evidentiary Conference transcript of July 22, 2026 records the proceedings at this juncture. It is preserved as a distinct original in the record, not reproduced here as testimony before the jury. The cross-examination quoted in that separate transcript appears on logical page 57 of this volume. The written order resolving the offer is retained separately.
+(Conference held outside the jury's presence; see Offer of Proof Tr. 1–6. Proffer Exhibit 6 was marked for identification, retained and excluded by definitive ruling. No part was admitted as trial evidence. The additional foundation examination was conducted outside the jury's presence.)
+(Proceedings resumed with jury present.)
+THE COURT: Thank you for your patience. We will proceed with the evidence. As I advised you previously, do not draw any inference from a conference held outside your presence.
+MS. TERN: Defendant calls Felix J. Arlen.
+(The witness was sworn.)
+DIRECT EXAMINATION BY MS. TERN
+Q. Please state your name and position in April 2024.
+A. Felix J. Arlen. I supervised maintenance at the Seattle facility.
+Q. Did your responsibilities include checking the walking route near the receiving desk?
+A. Yes, routine checks of the marked route and floor.
+Q. Did you make an entry on the morning of April 18?
+A. Yes.
+Q. We will turn to that entry in Exhibit 2.

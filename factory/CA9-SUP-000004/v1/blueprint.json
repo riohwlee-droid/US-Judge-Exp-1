@@ -2351,16 +2351,18 @@
     "planned_original_pages": 259,
     "planned_excerpt_pages": 171,
     "planned_index_pages": 6,
-    "note": "Authored 30 contiguous logical pages of incomplete trial transcript (6721 whitespace-delimited words including page markers): day-one selection of eight jurors, openings, stipulations, custodian testimony and admission of Exhibits 1–3, plaintiff testimony, beginning of receiving attendant direct and overnight recess. Draft stored separately; not certified or counted as complete. Twenty-one completed originals / 108 pages unchanged; trial draft continuation required.",
+    "note": "Authored trial draft pages 31–60 (6482 words), completed day two including Ives, Dace, Wren and recalled plaintiff, recorded admission of Exhibits 4–5 and plaintiff resting; day three Vale testimony, exact two jury-present answers from PROFFER page 2 at trial draft page 57, separate conference cross-reference and opening of Arlen testimony. Exhibit 6 excluded, not jury evidence. Incomplete draft 60/100 pages; 21 completed originals/108 pages unchanged.",
     "trial_draft": {
       "path": "factory/CA9-SUP-000004/v1/TRIAL-draft.md",
-      "pages_authored": 30,
+      "pages_authored": 60,
       "planned_pages": 100,
       "complete": false,
-      "words": 6721,
+      "words": 13303,
       "day_one_complete": true,
-      "next_page": 31,
-      "next_scene": "July 21, 2026, resume June A. Ives direct examination; independent witness, medical and work loss evidence; July 22 manager exchange must match PROFFER page 2 verbatim; final charge and verdict July 23."
+      "next_page": 61,
+      "next_scene": "July 22, 2026, resume Felix J. Arlen direct examination on morning maintenance log and response; complete defense evidence and July 23 charge, closings, verdict, certification. Match INSTR and VER; only five exhibits admitted.",
+      "day_two_complete": true,
+      "proffer_exchange_page": 57
     }
   }
 }
