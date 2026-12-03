@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "request_id": "REQ-20270128-CA9-PANEL-WAITING-ROOM",
+  "base_checkpoint": "S0017-ca9-jan28-preargument",
+  "base_revision": 118,
+  "checkpoint": "S0018-ca9-jan28-panel-waiting-room",
+  "events": [
+    {
+      "id": "EV-20270128-CA9-PANEL-WAITING-ROOM",
+      "type": "scene.set",
+      "payload": {
+        "scene": "panel_waiting_room_sf_2027_01_28"
+      }
+    }
+  ]
+}
