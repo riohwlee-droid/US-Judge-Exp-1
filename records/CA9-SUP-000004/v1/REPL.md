@@ -15,6 +15,10 @@ The opposition acknowledges that the completion entry documents an altered stagi
 Defendant does not seek a prospective ruling immunizing a witness against genuine impeachment. If the witness makes an assertion that is inconsistent with an identified portion, plaintiff may request a hearing. But allowing evidence to rebut an anticipated general claim of reasonableness would turn the impeachment rationale into a means of proving negligence by subsequent conduct. Rule 407 does not require that result.
 The Court should also weigh Rule 403 independently. The contemplated redaction retains the very feature that creates the prejudicial inference: the subsequent installation. Defendant would need to explain the operational differences, and the jurors could be drawn into assessing the later operation rather than the earlier duty. An instruction under Rule 105 can confine a proper use but does not establish that such a use exists or that its value justifies the risk of confusion. Plaintiff may explore the former procedures and test the limits of Vale's opinion without mentioning what the company later did.
 
+[[AUTH:R407:P1]]
+[[AUTH:R403:P1]]
+[[AUTH:R105:P1]]
+
 <!-- PAGE 3 -->
 II. REQUEST FOR RULING
 Defendant requests that the Court grant the motion as to evidence and argument concerning the later authorization, installation and handover unless and until the Court determines outside the jury's presence that a particular use is admissible. The restriction should apply to the fact of the change as well as the documents themselves. Plaintiff remains free to use appropriate preincident evidence and ask properly grounded hypothetical questions about layout and staffing.
@@ -24,3 +28,5 @@ Respectfully submitted July 6, 2026.
 Counsel for defendant (fictional)
 Certificate of service: I certify electronic service of this reply on Alden R. Sayer, counsel for plaintiff, on July 6, 2026.
 /s/ Lydia M. Tern
+
+[[AUTH:R403:P1]]

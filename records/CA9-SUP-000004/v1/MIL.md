@@ -9,6 +9,9 @@ Defendant Bracken Quay Equipment, Inc., through Lydia M. Tern, moves under Feder
 Defendant requests an order directing counsel and witnesses not to refer to the later work in voir dire, opening statements, examination, or closing argument in the jury's presence without prior authorization. Defendant does not seek destruction or removal of the material from the court record. If plaintiff identifies a genuinely distinct purpose at trial, the Court can take up the proposed use outside the jury's presence.
 The distinction is material: plaintiff may attempt to prove that precautions taken on April 18 were inadequate, but may not prove inadequacy merely by showing what the company did later. This motion does not ask the Court to decide that the earlier arrangement was reasonable or to resolve the mechanism of the fall.
 
+[[AUTH:R407:P1]]
+[[AUTH:R403:P1]]
+
 <!-- PAGE 2 -->
 I. RECORD RELEVANT TO THE MOTION
 The pretrial order identifies a painted floor strip and movable cones as the original boundary. PTO at 2–3. Plaintiff was a business invitee and the parties agree that she fell near the receiving bay transition; the specific mechanism is disputed. Id. at 2. Those facts leave breach and causation for the jury.
@@ -22,11 +25,16 @@ Rule 407 precludes evidence of subsequent remedial measures to prove negligence 
 Here the proposed work is a precaution that, on plaintiff's theory, would make the alleged harm less likely. It occurred after the fall and was undertaken by defendant. The obvious inference from the proposed exhibit is that the earlier boundary should have been different. That is precisely the inference the rule excludes. The company does not contend that the exhibit is barred simply because it was created later; it is the evidence of the change itself and its proposed use to show fault that call for exclusion.
 Physical feasibility is not disputed. Defendant will not contend that the existing building could not accommodate movable units or that the floor or doorway had to be rebuilt to place them. Operational consequences of a proposed arrangement remain relevant to the reasonableness of precautions at the relevant time. But the fact that a different arrangement was later implemented does not demonstrate that the original operating arrangement could remain unchanged. The jury may evaluate the prior conditions and possible changes using evidence of those conditions without learning of the remedial act.
 
+[[AUTH:R407:P1]]
+
 <!-- PAGE 4 -->
 III. IMPEACHMENT AND RULE 403
 Vale's deposition distinguishes physical placement from operation under the former staging arrangement. Compare Vale Dep. 8–9 with id. at 10–11. The completion record is consistent with that distinction: staging was changed. It therefore does not contradict the proposition that the linked units could not be used with the old staging retained. A general assertion that the previous precautions were reasonable should not by itself open the door to evidence of later remedial conduct. Otherwise almost any denial of negligence could be recast as impeachment.
 If a witness makes a specific assertion at trial that the records actually contradict, defendant agrees the Court may consider a particularized offer. The Court should first identify the statement, the exact offered portion, and whether a nonremedial source can supply the same contradiction. No such trial assertion has yet occurred.
 Even assuming a permissible purpose under Rule 407, Rule 403 independently calls for evaluating probative value against unfair prejudice, confusion and misleading the jury. The exhibit's incremental value is limited by the conceded physical capability and altered operating conditions. Explaining the comparison could consume time on a separate set of receiving demands for which there is no measured record. The principal danger is that jurors treat the company's subsequent conduct as a practical admission of earlier fault despite an instruction. Redaction cannot remove that inference if the very fact of later installation is placed before them.
+
+[[AUTH:R403:P1]]
+[[AUTH:R407:P1]]
 
 <!-- PAGE 5 -->
 IV. PROPOSED PROCEDURE AND RELIEF
@@ -38,3 +46,6 @@ Respectfully submitted June 22, 2026.
 Counsel for defendant (fictional)
 Certificate of service: I certify that this motion was served electronically on Alden R. Sayer, counsel for plaintiff, on June 22, 2026.
 /s/ Lydia M. Tern
+
+[[AUTH:R403:P1]]
+[[AUTH:R105:P1]]

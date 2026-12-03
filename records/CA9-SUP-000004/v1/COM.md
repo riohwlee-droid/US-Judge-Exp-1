@@ -22,6 +22,8 @@ JURISDICTION AND VENUE
 7. Defendant maintained a receiving desk and a marked path for visitors adjacent to equipment receiving operations. Plaintiff alleges defendant controlled that area, the routing of visitors, and the procedures used to move carts through the bay. Plaintiff does not seek to impose a duty on any absent carrier or other person.
 8. At the time of filing, plaintiff remained domiciled in Oregon. Defendant's incorporation and principal office are alleged on information available to plaintiff; defendant may confirm the corporate particulars in its responsive pleading.
 
+[[AUTH:J1332:P1]]
+
 <!-- PAGE 3 -->
 FACTUAL ALLEGATIONS
 

@@ -2187,6 +2187,10 @@ The opposition acknowledges that the completion entry documents an altered stagi
 Defendant does not seek a prospective ruling immunizing a witness against genuine impeachment. If the witness makes an assertion that is inconsistent with an identified portion, plaintiff may request a hearing. But allowing evidence to rebut an anticipated general claim of reasonableness would turn the impeachment rationale into a means of proving negligence by subsequent conduct. Rule 407 does not require that result.
 The Court should also weigh Rule 403 independently. The contemplated redaction retains the very feature that creates the prejudicial inference: the subsequent installation. Defendant would need to explain the operational differences, and the jurors could be drawn into assessing the later operation rather than the earlier duty. An instruction under Rule 105 can confine a proper use but does not establish that such a use exists or that its value justifies the risk of confusion. Plaintiff may explore the former procedures and test the limits of Vale's opinion without mentioning what the company later did.
 
+[[AUTH:R407:P1]]
+[[AUTH:R403:P1]]
+[[AUTH:R105:P1]]
+
 <!-- PAGE 140 -->
 II. REQUEST FOR RULING
 Defendant requests that the Court grant the motion as to evidence and argument concerning the later authorization, installation and handover unless and until the Court determines outside the jury's presence that a particular use is admissible. The restriction should apply to the fact of the change as well as the documents themselves. Plaintiff remains free to use appropriate preincident evidence and ask properly grounded hypothetical questions about layout and staffing.
@@ -2196,6 +2200,8 @@ Respectfully submitted July 6, 2026.
 Counsel for defendant (fictional)
 Certificate of service: I certify electronic service of this reply on Alden R. Sayer, counsel for plaintiff, on July 6, 2026.
 /s/ Lydia M. Tern
+
+[[AUTH:R403:P1]]
 
 <!-- PAGE 141 -->
 UNITED STATES DISTRICT COURT
@@ -2207,6 +2213,8 @@ June 29, 2026
 Plaintiff Nora E. Kestrel opposes an unconditional exclusion of the installation evidence. Plaintiff agrees that Rule 407 bars use of subsequent precautions as proof that defendant was negligent. Plaintiff requests a narrower order reserving the possibility of a specific offer outside the jury's presence if defendant contests practical feasibility or presents testimony materially inconsistent with the offered record. Plaintiff will not refer to the later work before obtaining permission.
 The distinction between physical placement and operational feasibility is central. A concession that an object can be put on a floor does not necessarily resolve whether a connected visitor boundary can function while receiving operations continue. Defendant has asserted limitations arising from the staging of carts. Plaintiff seeks to test those limitations if they become part of the defense at trial, not to invite a hindsight inference that the company must have been at fault because it later changed its procedure.
 Plaintiff does not seek a finding of negligence or causation on this motion. The parties' stipulations and disputes remain as set forth in the Final Pretrial Order.
+
+[[AUTH:R407:P1]]
 
 <!-- PAGE 142 -->
 I. THE PARTICULAR FEASIBILITY DISPUTE
@@ -2220,11 +2228,16 @@ Federal Rule of Evidence 407 distinguishes proof of negligence from proof of dis
 If defendant's trial evidence is confined to a concession that the proposed arrangement, including an adjustment of staging, could have operated and the defense disputes only whether reasonable care required it, the feasibility rationale may no longer apply. Conversely, if the defense asserts that practical separation was unavailable under the relevant facility conditions, plaintiff should be allowed to show the Court the specific evidence bearing on that assertion.
 Plaintiff also reserves a distinct impeachment offer if testimony actually goes beyond the deposition's qualified statements. Plaintiff does not contend that a witness's mere denial of negligence is impeachable by the subsequent measure. The precise testimony and the proposed contradiction must be evaluated together. At this stage no one knows the exact language the witness will use before the jury.
 
+[[AUTH:R407:P1]]
+
 <!-- PAGE 144 -->
 III. PROPOSED REDACTION AND LIMITING INSTRUCTION
 Plaintiff proposes, subject to the trial testimony, the completion entry on Proffer Exhibit 6 at 2 and only necessary contextual portions of the authorization and handover at 1 and 3. Plaintiff would omit references to the injury and unrelated identifying or administrative detail, but retain the fact of the staging adjustment, the unchanged physical structure, and the absence of a quantified comparison. Redaction should not imply that the earlier and later operating conditions were identical. The complete copy should be retained separately for review.
 Under Rule 105, plaintiff proposes the following instruction if evidence is admitted: "You may consider this evidence only in evaluating whether the particular precaution discussed was feasible, or, if I identify a particular statement, in evaluating that statement. You must not treat a later change as evidence that defendant was negligent before the change or that the change would have prevented plaintiff's injury." The Court may narrow the instruction to the purpose actually allowed.
 Rule 403 requires more than the existence of some prejudice. If practical feasibility is disputed, the probative value of actual operation of the arrangement may be substantial. The Court can restrict questioning to what the documents actually show and allow defendant to establish the staging change, absence of comparative measurements and other differences. Plaintiff will not invite a separate inquiry into whether later operations were ideal. If the permitted purpose can adequately be established with less prejudicial proof, plaintiff will address that alternative at the conference.
+
+[[AUTH:R105:P1]]
+[[AUTH:R403:P1]]
 
 <!-- PAGE 145 -->
 IV. REQUESTED ORDER
@@ -2237,6 +2250,8 @@ Counsel for plaintiff (fictional)
 Certificate of service: I certify electronic service of this opposition on Lydia M. Tern, counsel for defendant, on June 29, 2026.
 /s/ Alden R. Sayer
 
+[[AUTH:R103:P1]]
+
 <!-- PAGE 146 -->
 UNITED STATES DISTRICT COURT
 WESTERN DISTRICT OF WASHINGTON AT SEATTLE
@@ -2247,6 +2262,9 @@ June 22, 2026
 Defendant Bracken Quay Equipment, Inc., through Lydia M. Tern, moves under Federal Rules of Evidence 407 and 403 to exclude testimony, records, and argument concerning the postincident installation of linked movable stanchions. The motion concerns Proffer Exhibit 6 identified in the Final Pretrial Order, not the preincident routing records, the condition of the strip, the directions given at check-in, or the conduct of receiving personnel on April 18, 2024.
 Defendant requests an order directing counsel and witnesses not to refer to the later work in voir dire, opening statements, examination, or closing argument in the jury's presence without prior authorization. Defendant does not seek destruction or removal of the material from the court record. If plaintiff identifies a genuinely distinct purpose at trial, the Court can take up the proposed use outside the jury's presence.
 The distinction is material: plaintiff may attempt to prove that precautions taken on April 18 were inadequate, but may not prove inadequacy merely by showing what the company did later. This motion does not ask the Court to decide that the earlier arrangement was reasonable or to resolve the mechanism of the fall.
+
+[[AUTH:R407:P1]]
+[[AUTH:R403:P1]]
 
 <!-- PAGE 147 -->
 I. RECORD RELEVANT TO THE MOTION
@@ -2261,11 +2279,16 @@ Rule 407 precludes evidence of subsequent remedial measures to prove negligence 
 Here the proposed work is a precaution that, on plaintiff's theory, would make the alleged harm less likely. It occurred after the fall and was undertaken by defendant. The obvious inference from the proposed exhibit is that the earlier boundary should have been different. That is precisely the inference the rule excludes. The company does not contend that the exhibit is barred simply because it was created later; it is the evidence of the change itself and its proposed use to show fault that call for exclusion.
 Physical feasibility is not disputed. Defendant will not contend that the existing building could not accommodate movable units or that the floor or doorway had to be rebuilt to place them. Operational consequences of a proposed arrangement remain relevant to the reasonableness of precautions at the relevant time. But the fact that a different arrangement was later implemented does not demonstrate that the original operating arrangement could remain unchanged. The jury may evaluate the prior conditions and possible changes using evidence of those conditions without learning of the remedial act.
 
+[[AUTH:R407:P1]]
+
 <!-- PAGE 149 -->
 III. IMPEACHMENT AND RULE 403
 Vale's deposition distinguishes physical placement from operation under the former staging arrangement. Compare Vale Dep. 8–9 with id. at 10–11. The completion record is consistent with that distinction: staging was changed. It therefore does not contradict the proposition that the linked units could not be used with the old staging retained. A general assertion that the previous precautions were reasonable should not by itself open the door to evidence of later remedial conduct. Otherwise almost any denial of negligence could be recast as impeachment.
 If a witness makes a specific assertion at trial that the records actually contradict, defendant agrees the Court may consider a particularized offer. The Court should first identify the statement, the exact offered portion, and whether a nonremedial source can supply the same contradiction. No such trial assertion has yet occurred.
 Even assuming a permissible purpose under Rule 407, Rule 403 independently calls for evaluating probative value against unfair prejudice, confusion and misleading the jury. The exhibit's incremental value is limited by the conceded physical capability and altered operating conditions. Explaining the comparison could consume time on a separate set of receiving demands for which there is no measured record. The principal danger is that jurors treat the company's subsequent conduct as a practical admission of earlier fault despite an instruction. Redaction cannot remove that inference if the very fact of later installation is placed before them.
+
+[[AUTH:R403:P1]]
+[[AUTH:R407:P1]]
 
 <!-- PAGE 150 -->
 IV. PROPOSED PROCEDURE AND RELIEF
@@ -2277,6 +2300,9 @@ Respectfully submitted June 22, 2026.
 Counsel for defendant (fictional)
 Certificate of service: I certify that this motion was served electronically on Alden R. Sayer, counsel for plaintiff, on June 22, 2026.
 /s/ Lydia M. Tern
+
+[[AUTH:R403:P1]]
+[[AUTH:R105:P1]]
 
 <!-- PAGE 151 -->
 UNITED STATES DISTRICT COURT
@@ -2347,6 +2373,8 @@ CERTIFICATE OF SERVICE
 I certify that on August 12, 2026, I filed this notice with the district clerk through the simulated electronic filing system, which provided notice to Lydia M. Tern, counsel of record for defendant.
 /s/ Alden R. Sayer
 District clerk filing notation: Received and filed August 12, 2026. Notice to be transmitted to the appellate clerk pursuant to applicable procedure. No appellate docket number is assigned by this notice.
+
+[[AUTH:A3:P1]]
 
 <!-- PAGE 157 -->
 UNITED STATES DISTRICT COURT

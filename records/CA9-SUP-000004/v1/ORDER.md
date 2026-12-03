@@ -17,11 +17,18 @@ The later installation is the type of precaution plaintiff contends would have r
 Vale acknowledged in his testimony that movable units could be placed on the existing floor and that the operational difficulty depended upon cart staging. He said that a linked boundary would not work while maintaining receiving access with the former staging in place. See Offer of Proof Tr. 2. Defendant confirms the physical capability and the authority of Operations to consider changes. Id. at 5. It does not claim structural impossibility. The Court treats those concessions as sufficient to remove the disputed feasibility basis for this particular offer insofar as it concerns the ability to place a linked boundary within the existing physical facility. Whether such a precaution should have been implemented under the earlier operating conditions is a different question. The completion record documents altered staging rather than operation with the former staging unchanged.
 The Court recognizes plaintiff's broader characterization of feasibility as practical operation under a modified arrangement. To the extent that issue remains in controversy notwithstanding the concessions, the Court assumes for the alternative analysis below that the proposed evidence has a permissible limited purpose under Rule 407.
 
+[[AUTH:R407:P1]]
+[[AUTH:R402:P1]]
+[[AUTH:R403:P1]]
+
 <!-- PAGE 3 -->
 II. IMPEACHMENT AND INDEPENDENT RULE 403 ANALYSIS
 The identified testimony was qualified by the cart staging then used. The later completion entry states that staging was altered. It does not directly contradict the qualified statement. Plaintiff contends that the jury may draw a broader implication from Vale's testimony. On the record presented, the Court does not find the proposed evidence sufficiently directed to a specific inconsistency, rather than to the general merits of defendant's position. A disagreement with a witness's assessment of earlier precautions does not by itself justify introducing the fact of a subsequent measure for impeachment.
 Even assuming that the evidence could be used for one or both limited purposes under Rule 407, the Court excludes the offered passages under Rule 403. Their probative value is not zero: the completed arrangement used the existing floor and doorway, and receiving continued with revised staging and coordination. That is some evidence beyond a purely hypothetical discussion. But the proffer lacks a comparison of the relevant receiving demands, staffing or throughput and does not reproduce the prior operating conditions. The physical possibility of placement is conceded; the jury can hear about the prior route, staging, authority to change it, and the limitations of Vale's knowledge without learning of the later installation.
 Against the incremental value of the offered passages, the Court weighs the danger that the jury will use the later installation as an admission of earlier fault, and the risk of confusing the practical requirements of the earlier operation with those of the changed arrangement. A fair comparison would require explanation of conditions the work record does not measure. The Court finds that the dangers of unfair prejudice and confusion substantially outweigh the incremental probative value for the limited purposes asserted. This is an independent basis for exclusion.
+
+[[AUTH:R403:P1]]
+[[AUTH:R407:P1]]
 
 <!-- PAGE 4 -->
 III. SCOPE, LIMITING INSTRUCTION AND RECORD PRESERVATION
@@ -32,3 +39,6 @@ No finding concerning breach, causation, comparative negligence or damages is ma
 IT IS SO ORDERED.
 Dated July 22, 2026.
 /s/ Iris M. Cavanagh, United States District Judge (fictional)
+
+[[AUTH:R105:P1]]
+[[AUTH:R103:P1]]

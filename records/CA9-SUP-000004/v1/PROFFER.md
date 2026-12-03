@@ -14,6 +14,9 @@ MS. TERN: We maintain the objection under Rules 407 and 403. We agree the confer
 THE COURT: Mark the complete four-page submission for identification as Proffer Exhibit 6. It is not admitted by that marking.
 THE DEPUTY: Marked as directed. The complete copy is retained separately from exhibits for the jury.
 
+[[AUTH:R407:P1]]
+[[AUTH:R403:P1]]
+
 <!-- PAGE 2 -->
 MR. SAYER: On cross-examination this morning I asked Mr. Vale whether a linked waiting boundary could be used while retaining access for receiving in the layout that existed in April 2024. His answer was: "With the cart staging we had then, a linked boundary would not work while keeping the receiving passage available." I then asked whether the obstacle was structural. His answer was: "No. The obstacle was how we used the receiving space." He agreed that Operations could change staging, but did not identify a measured preincident test of an alternative arrangement.
 THE COURT: And he agreed that the units themselves could stand on that floor?
@@ -63,6 +66,9 @@ MS. TERN: The answer about the former layout was expressly conditional. The reco
 THE COURT: What else can the jury consider on that issue?
 MR. SAYER: The original route, the receiving procedures, the authority to alter staging, and the absence of a preincident measured test. Those are useful but do not show that an arrangement was actually implemented.
 MS. TERN: We have not objected under Rule 407 to those preincident subjects. We do object to bringing the fact of later implementation before the jury.
+
+[[AUTH:R403:P1]]
+[[AUTH:R407:P1]]
 
 <!-- PAGE 6 -->
 THE COURT: I have considered the written submissions, the testimony given before the jury, the additional foundation examination and the identified portions of Exhibit 6. For purposes of this offer, the record and testimony are sufficiently identified. I am not deciding the separate factual issues reserved to the jury. The physical capacity to install movable units is conceded. The qualified answer about the original staging does not deny that the staging could be changed. The later record has limited additional value on the disputed question because the later operation used a changed arrangement. The Court also concludes that the dangers of unfair prejudice and confusion substantially outweigh that additional value. The limiting instruction and proposed omissions do not adequately address those dangers in these circumstances. The limited-purpose offer of Proffer Exhibit 6 is denied.

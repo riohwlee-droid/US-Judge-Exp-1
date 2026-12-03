@@ -9,6 +9,8 @@ Plaintiff Nora E. Kestrel opposes an unconditional exclusion of the installation
 The distinction between physical placement and operational feasibility is central. A concession that an object can be put on a floor does not necessarily resolve whether a connected visitor boundary can function while receiving operations continue. Defendant has asserted limitations arising from the staging of carts. Plaintiff seeks to test those limitations if they become part of the defense at trial, not to invite a hindsight inference that the company must have been at fault because it later changed its procedure.
 Plaintiff does not seek a finding of negligence or causation on this motion. The parties' stipulations and disputes remain as set forth in the Final Pretrial Order.
 
+[[AUTH:R407:P1]]
+
 <!-- PAGE 2 -->
 I. THE PARTICULAR FEASIBILITY DISPUTE
 The Final Pretrial Order at 3 expressly leaves feasibility of a linked boundary in the original operating layout unstipulated. The record identifies a floor strip and cones as the boundary then used. Plaintiff contends that reasonable separation could have been achieved in the existing facility without a structural alteration; defendant contends that receiving demands constrained practical alternatives. This is not a dispute about title to the premises or control of the facility.
@@ -21,11 +23,16 @@ Federal Rule of Evidence 407 distinguishes proof of negligence from proof of dis
 If defendant's trial evidence is confined to a concession that the proposed arrangement, including an adjustment of staging, could have operated and the defense disputes only whether reasonable care required it, the feasibility rationale may no longer apply. Conversely, if the defense asserts that practical separation was unavailable under the relevant facility conditions, plaintiff should be allowed to show the Court the specific evidence bearing on that assertion.
 Plaintiff also reserves a distinct impeachment offer if testimony actually goes beyond the deposition's qualified statements. Plaintiff does not contend that a witness's mere denial of negligence is impeachable by the subsequent measure. The precise testimony and the proposed contradiction must be evaluated together. At this stage no one knows the exact language the witness will use before the jury.
 
+[[AUTH:R407:P1]]
+
 <!-- PAGE 4 -->
 III. PROPOSED REDACTION AND LIMITING INSTRUCTION
 Plaintiff proposes, subject to the trial testimony, the completion entry on Proffer Exhibit 6 at 2 and only necessary contextual portions of the authorization and handover at 1 and 3. Plaintiff would omit references to the injury and unrelated identifying or administrative detail, but retain the fact of the staging adjustment, the unchanged physical structure, and the absence of a quantified comparison. Redaction should not imply that the earlier and later operating conditions were identical. The complete copy should be retained separately for review.
 Under Rule 105, plaintiff proposes the following instruction if evidence is admitted: "You may consider this evidence only in evaluating whether the particular precaution discussed was feasible, or, if I identify a particular statement, in evaluating that statement. You must not treat a later change as evidence that defendant was negligent before the change or that the change would have prevented plaintiff's injury." The Court may narrow the instruction to the purpose actually allowed.
 Rule 403 requires more than the existence of some prejudice. If practical feasibility is disputed, the probative value of actual operation of the arrangement may be substantial. The Court can restrict questioning to what the documents actually show and allow defendant to establish the staging change, absence of comparative measurements and other differences. Plaintiff will not invite a separate inquiry into whether later operations were ideal. If the permitted purpose can adequately be established with less prejudicial proof, plaintiff will address that alternative at the conference.
+
+[[AUTH:R105:P1]]
+[[AUTH:R403:P1]]
 
 <!-- PAGE 5 -->
 IV. REQUESTED ORDER
@@ -37,3 +44,5 @@ Respectfully submitted June 29, 2026.
 Counsel for plaintiff (fictional)
 Certificate of service: I certify electronic service of this opposition on Lydia M. Tern, counsel for defendant, on June 29, 2026.
 /s/ Alden R. Sayer
+
+[[AUTH:R103:P1]]

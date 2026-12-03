@@ -15,3 +15,5 @@ CERTIFICATE OF SERVICE
 I certify that on August 12, 2026, I filed this notice with the district clerk through the simulated electronic filing system, which provided notice to Lydia M. Tern, counsel of record for defendant.
 /s/ Alden R. Sayer
 District clerk filing notation: Received and filed August 12, 2026. Notice to be transmitted to the appellate clerk pursuant to applicable procedure. No appellate docket number is assigned by this notice.
+
+[[AUTH:A3:P1]]

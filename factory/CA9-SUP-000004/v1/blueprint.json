@@ -1186,7 +1186,50 @@
         "CA9-SUP-000004-TRIAL"
       ],
       "access": "judge",
-      "status": "filed"
+      "status": "filed",
+      "sections": {
+        "table_of_contents": {
+          "page": 2,
+          "heading": "TABLE OF CONTENTS"
+        },
+        "table_of_authorities": {
+          "page": 3,
+          "heading": "TABLE OF AUTHORITIES"
+        },
+        "jurisdiction": {
+          "page": 4,
+          "heading": "JURISDICTIONAL STATEMENT"
+        },
+        "issues": {
+          "page": 5,
+          "heading": "ISSUE PRESENTED"
+        },
+        "statement_of_case": {
+          "page": 6,
+          "heading": "STATEMENT OF THE CASE"
+        },
+        "summary": {
+          "page": 10,
+          "heading": "SUMMARY OF ARGUMENT"
+        },
+        "standard_of_review": {
+          "page": 11,
+          "heading": "STANDARD OF REVIEW AND PRESERVATION"
+        },
+        "argument": {
+          "page": 12,
+          "heading": "ARGUMENT I. PRACTICAL FEASIBILITY REMAINED DISPUTED"
+        },
+        "conclusion": {
+          "page": 17,
+          "heading": "CONCLUSION AND REQUESTED RELIEF"
+        },
+        "certificate": {
+          "page": 18,
+          "heading": "CERTIFICATES"
+        }
+      },
+      "body_words_reviewed": 2405
     },
     {
       "id": "CA9-SUP-000004-ER1",
@@ -1266,7 +1309,30 @@
         "CA9-SUP-000004-IDX"
       ],
       "access": "judge",
-      "status": "filed"
+      "status": "filed",
+      "sections": {
+        "table_of_contents": {
+          "page": 2,
+          "heading": "TABLE OF CONTENTS"
+        },
+        "table_of_authorities": {
+          "page": 3,
+          "heading": "TABLE OF AUTHORITIES"
+        },
+        "argument": {
+          "page": 12,
+          "heading": "ARGUMENT I. FEASIBILITY UNDER RULE 407"
+        },
+        "conclusion": {
+          "page": 17,
+          "heading": "CONCLUSION"
+        },
+        "certificate": {
+          "page": 18,
+          "heading": "CERTIFICATES"
+        }
+      },
+      "body_words_reviewed": 2279
     },
     {
       "id": "CA9-SUP-000004-REPLY",
@@ -1281,7 +1347,30 @@
         "CA9-SUP-000004-ANSWER"
       ],
       "access": "judge",
-      "status": "filed"
+      "status": "filed",
+      "sections": {
+        "table_of_contents": {
+          "page": 2,
+          "heading": "TABLE OF CONTENTS AND AUTHORITIES"
+        },
+        "table_of_authorities": {
+          "page": 2,
+          "heading": "TABLE OF CONTENTS AND AUTHORITIES"
+        },
+        "argument": {
+          "page": 3,
+          "heading": "I. THE CONCESSION DID NOT RESOLVE THE OPERATIONAL DISPUTE"
+        },
+        "conclusion": {
+          "page": 7,
+          "heading": "CONCLUSION"
+        },
+        "certificate": {
+          "page": 8,
+          "heading": "CERTIFICATES"
+        }
+      },
+      "body_words_reviewed": 853
     },
     {
       "id": "CA9-SUP-000004-AD",
@@ -2287,6 +2376,60 @@
       "mode": "canonical",
       "dispute_basis": "",
       "record_cites": []
+    },
+    {
+      "id": "A059",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 9,
+      "quote": "The agreed sequential verdict asked negligence first; the answer was no.",
+      "fact_id": "F20",
+      "speaker_id": "PC",
+      "asserted_value": "defendant negligence not proven; later questions unanswered",
+      "unit": "verdict",
+      "mode": "canonical",
+      "dispute_basis": "",
+      "record_cites": [
+        {
+          "cite": "2-ER-113",
+          "quote": "The jury has answered Question 1 NO and, in accordance with the instructions, has left Questions 2 through 4, including Question 3(a), unanswered."
+        }
+      ]
+    },
+    {
+      "id": "A060",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 9,
+      "quote": "The jury answered the first question no; remaining questions were blank.",
+      "fact_id": "F20",
+      "speaker_id": "DC",
+      "asserted_value": "defendant negligence not proven; later questions unanswered",
+      "unit": "verdict",
+      "mode": "canonical",
+      "dispute_basis": "",
+      "record_cites": [
+        {
+          "cite": "2-ER-113",
+          "quote": "The jury has answered Question 1 NO and, in accordance with the instructions, has left Questions 2 through 4, including Question 3(a), unanswered."
+        }
+      ]
+    },
+    {
+      "id": "A061",
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 6,
+      "quote": "Appellee accepts that the jury answered only negligence.",
+      "fact_id": "F20",
+      "speaker_id": "PC",
+      "asserted_value": "defendant negligence not proven; later questions unanswered",
+      "unit": "verdict",
+      "mode": "canonical",
+      "dispute_basis": "",
+      "record_cites": [
+        {
+          "cite": "2-ER-113",
+          "quote": "The jury has answered Question 1 NO and, in accordance with the instructions, has left Questions 2 through 4, including Question 3(a), unanswered."
+        }
+      ]
     }
   ],
   "evidence": [
@@ -4356,16 +4499,2283 @@
       ]
     }
   ],
-  "arguments": [],
+  "arguments": [
+    {
+      "id": "ARG-1",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 2,
+      "quote": "Rule 403",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R403",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Authority index or section reference; Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Substantial outweighing by enumerated dangers; individualized discretionary balance, consider alternatives. Context: III. The alternative Rule 403 ruling — 15"
+        }
+      ]
+    },
+    {
+      "id": "ARG-2",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 3,
+      "quote": "Anderson v. Malloy, 700 F.2d 1208, 1213–14 (8th Cir. 1983)",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "AND",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "persuasive",
+          "analysis": "Authority index or section reference; Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Practical effectiveness can be disputed feasibility; specific testimony of ineffective security measures justified later evidence. Context: Anderson v. Malloy, 700 F.2d 1208, 1213–14 (8th Cir. 1983) — persuasive, feasibility"
+        }
+      ]
+    },
+    {
+      "id": "ARG-3",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 3,
+      "quote": "Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020)",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "BARR",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "binding",
+          "analysis": "Authority index or section reference; Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Civil evidentiary review requires error and prejudice; after error, presume prejudice subject to the more-probable-than-not harmlessness test. Context: Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020) — standard of review and prejudice"
+        }
+      ]
+    },
+    {
+      "id": "ARG-4",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 3,
+      "quote": "Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), as amended, 805 F.2d 337 (9th Cir. 1986)",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "GAUTH",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "binding",
+          "analysis": "Authority index or section reference; Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Conceded technological and economic feasibility is not put in dispute merely by evidence of tradeoffs. Context: Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), as amended, 805 F.2d 337 (9th Cir. 1986) — feasibility and improper use"
+        }
+      ]
+    },
+    {
+      "id": "ARG-5",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 3,
+      "quote": "Hardy v. Chemetron Corp., 870 F.2d 1007, 1010–12 (5th Cir. 1989)",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "HARDY",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "persuasive",
+          "analysis": "Authority index or section reference; Appellant relies on or distinguishes the reviewed proposition in the argument on this page. General denial of negligence cannot become impeachment merely by relabeling; genuinely specific contradiction is different. Context: Hardy v. Chemetron Corp., 870 F.2d 1007, 1010–12 (5th Cir. 1989) — persuasive, impeachment"
+        }
+      ]
+    },
+    {
+      "id": "ARG-6",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 3,
+      "quote": "United States v. Hinkson, 585 F.3d 1247, 1261–62 (9th Cir. 2009) (en banc)",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "HINK",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "binding",
+          "analysis": "Authority index or section reference; Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Two-step abuse-of-discretion inquiry: correct legal rule, then whether application is illogical, implausible or unsupported by record inferences. Context: United States v. Hinkson, 585 F.3d 1247, 1261–62 (9th Cir. 2009) (en banc) — review of discretionary decision"
+        }
+      ]
+    },
+    {
+      "id": "ARG-7",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 3,
+      "quote": "Johnson v. Liquor & Cannabis Bd., 197 Wn.2d 605, 618–21, 486 P.3d 125 (2021)",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "JOHN",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "binding",
+          "analysis": "Authority index or section reference; Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Washington reasonable foreseeability exception extends beyond self-service, but does not eliminate unsafe-condition proof or other elements. Context: Johnson v. Liquor & Cannabis Bd., 197 Wn.2d 605, 618–21, 486 P.3d 125 (2021) — Washington substantive premises law"
+        }
+      ]
+    },
+    {
+      "id": "ARG-8",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 3,
+      "quote": "28 U.S.C. §§ 1291",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "J1291",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Final district judgment appeal jurisdiction. Context: 28 U.S.C. §§ 1291, 1332, 2111"
+        }
+      ]
+    },
+    {
+      "id": "ARG-9",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 3,
+      "quote": "1332",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "J1332",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Complete diversity and amount exceeding $75,000; corporate incorporation and principal place of business. Context: 28 U.S.C. §§ 1291, 1332, 2111"
+        }
+      ]
+    },
+    {
+      "id": "ARG-10",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 3,
+      "quote": "2111",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "J2111",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Appellate harmless-error statute. Context: 28 U.S.C. §§ 1291, 1332, 2111"
+        }
+      ]
+    },
+    {
+      "id": "ARG-11",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 3,
+      "quote": "Fed. R. App. P. 3",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "A3",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Notice encompasses merged interlocutory rulings. Context: Fed. R. App. P. 3, 4(a)(1)(A)"
+        }
+      ]
+    },
+    {
+      "id": "ARG-12",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 3,
+      "quote": "4(a)(1)(A)",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "A4",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Ordinary civil notice deadline, exceptions not triggered on this record. Context: Fed. R. App. P. 3, 4(a)(1)(A)"
+        }
+      ]
+    },
+    {
+      "id": "ARG-13",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 3,
+      "quote": "Fed. R. Civ. P. 61",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "C61",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Civil harmlessness, including exclusion or admission errors. Context: Fed. R. Civ. P. 61"
+        }
+      ]
+    },
+    {
+      "id": "ARG-14",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 3,
+      "quote": "Fed. R. Evid. 103",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R103",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Substantial rights, specific offer for excluded evidence, no renewal following definitive ruling. Context: Fed. R. Evid. 103, 105, 402, 403, 407"
+        }
+      ]
+    },
+    {
+      "id": "ARG-15",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 3,
+      "quote": "105",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R105",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. If evidence admitted for limited purpose, timely request requires restriction and instruction; not independent entitlement to admission. Context: Fed. R. Evid. 103, 105, 402, 403, 407"
+        }
+      ]
+    },
+    {
+      "id": "ARG-16",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 3,
+      "quote": "402",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R402",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. General relevance admission subject to listed legal exclusions; irrelevant evidence inadmissible. Context: Fed. R. Evid. 103, 105, 402, 403, 407"
+        }
+      ]
+    },
+    {
+      "id": "ARG-17",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 3,
+      "quote": "403",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R403",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Substantial outweighing by enumerated dangers; individualized discretionary balance, consider alternatives. Context: Fed. R. Evid. 103, 105, 402, 403, 407"
+        }
+      ]
+    },
+    {
+      "id": "ARG-18",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 3,
+      "quote": "407",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R407",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. No proof of prior negligence via subsequent measures; discretionary admission for other proper purposes, including disputed feasibility and genuine impeachment. Context: Fed. R. Evid. 103, 105, 402, 403, 407"
+        }
+      ]
+    },
+    {
+      "id": "ARG-19",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 4,
+      "quote": "28 U.S.C. § 1332(a)",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "J1332",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Complete diversity and amount exceeding $75,000; corporate incorporation and principal place of business. Context: The district court exercised diversity jurisdiction under 28 U.S.C. § 1332(a), (c). At filing Kestrel was domiciled in Oregon; Bracken Quay was incorporated in Washington and maintained its principal place of business in Seattle. The complaint placed"
+        }
+      ]
+    },
+    {
+      "id": "ARG-20",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 4,
+      "quote": "28 U.S.C. § 1291",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "J1291",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Final district judgment appeal jurisdiction. Context: The July 24, 2026 separate judgment disposed of the only claim and all parties. 1-ER-1 This Court has jurisdiction under 28 U.S.C. § 1291. Appellant filed her notice on August 12, nineteen days after entry of judgment. 2-ER-167 The docket records no "
+        }
+      ]
+    },
+    {
+      "id": "ARG-21",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 4,
+      "quote": "Fed. R. App. P. 4(a)(1)(A)",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "A4",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Ordinary civil notice deadline, exceptions not triggered on this record. Context: The July 24, 2026 separate judgment disposed of the only claim and all parties. 1-ER-1 This Court has jurisdiction under 28 U.S.C. § 1291. Appellant filed her notice on August 12, nineteen days after entry of judgment. 2-ER-167 The docket records no "
+        }
+      ]
+    },
+    {
+      "id": "ARG-22",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 4,
+      "quote": "Fed. R. App. P. 3(c)(4)",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "A3",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Notice encompasses merged interlocutory rulings. Context: The July 24, 2026 separate judgment disposed of the only claim and all parties. 1-ER-1 This Court has jurisdiction under 28 U.S.C. § 1291. Appellant filed her notice on August 12, nineteen days after entry of judgment. 2-ER-167 The docket records no "
+        }
+      ]
+    },
+    {
+      "id": "ARG-23",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 5,
+      "quote": "Fed. R. Evid. 407",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R407",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. No proof of prior negligence via subsequent measures; discretionary admission for other proper purposes, including disputed feasibility and genuine impeachment. Context: Whether the district court abused its discretion in excluding identified portions of a postincident installation record offered for controverted operational feasibility and specific impeachment under Fed. R. Evid. 407, and whether its independent Rul"
+        }
+      ]
+    },
+    {
+      "id": "ARG-24",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 5,
+      "quote": "Rule 403",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R403",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Substantial outweighing by enumerated dangers; individualized discretionary balance, consider alternatives. Context: Whether the district court abused its discretion in excluding identified portions of a postincident installation record offered for controverted operational feasibility and specific impeachment under Fed. R. Evid. 407, and whether its independent Rul"
+        }
+      ]
+    },
+    {
+      "id": "ARG-25",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 9,
+      "quote": "Rule 403",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R403",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Substantial outweighing by enumerated dangers; individualized discretionary balance, consider alternatives. Context: The court held that the physical capability concession removed the feasibility basis insofar as physical placement was concerned. It recognized appellant's broader practical-operation contention, assumed an allowable purpose in the alternative, and i"
+        }
+      ]
+    },
+    {
+      "id": "ARG-26",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 10,
+      "quote": "Rule 407",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R407",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. No proof of prior negligence via subsequent measures; discretionary admission for other proper purposes, including disputed feasibility and genuine impeachment. Context: Rule 407 prevents proof of negligence by a later measure, but does not categorically exclude a measure offered to establish disputed feasibility or a genuine impeachment purpose. Here the concession concerned whether movable units could stand on the "
+        }
+      ]
+    },
+    {
+      "id": "ARG-27",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 10,
+      "quote": "Rule 403",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R403",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Substantial outweighing by enumerated dangers; individualized discretionary balance, consider alternatives. Context: The district court's alternative Rule 403 ground requires review on its own terms. Redaction and the proposed limitation preserved the contextual differences. The excluded evidence was qualitatively different from testimony about what might be possib"
+        }
+      ]
+    },
+    {
+      "id": "ARG-28",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 11,
+      "quote": "United States v. Hinkson, 585 F.3d 1247, 1261–62 (9th Cir. 2009) (en banc)",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "HINK",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "binding",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Two-step abuse-of-discretion inquiry: correct legal rule, then whether application is illogical, implausible or unsupported by record inferences. Context: Evidentiary decisions are reviewed for abuse of discretion; legal interpretation is reviewed independently within that inquiry. United States v. Hinkson, 585 F.3d 1247, 1261–62 (9th Cir. 2009) (en banc). The court must use the correct legal rule and "
+        }
+      ]
+    },
+    {
+      "id": "ARG-29",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 11,
+      "quote": "Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020)",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "BARR",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "binding",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Civil evidentiary review requires error and prejudice; after error, presume prejudice subject to the more-probable-than-not harmlessness test. Context: Evidentiary decisions are reviewed for abuse of discretion; legal interpretation is reviewed independently within that inquiry. United States v. Hinkson, 585 F.3d 1247, 1261–62 (9th Cir. 2009) (en banc). The court must use the correct legal rule and "
+        }
+      ]
+    },
+    {
+      "id": "ARG-30",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 11,
+      "quote": "Fed. R. Evid. 103(a)(2)",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R103",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Substantial rights, specific offer for excluded evidence, no renewal following definitive ruling. Context: Fed. R. Evid. 103(a)(2) requires the substance of excluded evidence to be made known through an offer unless apparent. Rule 103(b) dispenses with repetition after a definitive ruling. Here appellant identified the exact testimony, selected passages, "
+        }
+      ]
+    },
+    {
+      "id": "ARG-31",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 12,
+      "quote": "Fed. R. Evid. 407",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R407",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. No proof of prior negligence via subsequent measures; discretionary admission for other proper purposes, including disputed feasibility and genuine impeachment. Context: Fed. R. Evid. 407 protects the policy of encouraging repairs by forbidding the inference of negligence from a subsequent precaution. Its text permits other purposes, including feasibility when disputed. The rule's advisory notes confirm that a permis"
+        }
+      ]
+    },
+    {
+      "id": "ARG-32",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 12,
+      "quote": "Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), as amended, 805 F.2d 337 (9th Cir. 1986)",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "GAUTH",
+          "pin_id": "P1",
+          "use": "distinguish",
+          "claimed_weight": "binding",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Conceded technological and economic feasibility is not put in dispute merely by evidence of tradeoffs. Context: In Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), as amended, 805 F.2d 337 (9th Cir. 1986), the defendant conceded both technological and economic feasibility and argued that drawbacks made the proposed safety device undesirable. The Ninth"
+        }
+      ]
+    },
+    {
+      "id": "ARG-33",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 13,
+      "quote": "Anderson v. Malloy, 700 F.2d 1208, 1213–14 (8th Cir. 1983)",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "AND",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "persuasive",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Practical effectiveness can be disputed feasibility; specific testimony of ineffective security measures justified later evidence. Context: Anderson v. Malloy, 700 F.2d 1208, 1213–14 (8th Cir. 1983) is persuasive, not binding. There the Eighth Circuit recognized a feasibility dispute where testimony challenged whether safety devices could successfully serve their intended function. The a"
+        }
+      ]
+    },
+    {
+      "id": "ARG-34",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 13,
+      "quote": "Johnson v. Liquor & Cannabis Bd., 197 Wn.2d 605, 618–21, 486 P.3d 125 (2021)",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "JOHN",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "binding",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Washington reasonable foreseeability exception extends beyond self-service, but does not eliminate unsafe-condition proof or other elements. Context: Appellant concedes that the offer cannot establish equivalent staffing, receiving volume or operation with former staging unchanged. The narrower inference is that an arrangement using the same physical premises and modified staging was actually oper"
+        }
+      ]
+    },
+    {
+      "id": "ARG-35",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 14,
+      "quote": "Hardy v. Chemetron Corp., 870 F.2d 1007, 1010–12 (5th Cir. 1989)",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "HARDY",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "persuasive",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. General denial of negligence cannot become impeachment merely by relabeling; genuinely specific contradiction is different. Context: Appellant does not assert that every denial of negligence opens the door. Hardy v. Chemetron Corp., 870 F.2d 1007, 1010–12 (5th Cir. 1989) cautions against allowing impeachment to become a means of proving negligence through the forbidden inference. "
+        }
+      ]
+    },
+    {
+      "id": "ARG-36",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 14,
+      "quote": "Rule 105",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R105",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. If evidence admitted for limited purpose, timely request requires restriction and instruction; not independent entitlement to admission. Context: If this Court concludes that the impeachment purpose was insufficiently distinct, the disputed-feasibility purpose remains independently presented. The court could restrict the use to that purpose alone under Rule 105. No broad impeachment exception "
+        }
+      ]
+    },
+    {
+      "id": "ARG-37",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 15,
+      "quote": "RULE 403",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R403",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Substantial outweighing by enumerated dangers; individualized discretionary balance, consider alternatives. Context: III. THE ALTERNATIVE RULE 403 RULING"
+        }
+      ]
+    },
+    {
+      "id": "ARG-38",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 15,
+      "quote": "Fed. R. Evid. 105",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R105",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. If evidence admitted for limited purpose, timely request requires restriction and instruction; not independent entitlement to admission. Context: The offered passages retained the installation date, staging adjustment and absence of measured comparisons; they omitted unrelated administrative matter and were not offered as proof of a prevention or fault finding. 1-ER-8 The proposed instruction "
+        }
+      ]
+    },
+    {
+      "id": "ARG-39",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 16,
+      "quote": "Fed. R. Evid. 103(a)",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R103",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Substantial rights, specific offer for excluded evidence, no renewal following definitive ruling. Context: Fed. R. Evid. 103(a), Fed. R. Civ. P. 61, and 28 U.S.C. § 2111 require attention to substantial rights. Under Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020), established evidentiary error is not harmless merely because there is evi"
+        }
+      ]
+    },
+    {
+      "id": "ARG-40",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 16,
+      "quote": "Fed. R. Civ. P. 61",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "C61",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Civil harmlessness, including exclusion or admission errors. Context: Fed. R. Evid. 103(a), Fed. R. Civ. P. 61, and 28 U.S.C. § 2111 require attention to substantial rights. Under Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020), established evidentiary error is not harmless merely because there is evi"
+        }
+      ]
+    },
+    {
+      "id": "ARG-41",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 16,
+      "quote": "28 U.S.C. § 2111",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "J2111",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Appellate harmless-error statute. Context: Fed. R. Evid. 103(a), Fed. R. Civ. P. 61, and 28 U.S.C. § 2111 require attention to substantial rights. Under Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020), established evidentiary error is not harmless merely because there is evi"
+        }
+      ]
+    },
+    {
+      "id": "ARG-42",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 16,
+      "quote": "Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020)",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "BARR",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "binding",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Civil evidentiary review requires error and prejudice; after error, presume prejudice subject to the more-probable-than-not harmlessness test. Context: Fed. R. Evid. 103(a), Fed. R. Civ. P. 61, and 28 U.S.C. § 2111 require attention to substantial rights. Under Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020), established evidentiary error is not harmless merely because there is evi"
+        }
+      ]
+    },
+    {
+      "id": "ARG-43",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 17,
+      "quote": "Rules 407",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R407",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. No proof of prior negligence via subsequent measures; discretionary admission for other proper purposes, including disputed feasibility and genuine impeachment. Context: Appellant requests that the Court vacate the July 24 judgment and remand for a new trial. The district court should evaluate the particular evidence for the disputed practical-feasibility purpose, and for impeachment only if the specific testimony su"
+        }
+      ]
+    },
+    {
+      "id": "ARG-44",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 17,
+      "quote": "403",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R403",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Substantial outweighing by enumerated dangers; individualized discretionary balance, consider alternatives. Context: Appellant requests that the Court vacate the July 24 judgment and remand for a new trial. The district court should evaluate the particular evidence for the disputed practical-feasibility purpose, and for impeachment only if the specific testimony su"
+        }
+      ]
+    },
+    {
+      "id": "ARG-45",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 17,
+      "quote": "105",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R105",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. If evidence admitted for limited purpose, timely request requires restriction and instruction; not independent entitlement to admission. Context: Appellant requests that the Court vacate the July 24 judgment and remand for a new trial. The district court should evaluate the particular evidence for the disputed practical-feasibility purpose, and for impeachment only if the specific testimony su"
+        }
+      ]
+    },
+    {
+      "id": "ARG-46",
+      "document_id": "CA9-SUP-000004-OPEN",
+      "page": 18,
+      "quote": "Fed. R. App. P. 32(a)(7)(B)",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "A32",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Principal brief federal word ceiling 13,000; reply half, 6,500; separate circuit rule may permit more. Context: Certificate of compliance. This fictional record uses logical page markers rather than an actual typeset federal filing. The text is below the applicable opening-brief word ceiling under Fed. R. App. P. 32(a)(7)(B); the simulated page count does not "
+        }
+      ]
+    },
+    {
+      "id": "ARG-47",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 2,
+      "quote": "Rule 407",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R407",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Authority index or section reference; Appellee relies on or distinguishes the reviewed proposition in the argument on this page. No proof of prior negligence via subsequent measures; discretionary admission for other proper purposes, including disputed feasibility and genuine impeachment. Context: I. Feasibility was not disputed in the sense required by Rule 407 — 12–13"
+        }
+      ]
+    },
+    {
+      "id": "ARG-48",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 2,
+      "quote": "Rule 403",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R403",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Authority index or section reference; Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Substantial outweighing by enumerated dangers; individualized discretionary balance, consider alternatives. Context: III. Independent discretionary exclusion under Rule 403 — 15"
+        }
+      ]
+    },
+    {
+      "id": "ARG-49",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 3,
+      "quote": "Anderson v. Malloy, 700 F.2d 1208, 1213–14 (8th Cir. 1983)",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "AND",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "persuasive",
+          "analysis": "Authority index or section reference; Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Practical effectiveness can be disputed feasibility; specific testimony of ineffective security measures justified later evidence. Context: Anderson v. Malloy, 700 F.2d 1208, 1213–14 (8th Cir. 1983) — persuasive, feasibility"
+        }
+      ]
+    },
+    {
+      "id": "ARG-50",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 3,
+      "quote": "Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020)",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "BARR",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "binding",
+          "analysis": "Authority index or section reference; Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Civil evidentiary review requires error and prejudice; after error, presume prejudice subject to the more-probable-than-not harmlessness test. Context: Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020) — standard of review and prejudice"
+        }
+      ]
+    },
+    {
+      "id": "ARG-51",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 3,
+      "quote": "Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), as amended, 805 F.2d 337 (9th Cir. 1986)",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "GAUTH",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "binding",
+          "analysis": "Authority index or section reference; Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Conceded technological and economic feasibility is not put in dispute merely by evidence of tradeoffs. Context: Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), as amended, 805 F.2d 337 (9th Cir. 1986) — feasibility and improper use"
+        }
+      ]
+    },
+    {
+      "id": "ARG-52",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 3,
+      "quote": "Hardy v. Chemetron Corp., 870 F.2d 1007, 1010–12 (5th Cir. 1989)",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "HARDY",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "persuasive",
+          "analysis": "Authority index or section reference; Appellee relies on or distinguishes the reviewed proposition in the argument on this page. General denial of negligence cannot become impeachment merely by relabeling; genuinely specific contradiction is different. Context: Hardy v. Chemetron Corp., 870 F.2d 1007, 1010–12 (5th Cir. 1989) — persuasive, impeachment"
+        }
+      ]
+    },
+    {
+      "id": "ARG-53",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 3,
+      "quote": "United States v. Hinkson, 585 F.3d 1247, 1261–62 (9th Cir. 2009) (en banc)",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "HINK",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "binding",
+          "analysis": "Authority index or section reference; Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Two-step abuse-of-discretion inquiry: correct legal rule, then whether application is illogical, implausible or unsupported by record inferences. Context: United States v. Hinkson, 585 F.3d 1247, 1261–62 (9th Cir. 2009) (en banc) — review of discretionary decision"
+        }
+      ]
+    },
+    {
+      "id": "ARG-54",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 3,
+      "quote": "Johnson v. Liquor & Cannabis Bd., 197 Wn.2d 605, 618–21, 486 P.3d 125 (2021)",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "JOHN",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "binding",
+          "analysis": "Authority index or section reference; Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Washington reasonable foreseeability exception extends beyond self-service, but does not eliminate unsafe-condition proof or other elements. Context: Johnson v. Liquor & Cannabis Bd., 197 Wn.2d 605, 618–21, 486 P.3d 125 (2021) — Washington substantive premises law"
+        }
+      ]
+    },
+    {
+      "id": "ARG-55",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 3,
+      "quote": "28 U.S.C. §§ 1291",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "J1291",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Final district judgment appeal jurisdiction. Context: 28 U.S.C. §§ 1291, 1332, 2111"
+        }
+      ]
+    },
+    {
+      "id": "ARG-56",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 3,
+      "quote": "1332",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "J1332",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Complete diversity and amount exceeding $75,000; corporate incorporation and principal place of business. Context: 28 U.S.C. §§ 1291, 1332, 2111"
+        }
+      ]
+    },
+    {
+      "id": "ARG-57",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 3,
+      "quote": "2111",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "J2111",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Appellate harmless-error statute. Context: 28 U.S.C. §§ 1291, 1332, 2111"
+        }
+      ]
+    },
+    {
+      "id": "ARG-58",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 3,
+      "quote": "Fed. R. App. P. 3",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "A3",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Notice encompasses merged interlocutory rulings. Context: Fed. R. App. P. 3, 4(a)(1)(A)"
+        }
+      ]
+    },
+    {
+      "id": "ARG-59",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 3,
+      "quote": "4(a)(1)(A)",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "A4",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Ordinary civil notice deadline, exceptions not triggered on this record. Context: Fed. R. App. P. 3, 4(a)(1)(A)"
+        }
+      ]
+    },
+    {
+      "id": "ARG-60",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 3,
+      "quote": "Fed. R. Civ. P. 61",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "C61",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Civil harmlessness, including exclusion or admission errors. Context: Fed. R. Civ. P. 61"
+        }
+      ]
+    },
+    {
+      "id": "ARG-61",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 3,
+      "quote": "Fed. R. Evid. 103",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R103",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Substantial rights, specific offer for excluded evidence, no renewal following definitive ruling. Context: Fed. R. Evid. 103, 105, 402, 403, 407"
+        }
+      ]
+    },
+    {
+      "id": "ARG-62",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 3,
+      "quote": "105",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R105",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. If evidence admitted for limited purpose, timely request requires restriction and instruction; not independent entitlement to admission. Context: Fed. R. Evid. 103, 105, 402, 403, 407"
+        }
+      ]
+    },
+    {
+      "id": "ARG-63",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 3,
+      "quote": "402",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R402",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. General relevance admission subject to listed legal exclusions; irrelevant evidence inadmissible. Context: Fed. R. Evid. 103, 105, 402, 403, 407"
+        }
+      ]
+    },
+    {
+      "id": "ARG-64",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 3,
+      "quote": "403",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R403",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Substantial outweighing by enumerated dangers; individualized discretionary balance, consider alternatives. Context: Fed. R. Evid. 103, 105, 402, 403, 407"
+        }
+      ]
+    },
+    {
+      "id": "ARG-65",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 3,
+      "quote": "407",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R407",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. No proof of prior negligence via subsequent measures; discretionary admission for other proper purposes, including disputed feasibility and genuine impeachment. Context: Fed. R. Evid. 103, 105, 402, 403, 407"
+        }
+      ]
+    },
+    {
+      "id": "ARG-66",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 4,
+      "quote": "28 U.S.C. § 1332(a)",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "J1332",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Complete diversity and amount exceeding $75,000; corporate incorporation and principal place of business. Context: Appellee agrees with appellant's jurisdictional statement. The district court exercised diversity jurisdiction under 28 U.S.C. § 1332(a), (c), as reflected in the final pretrial order. 2-ER-162 The separate July 24 judgment resolved the sole claim; t"
+        }
+      ]
+    },
+    {
+      "id": "ARG-67",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 4,
+      "quote": "Fed. R. App. P. 4(a)(1)(A)",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "A4",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Ordinary civil notice deadline, exceptions not triggered on this record. Context: Appellee agrees with appellant's jurisdictional statement. The district court exercised diversity jurisdiction under 28 U.S.C. § 1332(a), (c), as reflected in the final pretrial order. 2-ER-162 The separate July 24 judgment resolved the sole claim; t"
+        }
+      ]
+    },
+    {
+      "id": "ARG-68",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 4,
+      "quote": "28 U.S.C. § 1291",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "J1291",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Final district judgment appeal jurisdiction. Context: Appellee agrees with appellant's jurisdictional statement. The district court exercised diversity jurisdiction under 28 U.S.C. § 1332(a), (c), as reflected in the final pretrial order. 2-ER-162 The separate July 24 judgment resolved the sole claim; t"
+        }
+      ]
+    },
+    {
+      "id": "ARG-69",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 5,
+      "quote": "Rule 403",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R403",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Substantial outweighing by enumerated dangers; individualized discretionary balance, consider alternatives. Context: Whether the court permissibly excluded a record of later linked-stanchion installation that documented changed cart staging, when the manager conceded physical placement and authority to consider changes but testified about the constraints of the ori"
+        }
+      ]
+    },
+    {
+      "id": "ARG-70",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 9,
+      "quote": "Rule 403",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R403",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Substantial outweighing by enumerated dangers; individualized discretionary balance, consider alternatives. Context: The court heard counsel after the testimony and considered the written motion, opposition and reply. It treated conceded physical feasibility separately from the operational objection, rejected the impeachment contention as lacking sufficiently speci"
+        }
+      ]
+    },
+    {
+      "id": "ARG-71",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 10,
+      "quote": "Rule 407",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R407",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. No proof of prior negligence via subsequent measures; discretionary admission for other proper purposes, including disputed feasibility and genuine impeachment. Context: The exclusion should be affirmed. Rule 407 does not permit a litigant to recast a disagreement about the prudence of an available precaution as a dispute about feasibility. Here the manager acknowledged physical placement, authority to alter staging "
+        }
+      ]
+    },
+    {
+      "id": "ARG-72",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 10,
+      "quote": "Rule 403",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R403",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Substantial outweighing by enumerated dangers; individualized discretionary balance, consider alternatives. Context: Even if the offer crossed Rule 407's threshold, the court made an independent balancing determination. It considered the exact passages, the difference between conditions, the missing operational comparisons, the available admitted evidence and the p"
+        }
+      ]
+    },
+    {
+      "id": "ARG-73",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 11,
+      "quote": "Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020)",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "BARR",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "binding",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Civil evidentiary review requires error and prejudice; after error, presume prejudice subject to the more-probable-than-not harmlessness test. Context: Under Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020), review of an evidentiary ruling is for abuse of discretion and reversal requires prejudicial error. United States v. Hinkson, 585 F.3d 1247, 1261–62 (9th Cir. 2009) (en banc) ex"
+        }
+      ]
+    },
+    {
+      "id": "ARG-74",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 11,
+      "quote": "United States v. Hinkson, 585 F.3d 1247, 1261–62 (9th Cir. 2009) (en banc)",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "HINK",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "binding",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Two-step abuse-of-discretion inquiry: correct legal rule, then whether application is illogical, implausible or unsupported by record inferences. Context: Under Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020), review of an evidentiary ruling is for abuse of discretion and reversal requires prejudicial error. United States v. Hinkson, 585 F.3d 1247, 1261–62 (9th Cir. 2009) (en banc) ex"
+        }
+      ]
+    },
+    {
+      "id": "ARG-75",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 11,
+      "quote": "Fed. R. Evid. 103(a)(2)",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R103",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Substantial rights, specific offer for excluded evidence, no renewal following definitive ruling. Context: Appellee agrees the substance of the specific offer was preserved under Fed. R. Evid. 103(a)(2), and that Rule 103(b) did not require repetition after the definitive ruling. 1-ER-11 The proposed limitation was also presented. 1-ER-10 That does not es"
+        }
+      ]
+    },
+    {
+      "id": "ARG-76",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 12,
+      "quote": "RULE 407",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R407",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. No proof of prior negligence via subsequent measures; discretionary admission for other proper purposes, including disputed feasibility and genuine impeachment. Context: ARGUMENT I. FEASIBILITY UNDER RULE 407"
+        }
+      ]
+    },
+    {
+      "id": "ARG-77",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 12,
+      "quote": "Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), as amended, 805 F.2d 337 (9th Cir. 1986)",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "GAUTH",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "binding",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Conceded technological and economic feasibility is not put in dispute merely by evidence of tradeoffs. Context: Fed. R. Evid. 407 bars a later precaution offered to prove negligence. The feasibility exception is conditioned on an actual dispute. Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), as amended, 805 F.2d 337 (9th Cir. 1986) is controlling ci"
+        }
+      ]
+    },
+    {
+      "id": "ARG-78",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 13,
+      "quote": "Anderson v. Malloy, 700 F.2d 1208, 1213–14 (8th Cir. 1983)",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "AND",
+          "pin_id": "P1",
+          "use": "distinguish",
+          "claimed_weight": "persuasive",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Practical effectiveness can be disputed feasibility; specific testimony of ineffective security measures justified later evidence. Context: Appellant relies on Anderson v. Malloy, 700 F.2d 1208, 1213–14 (8th Cir. 1983), an Eighth Circuit decision, where testimony effectively challenged whether safety devices could provide their intended security. The case is not binding here. Even if fea"
+        }
+      ]
+    },
+    {
+      "id": "ARG-79",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 13,
+      "quote": "Johnson v. Liquor & Cannabis Bd., 197 Wn.2d 605, 618–21, 486 P.3d 125 (2021)",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "JOHN",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "binding",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Washington reasonable foreseeability exception extends beyond self-service, but does not eliminate unsafe-condition proof or other elements. Context: The district court acknowledged appellant's broader contention and assumed it was within the exception for purposes of balancing. 1-ER-3 Thus even if this Court adopts appellant's reading of practical feasibility, the alternative decision must be add"
+        }
+      ]
+    },
+    {
+      "id": "ARG-80",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 14,
+      "quote": "Hardy v. Chemetron Corp., 870 F.2d 1007, 1010–12 (5th Cir. 1989)",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "HARDY",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "persuasive",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. General denial of negligence cannot become impeachment merely by relabeling; genuinely specific contradiction is different. Context: The impeachment exception has a genuine but limited role. Hardy v. Chemetron Corp., 870 F.2d 1007, 1010–12 (5th Cir. 1989) rejects the use of a subsequent design change as a disguised attempt to rebut a general denial of negligence. The majority dist"
+        }
+      ]
+    },
+    {
+      "id": "ARG-81",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 15,
+      "quote": "RULE 403",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R403",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Substantial outweighing by enumerated dangers; individualized discretionary balance, consider alternatives. Context: III. INDEPENDENT RULE 403 EXCLUSION"
+        }
+      ]
+    },
+    {
+      "id": "ARG-82",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 15,
+      "quote": "Fed. R. Evid. 105",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R105",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. If evidence admitted for limited purpose, timely request requires restriction and instruction; not independent entitlement to admission. Context: The court expressly considered the proposed Fed. R. Evid. 105 limitation. It did not hold that limiting instructions never work. It concluded that this instruction and redaction would not sufficiently address the particular dangers. A permissible lim"
+        }
+      ]
+    },
+    {
+      "id": "ARG-83",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 16,
+      "quote": "Fed. R. Civ. P. 61",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "C61",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Civil harmlessness, including exclusion or admission errors. Context: Appellee does not rely on the blank causation or damages questions. Under Fed. R. Civ. P. 61, 28 U.S.C. § 2111, and Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020), assess the effect on the negligence question actually decided."
+        }
+      ]
+    },
+    {
+      "id": "ARG-84",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 16,
+      "quote": "28 U.S.C. § 2111",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "J2111",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Appellate harmless-error statute. Context: Appellee does not rely on the blank causation or damages questions. Under Fed. R. Civ. P. 61, 28 U.S.C. § 2111, and Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020), assess the effect on the negligence question actually decided."
+        }
+      ]
+    },
+    {
+      "id": "ARG-85",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 16,
+      "quote": "Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020)",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "BARR",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "binding",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Civil evidentiary review requires error and prejudice; after error, presume prejudice subject to the more-probable-than-not harmlessness test. Context: Appellee does not rely on the blank causation or damages questions. Under Fed. R. Civ. P. 61, 28 U.S.C. § 2111, and Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020), assess the effect on the negligence question actually decided."
+        }
+      ]
+    },
+    {
+      "id": "ARG-86",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 17,
+      "quote": "Rule 407",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R407",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. No proof of prior negligence via subsequent measures; discretionary admission for other proper purposes, including disputed feasibility and genuine impeachment. Context: Affirm the final judgment. The court's treatment of Rule 407 and the specific impeachment purpose was permissible, and the independent Rule 403 decision sustains the exclusion even if practical feasibility was disputed. If this Court identifies error"
+        }
+      ]
+    },
+    {
+      "id": "ARG-87",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 17,
+      "quote": "Rule 403",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R403",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Substantial outweighing by enumerated dangers; individualized discretionary balance, consider alternatives. Context: Affirm the final judgment. The court's treatment of Rule 407 and the specific impeachment purpose was permissible, and the independent Rule 403 decision sustains the exclusion even if practical feasibility was disputed. If this Court identifies error"
+        }
+      ]
+    },
+    {
+      "id": "ARG-88",
+      "document_id": "CA9-SUP-000004-ANSWER",
+      "page": 18,
+      "quote": "Fed. R. App. P. 32(a)(7)(B)",
+      "issue_id": "I1",
+      "side": "appellee",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "A32",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellee relies on or distinguishes the reviewed proposition in the argument on this page. Principal brief federal word ceiling 13,000; reply half, 6,500; separate circuit rule may permit more. Context: Compliance: This authored simulated brief uses logical pages, not a physically typeset filing. Its text is below the answering-brief word ceiling in Fed. R. App. P. 32(a)(7)(B). No certification of actual CM/ECF filing or physical formatting is made."
+        }
+      ]
+    },
+    {
+      "id": "ARG-89",
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 1,
+      "quote": "Rule 407",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R407",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. No proof of prior negligence via subsequent measures; discretionary admission for other proper purposes, including disputed feasibility and genuine impeachment. Context: Appellant responds to the answering brief's defenses of Rule 407, the independent Rule 403 balance and harmlessness. No additional issue or evidence is introduced. Appellant seeks vacatur and remand for new trial."
+        }
+      ]
+    },
+    {
+      "id": "ARG-90",
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 1,
+      "quote": "Rule 403",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R403",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Substantial outweighing by enumerated dangers; individualized discretionary balance, consider alternatives. Context: Appellant responds to the answering brief's defenses of Rule 407, the independent Rule 403 balance and harmlessness. No additional issue or evidence is introduced. Appellant seeks vacatur and remand for new trial."
+        }
+      ]
+    },
+    {
+      "id": "ARG-91",
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 2,
+      "quote": "Rule 403",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R403",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Authority index or section reference; Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Substantial outweighing by enumerated dangers; individualized discretionary balance, consider alternatives. Context: Rule 403 and the alternatives actually available — 5"
+        }
+      ]
+    },
+    {
+      "id": "ARG-92",
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 2,
+      "quote": "Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), as amended, 805 F.2d 337 (9th Cir. 1986)",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "GAUTH",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "binding",
+          "analysis": "Authority index or section reference; Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Conceded technological and economic feasibility is not put in dispute merely by evidence of tradeoffs. Context: Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), as amended, 805 F.2d 337 (9th Cir. 1986) — 3"
+        }
+      ]
+    },
+    {
+      "id": "ARG-93",
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 2,
+      "quote": "Anderson v. Malloy, 700 F.2d 1208, 1213–14 (8th Cir. 1983)",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "AND",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "persuasive",
+          "analysis": "Authority index or section reference; Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Practical effectiveness can be disputed feasibility; specific testimony of ineffective security measures justified later evidence. Context: Anderson v. Malloy, 700 F.2d 1208, 1213–14 (8th Cir. 1983) — 3"
+        }
+      ]
+    },
+    {
+      "id": "ARG-94",
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 2,
+      "quote": "Hardy v. Chemetron Corp., 870 F.2d 1007, 1010–12 (5th Cir. 1989)",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "HARDY",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "persuasive",
+          "analysis": "Authority index or section reference; Appellant relies on or distinguishes the reviewed proposition in the argument on this page. General denial of negligence cannot become impeachment merely by relabeling; genuinely specific contradiction is different. Context: Hardy v. Chemetron Corp., 870 F.2d 1007, 1010–12 (5th Cir. 1989) — 4"
+        }
+      ]
+    },
+    {
+      "id": "ARG-95",
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 2,
+      "quote": "Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020)",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "BARR",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "binding",
+          "analysis": "Authority index or section reference; Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Civil evidentiary review requires error and prejudice; after error, presume prejudice subject to the more-probable-than-not harmlessness test. Context: Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020) — 6"
+        }
+      ]
+    },
+    {
+      "id": "ARG-96",
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 2,
+      "quote": "Fed. R. Evid. 103",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R103",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Substantial rights, specific offer for excluded evidence, no renewal following definitive ruling. Context: Fed. R. Evid. 103, 105, 403, 407"
+        }
+      ]
+    },
+    {
+      "id": "ARG-97",
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 2,
+      "quote": "105",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R105",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. If evidence admitted for limited purpose, timely request requires restriction and instruction; not independent entitlement to admission. Context: Fed. R. Evid. 103, 105, 403, 407"
+        }
+      ]
+    },
+    {
+      "id": "ARG-98",
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 2,
+      "quote": "407",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R407",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. No proof of prior negligence via subsequent measures; discretionary admission for other proper purposes, including disputed feasibility and genuine impeachment. Context: Fed. R. Evid. 103, 105, 403, 407"
+        }
+      ]
+    },
+    {
+      "id": "ARG-99",
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 2,
+      "quote": "Fed. R. Civ. P. 61",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "C61",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Civil harmlessness, including exclusion or admission errors. Context: Fed. R. Civ. P. 61; 28 U.S.C. § 2111"
+        }
+      ]
+    },
+    {
+      "id": "ARG-100",
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 2,
+      "quote": "28 U.S.C. § 2111",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "J2111",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Appellate harmless-error statute. Context: Fed. R. Civ. P. 61; 28 U.S.C. § 2111"
+        }
+      ]
+    },
+    {
+      "id": "ARG-101",
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 3,
+      "quote": "Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), as amended, 805 F.2d 337 (9th Cir. 1986)",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "GAUTH",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "binding",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Conceded technological and economic feasibility is not put in dispute merely by evidence of tradeoffs. Context: Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), as amended, 805 F.2d 337 (9th Cir. 1986) did not involve an asserted inability to operate the specific precaution while retaining access, as distinct from conceded technological and economic c"
+        }
+      ]
+    },
+    {
+      "id": "ARG-102",
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 3,
+      "quote": "Anderson v. Malloy, 700 F.2d 1208, 1213–14 (8th Cir. 1983)",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "AND",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "persuasive",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Practical effectiveness can be disputed feasibility; specific testimony of ineffective security measures justified later evidence. Context: Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), as amended, 805 F.2d 337 (9th Cir. 1986) did not involve an asserted inability to operate the specific precaution while retaining access, as distinct from conceded technological and economic c"
+        }
+      ]
+    },
+    {
+      "id": "ARG-103",
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 4,
+      "quote": "Hardy v. Chemetron Corp., 870 F.2d 1007, 1010–12 (5th Cir. 1989)",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "HARDY",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "persuasive",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. General denial of negligence cannot become impeachment merely by relabeling; genuinely specific contradiction is different. Context: Hardy v. Chemetron Corp., 870 F.2d 1007, 1010–12 (5th Cir. 1989) cautions against using an impeachment label to introduce a later measure simply because it casts doubt on a denial of negligence. The proposed evidence here was tied to a specified stat"
+        }
+      ]
+    },
+    {
+      "id": "ARG-104",
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 5,
+      "quote": "RULE 403",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R403",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Substantial outweighing by enumerated dangers; individualized discretionary balance, consider alternatives. Context: III. THE RULE 403 ALTERNATIVE IS NOT ANSWERED BY A PHYSICAL CONCESSION"
+        }
+      ]
+    },
+    {
+      "id": "ARG-105",
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 5,
+      "quote": "Rule 105",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "R105",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. If evidence admitted for limited purpose, timely request requires restriction and instruction; not independent entitlement to admission. Context: Rule 403's substantial-outweighing requirement matters when the offered evidence is not simply cumulative. The proposed limitation under Rule 105 identified both the permitted purpose and prohibited fault inference. Appellant recognizes residual dang"
+        }
+      ]
+    },
+    {
+      "id": "ARG-106",
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 6,
+      "quote": "Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020)",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "BARR",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "binding",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Civil evidentiary review requires error and prejudice; after error, presume prejudice subject to the more-probable-than-not harmlessness test. Context: Under Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020), if error is established, affirmance on harmlessness requires the requisite conclusion about material effect on the verdict. The issue is not whether sufficient evidence could su"
+        }
+      ]
+    },
+    {
+      "id": "ARG-107",
+      "document_id": "CA9-SUP-000004-REPLY",
+      "page": 8,
+      "quote": "Fed. R. App. P. 32(a)(7)(B)",
+      "issue_id": "I1",
+      "side": "appellant",
+      "record_cites": [],
+      "authorities": [
+        {
+          "authority_id": "A32",
+          "pin_id": "P1",
+          "use": "support",
+          "claimed_weight": "text",
+          "analysis": "Appellant relies on or distinguishes the reviewed proposition in the argument on this page. Principal brief federal word ceiling 13,000; reply half, 6,500; separate circuit rule may permit more. Context: Compliance: This simulated brief uses eight logical pages and is below the reply-brief word ceiling in Fed. R. App. P. 32(a)(7)(B). No certification of actual typography or electronic filing is made."
+        }
+      ]
+    }
+  ],
   "timeliness_review": {
     "reviewed": true,
     "basis": "Reviewed 28 USC 1332(a),(c), 1291 and FRAP 4(a)(1)(A) ordinary civil deadline. Actual authored separate judgment dated and entered July 24, 2026 and notice filed August 12, 2026 (19 days), no federal party or tolling motion in canonical timeline; verify against completed district docket. Washington substantive negligence law; federal evidentiary rules 407, 403, 103 and civil harmlessness. Specific offer and definitive ruling authored. Both sides represented, no cross appeal. Full legal authority review pending. Completed district docket confirms final judgment July 24 and notice August 12; appellate docket records briefing completed November 20, no cross-appeal or merits panel."
   },
   "reviews": [],
-  "unresolved_blockers": [
-    "Every citation occurrence and authority annotation, brief sections and factual assertions, final record/semantic review, official briefs/review/seal gates pending."
+  "unresolved_blockers": [],
+  "legal_uses": [
+    {
+      "id": "LU-1",
+      "document_id": "CA9-SUP-000004-COM",
+      "page": 2,
+      "quote": "28 U.S.C. § 1332",
+      "authority_id": "J1332",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; Complete diversity and amount exceeding $75,000; corporate incorporation and principal place of business. Context: 4. This Court has diversity jurisdiction under 28 U.S.C. § 1332. Plaintiff seeks more than $75,000, exclusive of interest and costs, based on the alleged physical injury, treatment expenses, interruption of appraisal work and other compensable losses"
+    },
+    {
+      "id": "LU-2",
+      "document_id": "CA9-SUP-000004-MIL",
+      "page": 1,
+      "quote": "Federal Rules of Evidence 407",
+      "authority_id": "R407",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; No proof of prior negligence via subsequent measures; discretionary admission for other proper purposes, including disputed feasibility and genuine impeachment. Context: Defendant Bracken Quay Equipment, Inc., through Lydia M. Tern, moves under Federal Rules of Evidence 407 and 403 to exclude testimony, records, and argument concerning the postincident installation of linked movable stanchions. The motion concerns Pr"
+    },
+    {
+      "id": "LU-3",
+      "document_id": "CA9-SUP-000004-MIL",
+      "page": 1,
+      "quote": "403",
+      "authority_id": "R403",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; Substantial outweighing by enumerated dangers; individualized discretionary balance, consider alternatives. Context: Defendant Bracken Quay Equipment, Inc., through Lydia M. Tern, moves under Federal Rules of Evidence 407 and 403 to exclude testimony, records, and argument concerning the postincident installation of linked movable stanchions. The motion concerns Pr"
+    },
+    {
+      "id": "LU-4",
+      "document_id": "CA9-SUP-000004-MIL",
+      "page": 3,
+      "quote": "RULE 407",
+      "authority_id": "R407",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; No proof of prior negligence via subsequent measures; discretionary admission for other proper purposes, including disputed feasibility and genuine impeachment. Context: II. RULE 407"
+    },
+    {
+      "id": "LU-5",
+      "document_id": "CA9-SUP-000004-MIL",
+      "page": 4,
+      "quote": "RULE 403",
+      "authority_id": "R403",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; Substantial outweighing by enumerated dangers; individualized discretionary balance, consider alternatives. Context: III. IMPEACHMENT AND RULE 403"
+    },
+    {
+      "id": "LU-6",
+      "document_id": "CA9-SUP-000004-MIL",
+      "page": 4,
+      "quote": "Rule 407",
+      "authority_id": "R407",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; No proof of prior negligence via subsequent measures; discretionary admission for other proper purposes, including disputed feasibility and genuine impeachment. Context: Even assuming a permissible purpose under Rule 407, Rule 403 independently calls for evaluating probative value against unfair prejudice, confusion and misleading the jury. The exhibit's incremental value is limited by the conceded physical capabilit"
+    },
+    {
+      "id": "LU-7",
+      "document_id": "CA9-SUP-000004-MIL",
+      "page": 5,
+      "quote": "Rule 403",
+      "authority_id": "R403",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; Substantial outweighing by enumerated dangers; individualized discretionary balance, consider alternatives. Context: If plaintiff contends that testimony has placed a limited purpose in dispute, counsel should request a conference outside the jury's presence before mentioning the subsequent work. Plaintiff should identify the statement said to create the dispute, t"
+    },
+    {
+      "id": "LU-8",
+      "document_id": "CA9-SUP-000004-MIL",
+      "page": 5,
+      "quote": "Rule 105",
+      "authority_id": "R105",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; If evidence admitted for limited purpose, timely request requires restriction and instruction; not independent entitlement to admission. Context: If plaintiff contends that testimony has placed a limited purpose in dispute, counsel should request a conference outside the jury's presence before mentioning the subsequent work. Plaintiff should identify the statement said to create the dispute, t"
+    },
+    {
+      "id": "LU-9",
+      "document_id": "CA9-SUP-000004-OPP",
+      "page": 1,
+      "quote": "Rule 407",
+      "authority_id": "R407",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; No proof of prior negligence via subsequent measures; discretionary admission for other proper purposes, including disputed feasibility and genuine impeachment. Context: Plaintiff Nora E. Kestrel opposes an unconditional exclusion of the installation evidence. Plaintiff agrees that Rule 407 bars use of subsequent precautions as proof that defendant was negligent. Plaintiff requests a narrower order reserving the poss"
+    },
+    {
+      "id": "LU-10",
+      "document_id": "CA9-SUP-000004-OPP",
+      "page": 3,
+      "quote": "RULE 407",
+      "authority_id": "R407",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; No proof of prior negligence via subsequent measures; discretionary admission for other proper purposes, including disputed feasibility and genuine impeachment. Context: II. RULE 407 PERMITS A LIMITED PURPOSE WHEN IT IS ACTUALLY MATERIAL"
+    },
+    {
+      "id": "LU-11",
+      "document_id": "CA9-SUP-000004-OPP",
+      "page": 4,
+      "quote": "Rule 105",
+      "authority_id": "R105",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; If evidence admitted for limited purpose, timely request requires restriction and instruction; not independent entitlement to admission. Context: Under Rule 105, plaintiff proposes the following instruction if evidence is admitted: \"You may consider this evidence only in evaluating whether the particular precaution discussed was feasible, or, if I identify a particular statement, in evaluating"
+    },
+    {
+      "id": "LU-12",
+      "document_id": "CA9-SUP-000004-OPP",
+      "page": 4,
+      "quote": "Rule 403",
+      "authority_id": "R403",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; Substantial outweighing by enumerated dangers; individualized discretionary balance, consider alternatives. Context: Rule 403 requires more than the existence of some prejudice. If practical feasibility is disputed, the probative value of actual operation of the arrangement may be substantial. The Court can restrict questioning to what the documents actually show a"
+    },
+    {
+      "id": "LU-13",
+      "document_id": "CA9-SUP-000004-OPP",
+      "page": 5,
+      "quote": "Rule 103",
+      "authority_id": "R103",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; Substantial rights, specific offer for excluded evidence, no renewal following definitive ruling. Context: Plaintiff requests that an offer under Rule 103 identify the evidence, purpose, specific testimony and proposed instruction outside the jury's presence. Any definitive ruling should identify the disposition of the proposed limited purposes and preser"
+    },
+    {
+      "id": "LU-14",
+      "document_id": "CA9-SUP-000004-REPL",
+      "page": 2,
+      "quote": "Rule 407",
+      "authority_id": "R407",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; No proof of prior negligence via subsequent measures; discretionary admission for other proper purposes, including disputed feasibility and genuine impeachment. Context: Defendant does not seek a prospective ruling immunizing a witness against genuine impeachment. If the witness makes an assertion that is inconsistent with an identified portion, plaintiff may request a hearing. But allowing evidence to rebut an antic"
+    },
+    {
+      "id": "LU-15",
+      "document_id": "CA9-SUP-000004-REPL",
+      "page": 2,
+      "quote": "Rule 403",
+      "authority_id": "R403",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; Substantial outweighing by enumerated dangers; individualized discretionary balance, consider alternatives. Context: The Court should also weigh Rule 403 independently. The contemplated redaction retains the very feature that creates the prejudicial inference: the subsequent installation. Defendant would need to explain the operational differences, and the jurors c"
+    },
+    {
+      "id": "LU-16",
+      "document_id": "CA9-SUP-000004-REPL",
+      "page": 2,
+      "quote": "Rule 105",
+      "authority_id": "R105",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; If evidence admitted for limited purpose, timely request requires restriction and instruction; not independent entitlement to admission. Context: The Court should also weigh Rule 403 independently. The contemplated redaction retains the very feature that creates the prejudicial inference: the subsequent installation. Defendant would need to explain the operational differences, and the jurors c"
+    },
+    {
+      "id": "LU-17",
+      "document_id": "CA9-SUP-000004-REPL",
+      "page": 3,
+      "quote": "Rule 403",
+      "authority_id": "R403",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; Substantial outweighing by enumerated dangers; individualized discretionary balance, consider alternatives. Context: If plaintiff renews the offer, defendant requests identification of the exact testimony, the offered excerpt, the particular disputed precaution, and the proposed instruction. Defendant reserves its objections to foundation, hearsay, the asserted pur"
+    },
+    {
+      "id": "LU-18",
+      "document_id": "CA9-SUP-000004-PROFFER",
+      "page": 1,
+      "quote": "Rules 407",
+      "authority_id": "R407",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; No proof of prior negligence via subsequent measures; discretionary admission for other proper purposes, including disputed feasibility and genuine impeachment. Context: MS. TERN: We maintain the objection under Rules 407 and 403. We agree the conference should occur here rather than in front of the jury."
+    },
+    {
+      "id": "LU-19",
+      "document_id": "CA9-SUP-000004-PROFFER",
+      "page": 1,
+      "quote": "403",
+      "authority_id": "R403",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; Substantial outweighing by enumerated dangers; individualized discretionary balance, consider alternatives. Context: MS. TERN: We maintain the objection under Rules 407 and 403. We agree the conference should occur here rather than in front of the jury."
+    },
+    {
+      "id": "LU-20",
+      "document_id": "CA9-SUP-000004-PROFFER",
+      "page": 5,
+      "quote": "Rule 403",
+      "authority_id": "R403",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; Substantial outweighing by enumerated dangers; individualized discretionary balance, consider alternatives. Context: THE COURT: Address the proposed limitation and the Rule 403 question."
+    },
+    {
+      "id": "LU-21",
+      "document_id": "CA9-SUP-000004-PROFFER",
+      "page": 5,
+      "quote": "Rule 407",
+      "authority_id": "R407",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; No proof of prior negligence via subsequent measures; discretionary admission for other proper purposes, including disputed feasibility and genuine impeachment. Context: MS. TERN: We have not objected under Rule 407 to those preincident subjects. We do object to bringing the fact of later implementation before the jury."
+    },
+    {
+      "id": "LU-22",
+      "document_id": "CA9-SUP-000004-ORDER",
+      "page": 2,
+      "quote": "RULE 407",
+      "authority_id": "R407",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; No proof of prior negligence via subsequent measures; discretionary admission for other proper purposes, including disputed feasibility and genuine impeachment. Context: I. RULE 407 AND THE FEASIBILITY OFFER"
+    },
+    {
+      "id": "LU-23",
+      "document_id": "CA9-SUP-000004-ORDER",
+      "page": 2,
+      "quote": "402",
+      "authority_id": "R402",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; General relevance admission subject to listed legal exclusions; irrelevant evidence inadmissible. Context: Federal Rule of Evidence 407 excludes proof of later precautions when offered to establish earlier negligence or culpable conduct, but permits consideration for a distinct purpose, including the feasibility of a precaution when disputed. The Court mu"
+    },
+    {
+      "id": "LU-24",
+      "document_id": "CA9-SUP-000004-ORDER",
+      "page": 2,
+      "quote": "403",
+      "authority_id": "R403",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; Substantial outweighing by enumerated dangers; individualized discretionary balance, consider alternatives. Context: Federal Rule of Evidence 407 excludes proof of later precautions when offered to establish earlier negligence or culpable conduct, but permits consideration for a distinct purpose, including the feasibility of a precaution when disputed. The Court mu"
+    },
+    {
+      "id": "LU-25",
+      "document_id": "CA9-SUP-000004-ORDER",
+      "page": 3,
+      "quote": "RULE 403",
+      "authority_id": "R403",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; Substantial outweighing by enumerated dangers; individualized discretionary balance, consider alternatives. Context: II. IMPEACHMENT AND INDEPENDENT RULE 403 ANALYSIS"
+    },
+    {
+      "id": "LU-26",
+      "document_id": "CA9-SUP-000004-ORDER",
+      "page": 3,
+      "quote": "Rule 407",
+      "authority_id": "R407",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; No proof of prior negligence via subsequent measures; discretionary admission for other proper purposes, including disputed feasibility and genuine impeachment. Context: Even assuming that the evidence could be used for one or both limited purposes under Rule 407, the Court excludes the offered passages under Rule 403. Their probative value is not zero: the completed arrangement used the existing floor and doorway, a"
+    },
+    {
+      "id": "LU-27",
+      "document_id": "CA9-SUP-000004-ORDER",
+      "page": 4,
+      "quote": "Rule 105",
+      "authority_id": "R105",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; If evidence admitted for limited purpose, timely request requires restriction and instruction; not independent entitlement to admission. Context: Plaintiff proposes retention of selected portions of pages 2 and 3 of Exhibit 6, with omissions marked and the staging change and comparison limitations retained. The Court has considered that narrower presentation. The proposed redaction does not co"
+    },
+    {
+      "id": "LU-28",
+      "document_id": "CA9-SUP-000004-ORDER",
+      "page": 4,
+      "quote": "Federal Rule of Evidence 103",
+      "authority_id": "R103",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; Substantial rights, specific offer for excluded evidence, no renewal following definitive ruling. Context: The Court's ruling is definitive under Federal Rule of Evidence 103 as to the offer described at the conference. The clerk shall retain the complete four-page Proffer Exhibit 6 and the separate transcript of today's proceedings as part of the record "
+    },
+    {
+      "id": "LU-29",
+      "document_id": "CA9-SUP-000004-JUD",
+      "page": 1,
+      "quote": "Federal Rules of Civil Procedure 49",
+      "authority_id": "C49",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; Written special verdict and necessary instructions; unanswered conditional questions are not actually returned findings. Context: In accordance with the returned special verdict and Federal Rules of Civil Procedure 49 and 58, final judgment is entered in favor of Bracken Quay Equipment, Inc., and against Nora E. Kestrel. Plaintiff takes nothing on the claim asserted in the comp"
+    },
+    {
+      "id": "LU-30",
+      "document_id": "CA9-SUP-000004-JUD",
+      "page": 1,
+      "quote": "58",
+      "authority_id": "C58",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; Separate judgment; court approves form on special verdict; docket entry and separate document establish entry, costs ordinarily do not delay. Context: In accordance with the returned special verdict and Federal Rules of Civil Procedure 49 and 58, final judgment is entered in favor of Bracken Quay Equipment, Inc., and against Nora E. Kestrel. Plaintiff takes nothing on the claim asserted in the comp"
+    },
+    {
+      "id": "LU-31",
+      "document_id": "CA9-SUP-000004-NOA",
+      "page": 1,
+      "quote": "Federal Rule of Appellate Procedure 3",
+      "authority_id": "A3",
+      "pin_id": "P1",
+      "use": "support",
+      "claimed_weight": "text",
+      "analysis": "Lower-record legal reference; Notice encompasses merged interlocutory rulings. Context: The appeal encompasses the interlocutory evidentiary order entered July 22, 2026 resolving plaintiff's limited-purpose offer of Proffer Exhibit 6, to the extent that order merges into the final judgment. This identification does not limit the scope o"
+    }
   ],
-  "legal_uses": [],
   "research": {
     "schema_version": 1,
     "cutoff": "2026-11-27",
@@ -5900,7 +8310,1676 @@
         "effective_to": null
       }
     ],
-    "document_audits": [],
+    "document_audits": [
+      {
+        "id": "CA9-SUP-000004-COM",
+        "reviewer": "ChatGPT citation-occurrence review role",
+        "method": "Page-by-page citation occurrence scan and comparison with reviewed authority pins; exact Unicode offsets; short-form antecedents checked.",
+        "scope": "Entire original document; numbered federal rule/statute and reported-case citations; no authority citations in reviewed nonlegal documents.",
+        "status": "passed",
+        "unresolved": [],
+        "occurrences": [
+          {
+            "id": "O1",
+            "page": 2,
+            "offset": 71,
+            "text": "28 U.S.C. § 1332",
+            "authority_id": "J1332",
+            "pin_id": "P1",
+            "form": "statute"
+          }
+        ]
+      },
+      {
+        "id": "CA9-SUP-000004-ANS",
+        "reviewer": "ChatGPT citation-occurrence review role",
+        "method": "Page-by-page citation occurrence scan and comparison with reviewed authority pins; exact Unicode offsets; short-form antecedents checked.",
+        "scope": "Entire original document; numbered federal rule/statute and reported-case citations; no authority citations in reviewed nonlegal documents.",
+        "status": "passed",
+        "unresolved": [],
+        "occurrences": []
+      },
+      {
+        "id": "CA9-SUP-000004-SCHED",
+        "reviewer": "ChatGPT citation-occurrence review role",
+        "method": "Page-by-page citation occurrence scan and comparison with reviewed authority pins; exact Unicode offsets; short-form antecedents checked.",
+        "scope": "Entire original document; numbered federal rule/statute and reported-case citations; no authority citations in reviewed nonlegal documents.",
+        "status": "passed",
+        "unresolved": [],
+        "occurrences": []
+      },
+      {
+        "id": "CA9-SUP-000004-DEP1",
+        "reviewer": "ChatGPT citation-occurrence review role",
+        "method": "Page-by-page citation occurrence scan and comparison with reviewed authority pins; exact Unicode offsets; short-form antecedents checked.",
+        "scope": "Entire original document; numbered federal rule/statute and reported-case citations; no authority citations in reviewed nonlegal documents.",
+        "status": "passed",
+        "unresolved": [],
+        "occurrences": []
+      },
+      {
+        "id": "CA9-SUP-000004-DEP2",
+        "reviewer": "ChatGPT citation-occurrence review role",
+        "method": "Page-by-page citation occurrence scan and comparison with reviewed authority pins; exact Unicode offsets; short-form antecedents checked.",
+        "scope": "Entire original document; numbered federal rule/statute and reported-case citations; no authority citations in reviewed nonlegal documents.",
+        "status": "passed",
+        "unresolved": [],
+        "occurrences": []
+      },
+      {
+        "id": "CA9-SUP-000004-PTO",
+        "reviewer": "ChatGPT citation-occurrence review role",
+        "method": "Page-by-page citation occurrence scan and comparison with reviewed authority pins; exact Unicode offsets; short-form antecedents checked.",
+        "scope": "Entire original document; numbered federal rule/statute and reported-case citations; no authority citations in reviewed nonlegal documents.",
+        "status": "passed",
+        "unresolved": [],
+        "occurrences": []
+      },
+      {
+        "id": "CA9-SUP-000004-MIL",
+        "reviewer": "ChatGPT citation-occurrence review role",
+        "method": "Page-by-page citation occurrence scan and comparison with reviewed authority pins; exact Unicode offsets; short-form antecedents checked.",
+        "scope": "Entire original document; numbered federal rule/statute and reported-case citations; no authority citations in reviewed nonlegal documents.",
+        "status": "passed",
+        "unresolved": [],
+        "occurrences": [
+          {
+            "id": "O1",
+            "page": 1,
+            "offset": 312,
+            "text": "Federal Rules of Evidence 407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O2",
+            "page": 1,
+            "offset": 346,
+            "text": "403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O3",
+            "page": 3,
+            "offset": 4,
+            "text": "RULE 407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O4",
+            "page": 3,
+            "offset": 13,
+            "text": "Rule 407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O5",
+            "page": 3,
+            "offset": 243,
+            "text": "Fed. R. Evid. 407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O6",
+            "page": 4,
+            "offset": 21,
+            "text": "RULE 403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O7",
+            "page": 4,
+            "offset": 966,
+            "text": "Rule 407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O8",
+            "page": 4,
+            "offset": 976,
+            "text": "Rule 403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O9",
+            "page": 5,
+            "offset": 845,
+            "text": "Rule 403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O10",
+            "page": 5,
+            "offset": 867,
+            "text": "Rule 105",
+            "authority_id": "R105",
+            "pin_id": "P1",
+            "form": "rule"
+          }
+        ]
+      },
+      {
+        "id": "CA9-SUP-000004-OPP",
+        "reviewer": "ChatGPT citation-occurrence review role",
+        "method": "Page-by-page citation occurrence scan and comparison with reviewed authority pins; exact Unicode offsets; short-form antecedents checked.",
+        "scope": "Entire original document; numbered federal rule/statute and reported-case citations; no authority citations in reviewed nonlegal documents.",
+        "status": "passed",
+        "unresolved": [],
+        "occurrences": [
+          {
+            "id": "O1",
+            "page": 1,
+            "offset": 336,
+            "text": "Rule 407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O2",
+            "page": 3,
+            "offset": 4,
+            "text": "RULE 407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O3",
+            "page": 3,
+            "offset": 68,
+            "text": "Federal Rule of Evidence 407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O4",
+            "page": 4,
+            "offset": 613,
+            "text": "Rule 105",
+            "authority_id": "R105",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O5",
+            "page": 4,
+            "offset": 1098,
+            "text": "Rule 403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O6",
+            "page": 5,
+            "offset": 519,
+            "text": "Rule 103",
+            "authority_id": "R103",
+            "pin_id": "P1",
+            "form": "rule"
+          }
+        ]
+      },
+      {
+        "id": "CA9-SUP-000004-REPL",
+        "reviewer": "ChatGPT citation-occurrence review role",
+        "method": "Page-by-page citation occurrence scan and comparison with reviewed authority pins; exact Unicode offsets; short-form antecedents checked.",
+        "scope": "Entire original document; numbered federal rule/statute and reported-case citations; no authority citations in reviewed nonlegal documents.",
+        "status": "passed",
+        "unresolved": [],
+        "occurrences": [
+          {
+            "id": "O1",
+            "page": 2,
+            "offset": 915,
+            "text": "Rule 407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O2",
+            "page": 2,
+            "offset": 982,
+            "text": "Rule 403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O3",
+            "page": 2,
+            "offset": 1304,
+            "text": "Rule 105",
+            "authority_id": "R105",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O4",
+            "page": 3,
+            "offset": 762,
+            "text": "Rule 403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          }
+        ]
+      },
+      {
+        "id": "CA9-SUP-000004-ROUTE",
+        "reviewer": "ChatGPT citation-occurrence review role",
+        "method": "Page-by-page citation occurrence scan and comparison with reviewed authority pins; exact Unicode offsets; short-form antecedents checked.",
+        "scope": "Entire original document; numbered federal rule/statute and reported-case citations; no authority citations in reviewed nonlegal documents.",
+        "status": "passed",
+        "unresolved": [],
+        "occurrences": []
+      },
+      {
+        "id": "CA9-SUP-000004-LOG",
+        "reviewer": "ChatGPT citation-occurrence review role",
+        "method": "Page-by-page citation occurrence scan and comparison with reviewed authority pins; exact Unicode offsets; short-form antecedents checked.",
+        "scope": "Entire original document; numbered federal rule/statute and reported-case citations; no authority citations in reviewed nonlegal documents.",
+        "status": "passed",
+        "unresolved": [],
+        "occurrences": []
+      },
+      {
+        "id": "CA9-SUP-000004-INC",
+        "reviewer": "ChatGPT citation-occurrence review role",
+        "method": "Page-by-page citation occurrence scan and comparison with reviewed authority pins; exact Unicode offsets; short-form antecedents checked.",
+        "scope": "Entire original document; numbered federal rule/statute and reported-case citations; no authority citations in reviewed nonlegal documents.",
+        "status": "passed",
+        "unresolved": [],
+        "occurrences": []
+      },
+      {
+        "id": "CA9-SUP-000004-MED",
+        "reviewer": "ChatGPT citation-occurrence review role",
+        "method": "Page-by-page citation occurrence scan and comparison with reviewed authority pins; exact Unicode offsets; short-form antecedents checked.",
+        "scope": "Entire original document; numbered federal rule/statute and reported-case citations; no authority citations in reviewed nonlegal documents.",
+        "status": "passed",
+        "unresolved": [],
+        "occurrences": []
+      },
+      {
+        "id": "CA9-SUP-000004-LOSS",
+        "reviewer": "ChatGPT citation-occurrence review role",
+        "method": "Page-by-page citation occurrence scan and comparison with reviewed authority pins; exact Unicode offsets; short-form antecedents checked.",
+        "scope": "Entire original document; numbered federal rule/statute and reported-case citations; no authority citations in reviewed nonlegal documents.",
+        "status": "passed",
+        "unresolved": [],
+        "occurrences": []
+      },
+      {
+        "id": "CA9-SUP-000004-CHANGE",
+        "reviewer": "ChatGPT citation-occurrence review role",
+        "method": "Page-by-page citation occurrence scan and comparison with reviewed authority pins; exact Unicode offsets; short-form antecedents checked.",
+        "scope": "Entire original document; numbered federal rule/statute and reported-case citations; no authority citations in reviewed nonlegal documents.",
+        "status": "passed",
+        "unresolved": [],
+        "occurrences": []
+      },
+      {
+        "id": "CA9-SUP-000004-PROFFER",
+        "reviewer": "ChatGPT citation-occurrence review role",
+        "method": "Page-by-page citation occurrence scan and comparison with reviewed authority pins; exact Unicode offsets; short-form antecedents checked.",
+        "scope": "Entire original document; numbered federal rule/statute and reported-case citations; no authority citations in reviewed nonlegal documents.",
+        "status": "passed",
+        "unresolved": [],
+        "occurrences": [
+          {
+            "id": "O1",
+            "page": 1,
+            "offset": 1201,
+            "text": "Rules 407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O2",
+            "page": 1,
+            "offset": 1215,
+            "text": "403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O3",
+            "page": 5,
+            "offset": 51,
+            "text": "Rule 403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O4",
+            "page": 5,
+            "offset": 1814,
+            "text": "Rule 407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          }
+        ]
+      },
+      {
+        "id": "CA9-SUP-000004-ORDER",
+        "reviewer": "ChatGPT citation-occurrence review role",
+        "method": "Page-by-page citation occurrence scan and comparison with reviewed authority pins; exact Unicode offsets; short-form antecedents checked.",
+        "scope": "Entire original document; numbered federal rule/statute and reported-case citations; no authority citations in reviewed nonlegal documents.",
+        "status": "passed",
+        "unresolved": [],
+        "occurrences": [
+          {
+            "id": "O1",
+            "page": 2,
+            "offset": 3,
+            "text": "RULE 407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O2",
+            "page": 2,
+            "offset": 38,
+            "text": "Federal Rule of Evidence 407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O3",
+            "page": 2,
+            "offset": 454,
+            "text": "Fed. R. Evid. 407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O4",
+            "page": 2,
+            "offset": 473,
+            "text": "402",
+            "authority_id": "R402",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O5",
+            "page": 2,
+            "offset": 478,
+            "text": "403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O6",
+            "page": 2,
+            "offset": 2174,
+            "text": "Rule 407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O7",
+            "page": 3,
+            "offset": 32,
+            "text": "RULE 403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O8",
+            "page": 3,
+            "offset": 745,
+            "text": "Rule 407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O9",
+            "page": 3,
+            "offset": 801,
+            "text": "Rule 403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O10",
+            "page": 4,
+            "offset": 439,
+            "text": "Rule 105",
+            "authority_id": "R105",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O11",
+            "page": 4,
+            "offset": 1198,
+            "text": "Federal Rule of Evidence 103",
+            "authority_id": "R103",
+            "pin_id": "P1",
+            "form": "rule"
+          }
+        ]
+      },
+      {
+        "id": "CA9-SUP-000004-INSTR",
+        "reviewer": "ChatGPT citation-occurrence review role",
+        "method": "Page-by-page citation occurrence scan and comparison with reviewed authority pins; exact Unicode offsets; short-form antecedents checked.",
+        "scope": "Entire original document; numbered federal rule/statute and reported-case citations; no authority citations in reviewed nonlegal documents.",
+        "status": "passed",
+        "unresolved": [],
+        "occurrences": []
+      },
+      {
+        "id": "CA9-SUP-000004-VER",
+        "reviewer": "ChatGPT citation-occurrence review role",
+        "method": "Page-by-page citation occurrence scan and comparison with reviewed authority pins; exact Unicode offsets; short-form antecedents checked.",
+        "scope": "Entire original document; numbered federal rule/statute and reported-case citations; no authority citations in reviewed nonlegal documents.",
+        "status": "passed",
+        "unresolved": [],
+        "occurrences": []
+      },
+      {
+        "id": "CA9-SUP-000004-JUD",
+        "reviewer": "ChatGPT citation-occurrence review role",
+        "method": "Page-by-page citation occurrence scan and comparison with reviewed authority pins; exact Unicode offsets; short-form antecedents checked.",
+        "scope": "Entire original document; numbered federal rule/statute and reported-case citations; no authority citations in reviewed nonlegal documents.",
+        "status": "passed",
+        "unresolved": [],
+        "occurrences": [
+          {
+            "id": "O1",
+            "page": 1,
+            "offset": 516,
+            "text": "Federal Rules of Civil Procedure 49",
+            "authority_id": "C49",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O2",
+            "page": 1,
+            "offset": 556,
+            "text": "58",
+            "authority_id": "C58",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O3",
+            "page": 1,
+            "offset": 1058,
+            "text": "Rule 58",
+            "authority_id": "C58",
+            "pin_id": "P1",
+            "form": "rule"
+          }
+        ]
+      },
+      {
+        "id": "CA9-SUP-000004-TRIAL",
+        "reviewer": "ChatGPT citation-occurrence review role",
+        "method": "Page-by-page citation occurrence scan and comparison with reviewed authority pins; exact Unicode offsets; short-form antecedents checked.",
+        "scope": "Entire original document; numbered federal rule/statute and reported-case citations; no authority citations in reviewed nonlegal documents.",
+        "status": "passed",
+        "unresolved": [],
+        "occurrences": []
+      },
+      {
+        "id": "CA9-SUP-000004-NOA",
+        "reviewer": "ChatGPT citation-occurrence review role",
+        "method": "Page-by-page citation occurrence scan and comparison with reviewed authority pins; exact Unicode offsets; short-form antecedents checked.",
+        "scope": "Entire original document; numbered federal rule/statute and reported-case citations; no authority citations in reviewed nonlegal documents.",
+        "status": "passed",
+        "unresolved": [],
+        "occurrences": [
+          {
+            "id": "O1",
+            "page": 1,
+            "offset": 659,
+            "text": "Federal Rule of Appellate Procedure 3",
+            "authority_id": "A3",
+            "pin_id": "P1",
+            "form": "rule"
+          }
+        ]
+      },
+      {
+        "id": "CA9-SUP-000004-TD",
+        "reviewer": "ChatGPT citation-occurrence review role",
+        "method": "Page-by-page citation occurrence scan and comparison with reviewed authority pins; exact Unicode offsets; short-form antecedents checked.",
+        "scope": "Entire original document; numbered federal rule/statute and reported-case citations; no authority citations in reviewed nonlegal documents.",
+        "status": "passed",
+        "unresolved": [],
+        "occurrences": []
+      },
+      {
+        "id": "CA9-SUP-000004-BRORD",
+        "reviewer": "ChatGPT citation-occurrence review role",
+        "method": "Page-by-page citation occurrence scan and comparison with reviewed authority pins; exact Unicode offsets; short-form antecedents checked.",
+        "scope": "Entire original document; numbered federal rule/statute and reported-case citations; no authority citations in reviewed nonlegal documents.",
+        "status": "passed",
+        "unresolved": [],
+        "occurrences": []
+      },
+      {
+        "id": "CA9-SUP-000004-OPEN",
+        "reviewer": "ChatGPT citation-occurrence review role",
+        "method": "Page-by-page citation occurrence scan and comparison with reviewed authority pins; exact Unicode offsets; short-form antecedents checked.",
+        "scope": "Entire original document; numbered federal rule/statute and reported-case citations; no authority citations in reviewed nonlegal documents.",
+        "status": "passed",
+        "unresolved": [],
+        "occurrences": [
+          {
+            "id": "O1",
+            "page": 2,
+            "offset": 292,
+            "text": "Rule 403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O2",
+            "page": 3,
+            "offset": 21,
+            "text": "Anderson v. Malloy, 700 F.2d 1208, 1213–14 (8th Cir. 1983)",
+            "authority_id": "AND",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O3",
+            "page": 3,
+            "offset": 106,
+            "text": "Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020)",
+            "authority_id": "BARR",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O4",
+            "page": 3,
+            "offset": 207,
+            "text": "Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), as amended, 805 F.2d 337 (9th Cir. 1986)",
+            "authority_id": "GAUTH",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O5",
+            "page": 3,
+            "offset": 337,
+            "text": "Hardy v. Chemetron Corp., 870 F.2d 1007, 1010–12 (5th Cir. 1989)",
+            "authority_id": "HARDY",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O6",
+            "page": 3,
+            "offset": 428,
+            "text": "United States v. Hinkson, 585 F.3d 1247, 1261–62 (9th Cir. 2009) (en banc)",
+            "authority_id": "HINK",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O7",
+            "page": 3,
+            "offset": 538,
+            "text": "Johnson v. Liquor & Cannabis Bd., 197 Wn.2d 605, 618–21, 486 P.3d 125 (2021)",
+            "authority_id": "JOHN",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O8",
+            "page": 3,
+            "offset": 653,
+            "text": "28 U.S.C. §§ 1291",
+            "authority_id": "J1291",
+            "pin_id": "P1",
+            "form": "statute"
+          },
+          {
+            "id": "O9",
+            "page": 3,
+            "offset": 672,
+            "text": "1332",
+            "authority_id": "J1332",
+            "pin_id": "P1",
+            "form": "statute"
+          },
+          {
+            "id": "O10",
+            "page": 3,
+            "offset": 678,
+            "text": "2111",
+            "authority_id": "J2111",
+            "pin_id": "P1",
+            "form": "statute"
+          },
+          {
+            "id": "O11",
+            "page": 3,
+            "offset": 683,
+            "text": "Fed. R. App. P. 3",
+            "authority_id": "A3",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O12",
+            "page": 3,
+            "offset": 702,
+            "text": "4(a)(1)(A)",
+            "authority_id": "A4",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O13",
+            "page": 3,
+            "offset": 713,
+            "text": "Fed. R. Civ. P. 61",
+            "authority_id": "C61",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O14",
+            "page": 3,
+            "offset": 732,
+            "text": "Fed. R. Evid. 103",
+            "authority_id": "R103",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O15",
+            "page": 3,
+            "offset": 751,
+            "text": "105",
+            "authority_id": "R105",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O16",
+            "page": 3,
+            "offset": 756,
+            "text": "402",
+            "authority_id": "R402",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O17",
+            "page": 3,
+            "offset": 761,
+            "text": "403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O18",
+            "page": 3,
+            "offset": 766,
+            "text": "407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O19",
+            "page": 4,
+            "offset": 83,
+            "text": "28 U.S.C. § 1332(a)",
+            "authority_id": "J1332",
+            "pin_id": "P1",
+            "form": "statute"
+          },
+          {
+            "id": "O20",
+            "page": 4,
+            "offset": 532,
+            "text": "28 U.S.C. § 1291",
+            "authority_id": "J1291",
+            "pin_id": "P1",
+            "form": "statute"
+          },
+          {
+            "id": "O21",
+            "page": 4,
+            "offset": 713,
+            "text": "Fed. R. App. P. 4(a)(1)(A)",
+            "authority_id": "A4",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O22",
+            "page": 4,
+            "offset": 809,
+            "text": "Fed. R. App. P. 3(c)(4)",
+            "authority_id": "A3",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O23",
+            "page": 5,
+            "offset": 216,
+            "text": "Fed. R. Evid. 407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O24",
+            "page": 5,
+            "offset": 263,
+            "text": "Rule 403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O25",
+            "page": 9,
+            "offset": 313,
+            "text": "Rule 403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O26",
+            "page": 10,
+            "offset": 20,
+            "text": "Rule 407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O27",
+            "page": 10,
+            "offset": 882,
+            "text": "Rule 403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O28",
+            "page": 11,
+            "offset": 164,
+            "text": "United States v. Hinkson, 585 F.3d 1247, 1261–62 (9th Cir. 2009) (en banc)",
+            "authority_id": "HINK",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O29",
+            "page": 11,
+            "offset": 340,
+            "text": "Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020)",
+            "authority_id": "BARR",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O30",
+            "page": 11,
+            "offset": 561,
+            "text": "Fed. R. Evid. 103(a)(2)",
+            "authority_id": "R103",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O31",
+            "page": 11,
+            "offset": 680,
+            "text": "Rule 103(b)",
+            "authority_id": "R103",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O32",
+            "page": 12,
+            "offset": 52,
+            "text": "Fed. R. Evid. 407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O33",
+            "page": 12,
+            "offset": 413,
+            "text": "Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), as amended, 805 F.2d 337 (9th Cir. 1986)",
+            "authority_id": "GAUTH",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O34",
+            "page": 13,
+            "offset": 51,
+            "text": "Anderson v. Malloy, 700 F.2d 1208, 1213–14 (8th Cir. 1983)",
+            "authority_id": "AND",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O35",
+            "page": 13,
+            "offset": 1357,
+            "text": "Johnson v. Liquor & Cannabis Bd., 197 Wn.2d 605, 618–21, 486 P.3d 125 (2021)",
+            "authority_id": "JOHN",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O36",
+            "page": 14,
+            "offset": 111,
+            "text": "Hardy v. Chemetron Corp., 870 F.2d 1007, 1010–12 (5th Cir. 1989)",
+            "authority_id": "HARDY",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O37",
+            "page": 14,
+            "offset": 1323,
+            "text": "Rule 105",
+            "authority_id": "R105",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O38",
+            "page": 15,
+            "offset": 21,
+            "text": "RULE 403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O39",
+            "page": 15,
+            "offset": 37,
+            "text": "Fed. R. Evid. 403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O40",
+            "page": 15,
+            "offset": 727,
+            "text": "Fed. R. Evid. 105",
+            "authority_id": "R105",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O41",
+            "page": 16,
+            "offset": 30,
+            "text": "Fed. R. Evid. 103(a)",
+            "authority_id": "R103",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O42",
+            "page": 16,
+            "offset": 52,
+            "text": "Fed. R. Civ. P. 61",
+            "authority_id": "C61",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O43",
+            "page": 16,
+            "offset": 76,
+            "text": "28 U.S.C. § 2111",
+            "authority_id": "J2111",
+            "pin_id": "P1",
+            "form": "statute"
+          },
+          {
+            "id": "O44",
+            "page": 16,
+            "offset": 140,
+            "text": "Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020)",
+            "authority_id": "BARR",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O45",
+            "page": 17,
+            "offset": 326,
+            "text": "Rules 407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O46",
+            "page": 17,
+            "offset": 337,
+            "text": "403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O47",
+            "page": 17,
+            "offset": 345,
+            "text": "105",
+            "authority_id": "R105",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O48",
+            "page": 18,
+            "offset": 441,
+            "text": "Fed. R. App. P. 32(a)(7)(B)",
+            "authority_id": "A32",
+            "pin_id": "P1",
+            "form": "rule"
+          }
+        ]
+      },
+      {
+        "id": "CA9-SUP-000004-ANSWER",
+        "reviewer": "ChatGPT citation-occurrence review role",
+        "method": "Page-by-page citation occurrence scan and comparison with reviewed authority pins; exact Unicode offsets; short-form antecedents checked.",
+        "scope": "Entire original document; numbered federal rule/statute and reported-case citations; no authority citations in reviewed nonlegal documents.",
+        "status": "passed",
+        "unresolved": [],
+        "occurrences": [
+          {
+            "id": "O1",
+            "page": 2,
+            "offset": 198,
+            "text": "Rule 407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O2",
+            "page": 2,
+            "offset": 321,
+            "text": "Rule 403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O3",
+            "page": 3,
+            "offset": 21,
+            "text": "Anderson v. Malloy, 700 F.2d 1208, 1213–14 (8th Cir. 1983)",
+            "authority_id": "AND",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O4",
+            "page": 3,
+            "offset": 106,
+            "text": "Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020)",
+            "authority_id": "BARR",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O5",
+            "page": 3,
+            "offset": 207,
+            "text": "Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), as amended, 805 F.2d 337 (9th Cir. 1986)",
+            "authority_id": "GAUTH",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O6",
+            "page": 3,
+            "offset": 337,
+            "text": "Hardy v. Chemetron Corp., 870 F.2d 1007, 1010–12 (5th Cir. 1989)",
+            "authority_id": "HARDY",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O7",
+            "page": 3,
+            "offset": 428,
+            "text": "United States v. Hinkson, 585 F.3d 1247, 1261–62 (9th Cir. 2009) (en banc)",
+            "authority_id": "HINK",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O8",
+            "page": 3,
+            "offset": 538,
+            "text": "Johnson v. Liquor & Cannabis Bd., 197 Wn.2d 605, 618–21, 486 P.3d 125 (2021)",
+            "authority_id": "JOHN",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O9",
+            "page": 3,
+            "offset": 653,
+            "text": "28 U.S.C. §§ 1291",
+            "authority_id": "J1291",
+            "pin_id": "P1",
+            "form": "statute"
+          },
+          {
+            "id": "O10",
+            "page": 3,
+            "offset": 672,
+            "text": "1332",
+            "authority_id": "J1332",
+            "pin_id": "P1",
+            "form": "statute"
+          },
+          {
+            "id": "O11",
+            "page": 3,
+            "offset": 678,
+            "text": "2111",
+            "authority_id": "J2111",
+            "pin_id": "P1",
+            "form": "statute"
+          },
+          {
+            "id": "O12",
+            "page": 3,
+            "offset": 683,
+            "text": "Fed. R. App. P. 3",
+            "authority_id": "A3",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O13",
+            "page": 3,
+            "offset": 702,
+            "text": "4(a)(1)(A)",
+            "authority_id": "A4",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O14",
+            "page": 3,
+            "offset": 713,
+            "text": "Fed. R. Civ. P. 61",
+            "authority_id": "C61",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O15",
+            "page": 3,
+            "offset": 732,
+            "text": "Fed. R. Evid. 103",
+            "authority_id": "R103",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O16",
+            "page": 3,
+            "offset": 751,
+            "text": "105",
+            "authority_id": "R105",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O17",
+            "page": 3,
+            "offset": 756,
+            "text": "402",
+            "authority_id": "R402",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O18",
+            "page": 3,
+            "offset": 761,
+            "text": "403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O19",
+            "page": 3,
+            "offset": 766,
+            "text": "407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O20",
+            "page": 4,
+            "offset": 150,
+            "text": "28 U.S.C. § 1332(a)",
+            "authority_id": "J1332",
+            "pin_id": "P1",
+            "form": "statute"
+          },
+          {
+            "id": "O21",
+            "page": 4,
+            "offset": 320,
+            "text": "Fed. R. App. P. 4(a)(1)(A)",
+            "authority_id": "A4",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O22",
+            "page": 4,
+            "offset": 388,
+            "text": "28 U.S.C. § 1291",
+            "authority_id": "J1291",
+            "pin_id": "P1",
+            "form": "statute"
+          },
+          {
+            "id": "O23",
+            "page": 5,
+            "offset": 386,
+            "text": "Rule 403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O24",
+            "page": 9,
+            "offset": 355,
+            "text": "Rule 403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O25",
+            "page": 10,
+            "offset": 54,
+            "text": "Rule 407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O26",
+            "page": 10,
+            "offset": 722,
+            "text": "Rule 407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O27",
+            "page": 10,
+            "offset": 967,
+            "text": "Rule 403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O28",
+            "page": 11,
+            "offset": 25,
+            "text": "Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020)",
+            "authority_id": "BARR",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O29",
+            "page": 11,
+            "offset": 192,
+            "text": "United States v. Hinkson, 585 F.3d 1247, 1261–62 (9th Cir. 2009) (en banc)",
+            "authority_id": "HINK",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O30",
+            "page": 11,
+            "offset": 560,
+            "text": "Fed. R. Evid. 103(a)(2)",
+            "authority_id": "R103",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O31",
+            "page": 11,
+            "offset": 594,
+            "text": "Rule 103(b)",
+            "authority_id": "R103",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O32",
+            "page": 11,
+            "offset": 875,
+            "text": "Barranco",
+            "authority_id": "BARR",
+            "pin_id": "P1",
+            "form": "short",
+            "antecedent_id": "O28"
+          },
+          {
+            "id": "O33",
+            "page": 12,
+            "offset": 30,
+            "text": "RULE 407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O34",
+            "page": 12,
+            "offset": 39,
+            "text": "Fed. R. Evid. 407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O35",
+            "page": 12,
+            "offset": 173,
+            "text": "Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), as amended, 805 F.2d 337 (9th Cir. 1986)",
+            "authority_id": "GAUTH",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O36",
+            "page": 13,
+            "offset": 80,
+            "text": "Anderson v. Malloy, 700 F.2d 1208, 1213–14 (8th Cir. 1983)",
+            "authority_id": "AND",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O37",
+            "page": 13,
+            "offset": 1138,
+            "text": "Johnson v. Liquor & Cannabis Bd., 197 Wn.2d 605, 618–21, 486 P.3d 125 (2021)",
+            "authority_id": "JOHN",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O38",
+            "page": 14,
+            "offset": 107,
+            "text": "Hardy v. Chemetron Corp., 870 F.2d 1007, 1010–12 (5th Cir. 1989)",
+            "authority_id": "HARDY",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O39",
+            "page": 15,
+            "offset": 17,
+            "text": "RULE 403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O40",
+            "page": 15,
+            "offset": 36,
+            "text": "Fed. R. Evid. 403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O41",
+            "page": 15,
+            "offset": 892,
+            "text": "Fed. R. Evid. 105",
+            "authority_id": "R105",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O42",
+            "page": 16,
+            "offset": 135,
+            "text": "Fed. R. Civ. P. 61",
+            "authority_id": "C61",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O43",
+            "page": 16,
+            "offset": 155,
+            "text": "28 U.S.C. § 2111",
+            "authority_id": "J2111",
+            "pin_id": "P1",
+            "form": "statute"
+          },
+          {
+            "id": "O44",
+            "page": 16,
+            "offset": 177,
+            "text": "Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020)",
+            "authority_id": "BARR",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O45",
+            "page": 17,
+            "offset": 63,
+            "text": "Rule 407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O46",
+            "page": 17,
+            "offset": 146,
+            "text": "Rule 403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O47",
+            "page": 18,
+            "offset": 319,
+            "text": "Fed. R. App. P. 32(a)(7)(B)",
+            "authority_id": "A32",
+            "pin_id": "P1",
+            "form": "rule"
+          }
+        ]
+      },
+      {
+        "id": "CA9-SUP-000004-REPLY",
+        "reviewer": "ChatGPT citation-occurrence review role",
+        "method": "Page-by-page citation occurrence scan and comparison with reviewed authority pins; exact Unicode offsets; short-form antecedents checked.",
+        "scope": "Entire original document; numbered federal rule/statute and reported-case citations; no authority citations in reviewed nonlegal documents.",
+        "status": "passed",
+        "unresolved": [],
+        "occurrences": [
+          {
+            "id": "O1",
+            "page": 1,
+            "offset": 439,
+            "text": "Rule 407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O2",
+            "page": 1,
+            "offset": 465,
+            "text": "Rule 403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O3",
+            "page": 2,
+            "offset": 109,
+            "text": "Rule 403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O4",
+            "page": 2,
+            "offset": 251,
+            "text": "Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), as amended, 805 F.2d 337 (9th Cir. 1986)",
+            "authority_id": "GAUTH",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O5",
+            "page": 2,
+            "offset": 354,
+            "text": "Anderson v. Malloy, 700 F.2d 1208, 1213–14 (8th Cir. 1983)",
+            "authority_id": "AND",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O6",
+            "page": 2,
+            "offset": 417,
+            "text": "Hardy v. Chemetron Corp., 870 F.2d 1007, 1010–12 (5th Cir. 1989)",
+            "authority_id": "HARDY",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O7",
+            "page": 2,
+            "offset": 486,
+            "text": "Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020)",
+            "authority_id": "BARR",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O8",
+            "page": 2,
+            "offset": 556,
+            "text": "Fed. R. Evid. 103",
+            "authority_id": "R103",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O9",
+            "page": 2,
+            "offset": 575,
+            "text": "105",
+            "authority_id": "R105",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O10",
+            "page": 2,
+            "offset": 580,
+            "text": "403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O11",
+            "page": 2,
+            "offset": 585,
+            "text": "407",
+            "authority_id": "R407",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O12",
+            "page": 2,
+            "offset": 589,
+            "text": "Fed. R. Civ. P. 61",
+            "authority_id": "C61",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O13",
+            "page": 2,
+            "offset": 609,
+            "text": "28 U.S.C. § 2111",
+            "authority_id": "J2111",
+            "pin_id": "P1",
+            "form": "statute"
+          },
+          {
+            "id": "O14",
+            "page": 3,
+            "offset": 527,
+            "text": "Gauthier v. AMF, Inc., 788 F.2d 634, 638 (9th Cir. 1986), as amended, 805 F.2d 337 (9th Cir. 1986)",
+            "authority_id": "GAUTH",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O15",
+            "page": 3,
+            "offset": 788,
+            "text": "Anderson v. Malloy, 700 F.2d 1208, 1213–14 (8th Cir. 1983)",
+            "authority_id": "AND",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O16",
+            "page": 4,
+            "offset": 468,
+            "text": "Hardy v. Chemetron Corp., 870 F.2d 1007, 1010–12 (5th Cir. 1989)",
+            "authority_id": "HARDY",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O17",
+            "page": 5,
+            "offset": 9,
+            "text": "RULE 403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O18",
+            "page": 5,
+            "offset": 770,
+            "text": "Rule 403",
+            "authority_id": "R403",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O19",
+            "page": 5,
+            "offset": 907,
+            "text": "Rule 105",
+            "authority_id": "R105",
+            "pin_id": "P1",
+            "form": "rule"
+          },
+          {
+            "id": "O20",
+            "page": 6,
+            "offset": 488,
+            "text": "Barranco v. 3D Systems Corp., 952 F.3d 1122, 1127 (9th Cir. 2020)",
+            "authority_id": "BARR",
+            "pin_id": "P1",
+            "form": "full"
+          },
+          {
+            "id": "O21",
+            "page": 8,
+            "offset": 264,
+            "text": "Fed. R. App. P. 32(a)(7)(B)",
+            "authority_id": "A32",
+            "pin_id": "P1",
+            "form": "rule"
+          }
+        ]
+      },
+      {
+        "id": "CA9-SUP-000004-AD",
+        "reviewer": "ChatGPT citation-occurrence review role",
+        "method": "Page-by-page citation occurrence scan and comparison with reviewed authority pins; exact Unicode offsets; short-form antecedents checked.",
+        "scope": "Entire original document; numbered federal rule/statute and reported-case citations; no authority citations in reviewed nonlegal documents.",
+        "status": "passed",
+        "unresolved": [],
+        "occurrences": []
+      }
+    ],
     "issue_searches": [
       {
         "issue_id": "I1",
