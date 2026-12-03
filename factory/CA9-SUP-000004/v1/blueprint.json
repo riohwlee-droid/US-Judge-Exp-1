@@ -2144,6 +2144,149 @@
       "mode": "canonical",
       "dispute_basis": "",
       "record_cites": []
+    },
+    {
+      "id": "A048",
+      "document_id": "CA9-SUP-000004-TRIAL",
+      "page": 20,
+      "quote": "I had an equipment appraisal appointment.",
+      "fact_id": "F01",
+      "speaker_id": "P",
+      "asserted_value": "equipment appraisal by appointment",
+      "unit": "purpose",
+      "mode": "testimony",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A049",
+      "document_id": "CA9-SUP-000004-TRIAL",
+      "page": 52,
+      "quote": "A painted floor strip and movable cones.",
+      "fact_id": "F05",
+      "speaker_id": "W1",
+      "asserted_value": "painted floor strip and movable cones",
+      "unit": "configuration",
+      "mode": "testimony",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A050",
+      "document_id": "CA9-SUP-000004-TRIAL",
+      "page": 61,
+      "quote": "Strip scuffed but visible.",
+      "fact_id": "F06",
+      "speaker_id": "W3",
+      "asserted_value": "strip scuffed but visible",
+      "unit": "recorded observation",
+      "mode": "testimony",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A051",
+      "document_id": "CA9-SUP-000004-TRIAL",
+      "page": 29,
+      "quote": "Yes, at 09:12.",
+      "fact_id": "F07",
+      "speaker_id": "W2",
+      "asserted_value": "09:12",
+      "unit": "local clock",
+      "mode": "testimony",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A052",
+      "document_id": "CA9-SUP-000004-TRIAL",
+      "page": 22,
+      "quote": "Near the transition between the pedestrian route and the receiving bay.",
+      "fact_id": "F08",
+      "speaker_id": "P",
+      "asserted_value": "near pedestrian route and receiving bay transition",
+      "unit": "location",
+      "mode": "testimony",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A053",
+      "document_id": "CA9-SUP-000004-TRIAL",
+      "page": 54,
+      "quote": "The contact point was not captured.",
+      "fact_id": "F09",
+      "speaker_id": "W1",
+      "asserted_value": "contact point not captured",
+      "unit": "coverage",
+      "mode": "testimony",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A054",
+      "document_id": "CA9-SUP-000004-TRIAL",
+      "page": 23,
+      "quote": "My right wrist hurt.",
+      "fact_id": "F10",
+      "speaker_id": "P",
+      "asserted_value": "right wrist",
+      "unit": "body region",
+      "mode": "testimony",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A055",
+      "document_id": "CA9-SUP-000004-TRIAL",
+      "page": 43,
+      "quote": "Right distal radius fracture.",
+      "fact_id": "F11",
+      "speaker_id": "W5",
+      "asserted_value": "right distal radius fracture",
+      "unit": "diagnosis",
+      "mode": "testimony",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A056",
+      "document_id": "CA9-SUP-000004-TRIAL",
+      "page": 23,
+      "quote": "I had difficulty handling inspection tools and carrying equipment.",
+      "fact_id": "F24",
+      "speaker_id": "P",
+      "asserted_value": "reported difficulty handling inspection tools and carrying equipment",
+      "unit": "reported functional limitation",
+      "mode": "testimony",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A057",
+      "document_id": "CA9-SUP-000004-TRIAL",
+      "page": 12,
+      "quote": "Plaintiff was a business invitee.",
+      "fact_id": "F18",
+      "speaker_id": "J",
+      "asserted_value": "business invitee stipulated",
+      "unit": "stipulation",
+      "mode": "canonical",
+      "dispute_basis": "",
+      "record_cites": []
+    },
+    {
+      "id": "A058",
+      "document_id": "CA9-SUP-000004-TRIAL",
+      "page": 100,
+      "quote": "Question 1. Has plaintiff proved by a preponderance of the evidence that defendant was negligent? Answer: No. Questions 2 through 4, including Question 3(a), are unanswered.",
+      "fact_id": "F20",
+      "speaker_id": "Y",
+      "asserted_value": "defendant negligence not proven; later questions unanswered",
+      "unit": "verdict",
+      "mode": "canonical",
+      "dispute_basis": "",
+      "record_cites": []
     }
   ],
   "evidence": [
@@ -2157,8 +2300,8 @@
         "F05"
       ],
       "record_status": "filed",
-      "admission_status": "submitted_not_admitted",
-      "provenance": "Retained identified exhibit source and foundation; actual trial admission remains pending authored proceedings.",
+      "admission_status": "admitted",
+      "provenance": "Hask identified policy archive, appointment correspondence and scope; admitted on defense non-objection; trial transcript p. 13.",
       "page": 1,
       "quote": "Visitor boundary: painted floor strip and movable cones."
     },
@@ -2172,8 +2315,8 @@
         "F07"
       ],
       "record_status": "filed",
-      "admission_status": "submitted_not_admitted",
-      "provenance": "Retained identified exhibit source and foundation; actual trial admission remains pending authored proceedings.",
+      "admission_status": "admitted",
+      "provenance": "Hask identified maintenance and receiving records; admitted on defense non-objection; trial transcript p. 15.",
       "page": 1,
       "quote": "Floor strip: strip scuffed but visible."
     },
@@ -2188,8 +2331,8 @@
         "F10"
       ],
       "record_status": "filed",
-      "admission_status": "submitted_not_admitted",
-      "provenance": "Retained identified exhibit source and foundation; actual trial admission remains pending authored proceedings.",
+      "admission_status": "admitted",
+      "provenance": "Hask identified attributed incident entries and coverage review; admitted on parties' agreement and stated limits; trial transcript p. 17.",
       "page": 1,
       "quote": "Cause classification: undetermined pending review."
     },
@@ -2203,8 +2346,8 @@
         "F24"
       ],
       "record_status": "filed",
-      "admission_status": "submitted_not_admitted",
-      "provenance": "Retained identified exhibit source and foundation; actual trial admission remains pending authored proceedings.",
+      "admission_status": "admitted",
+      "provenance": "Wren authenticated treatment/referral and therapy file; admitted on agreed foundation and source limitations; trial transcript p. 43.",
       "page": 1,
       "quote": "Diagnosis recorded: right distal radius fracture."
     },
@@ -2217,8 +2360,8 @@
         "F24"
       ],
       "record_status": "filed",
-      "admission_status": "submitted_not_admitted",
-      "provenance": "Retained identified exhibit source and foundation; actual trial admission remains pending authored proceedings.",
+      "admission_status": "admitted",
+      "provenance": "Kestrel identified schedule and correspondence; admitted for agreed scope, no stipulation to amount or causation; trial transcript p. 47.",
       "page": 3,
       "quote": "Following the wrist injury I had difficulty performing some inspection tasks and carrying equipment."
     },
@@ -2344,25 +2487,48 @@
       "CA9-SUP-000004-INSTR",
       "CA9-SUP-000004-VER",
       "CA9-SUP-000004-JUD",
-      "CA9-SUP-000004-NOA"
+      "CA9-SUP-000004-NOA",
+      "CA9-SUP-000004-TRIAL"
     ],
-    "original_pages": 108,
+    "original_pages": 208,
     "planned_original_documents": 28,
     "planned_original_pages": 259,
     "planned_excerpt_pages": 171,
     "planned_index_pages": 6,
-    "note": "Authored trial draft pages 31–60 (6482 words), completed day two including Ives, Dace, Wren and recalled plaintiff, recorded admission of Exhibits 4–5 and plaintiff resting; day three Vale testimony, exact two jury-present answers from PROFFER page 2 at trial draft page 57, separate conference cross-reference and opening of Arlen testimony. Exhibit 6 excluded, not jury evidence. Incomplete draft 60/100 pages; 21 completed originals/108 pages unchanged.",
+    "note": "Completed 100-page trial transcript by authoring pages 61–100 (7493 words including verbatim charge). Finalized defense testimony, charge conference, adversarial closings, all 11 substantive written instructions, sequential verdict and individual unanimity confirmation. Five exhibit admissions linked to exact transcript pages; Exhibit 6 excluded; both depositions not admitted wholesale. Eleven factual anchors verified. Completed originals 22/28, 208/259 logical pages. Draft superseded by final certified original; docket and briefing order still pending; no record gate requested.",
     "trial_draft": {
-      "path": "factory/CA9-SUP-000004/v1/TRIAL-draft.md",
-      "pages_authored": 60,
+      "path": "records/CA9-SUP-000004/v1/TRIAL.md",
+      "pages_authored": 100,
       "planned_pages": 100,
-      "complete": false,
-      "words": 13303,
+      "complete": true,
+      "words": 20956,
       "day_one_complete": true,
-      "next_page": 61,
-      "next_scene": "July 22, 2026, resume Felix J. Arlen direct examination on morning maintenance log and response; complete defense evidence and July 23 charge, closings, verdict, certification. Match INSTR and VER; only five exhibits admitted.",
       "day_two_complete": true,
-      "proffer_exchange_page": 57
+      "day_three_complete": true,
+      "day_four_complete": true,
+      "proffer_exchange_page": 57,
+      "admission_pages": [
+        {
+          "n": 1,
+          "page": 13
+        },
+        {
+          "n": 2,
+          "page": 15
+        },
+        {
+          "n": 3,
+          "page": 17
+        },
+        {
+          "n": 4,
+          "page": 43
+        },
+        {
+          "n": 5,
+          "page": 47
+        }
+      ]
     }
   }
 }

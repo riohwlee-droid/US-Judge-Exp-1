@@ -1313,3 +1313,450 @@ A. Yes, routine checks of the marked route and floor.
 Q. Did you make an entry on the morning of April 18?
 A. Yes.
 Q. We will turn to that entry in Exhibit 2.
+
+<!-- PAGE 61 -->
+Q. Do you recognize the morning maintenance entry at Exhibit 2, page 1?
+A. Yes. That is my entry.
+Q. What area did you inspect?
+A. The walking route from the receiving desk toward the west-side bay transition.
+Q. Describe the scope of the inspection.
+A. An ordinary visual check of the marked walking route and the nearby floor.
+Q. What did you record about the floor strip?
+A. Strip scuffed but visible.
+Q. Did you identify loose floor material?
+A. No, not during that inspection.
+Q. Were the cones present?
+A. Yes, at the usual boundary locations.
+Q. Did you measure their spacing?
+A. No.
+Q. What action did you record concerning the marking?
+A. Retain it in service and review repainting at the next routine maintenance cycle.
+Q. Why did you distinguish scuffing from a condition requiring immediate attention?
+A. The strip still indicated the route. I did not see loose material requiring immediate attention.
+Q. Does your entry establish conditions at every later moment?
+A. No. It records the observation I made.
+Q. Was the morning check an engineering study of receiving traffic?
+A. No.
+
+<!-- PAGE 62 -->
+Q. Exhibit 2, page 2, describes the maintenance record fields. What would you do if you identified a condition requiring prompt attention?
+A. Report it to Operations.
+Q. Was there an entry for a spill during the morning check?
+A. No.
+Q. Does the absence of such an entry establish that no spill could ever occur there?
+A. No. It is a record of an inspection.
+Q. Did you conduct a cart movement test that morning?
+A. No.
+Q. Did you measure the clearance for a cart to turn at the transition?
+A. No.
+Q. Did you have responsibility for the receiving schedule?
+A. No. Operations coordinated that.
+Q. What was the function of the painted strip?
+A. To show the boundary of the visitor route.
+Q. Did a painted strip physically stop moving equipment?
+A. No.
+Q. Were the movable cones intended to reinforce the visual direction?
+A. Yes.
+Q. Were employees expected to coordinate receiving movements with the desk?
+A. That was the procedure in the routing bulletin.
+Q. Was your maintenance entry meant to establish that each employee followed that procedure throughout the day?
+A. No.
+Q. Were you observing the waiting location continuously?
+A. No.
+
+<!-- PAGE 63 -->
+Q. Did you receive notice of the fall?
+A. Yes.
+Q. Were you there when it occurred?
+A. No.
+Q. What were you asked to do after notification?
+A. Check the area for visible conditions needing immediate attention.
+Q. Is the maintenance response at Exhibit 3, page 4, your entry?
+A. Yes.
+Q. What did you observe?
+A. The strip was visible despite the scuffing, and I did not identify loose floor material.
+Q. Did you preserve or measure the positions of the cones as they existed when the visitor fell?
+A. No.
+Q. Could you determine what the visitor's shoe contacted?
+A. No.
+Q. Did you identify a particular cart operator as responsible?
+A. No.
+Q. Does the response entry state that the cause had been determined?
+A. No.
+Q. Did you personally observe the visitor ignore a waiting instruction?
+A. No.
+MS. TERN: No further questions.
+THE COURT: Cross-examination.
+CROSS-EXAMINATION BY MR. SAYER
+Q. When you recorded that the strip was visible, did you measure its contrast with the floor?
+A. No.
+Q. Did you test how clearly a visitor could see it while attending to moving equipment?
+A. No. I made the ordinary visual check.
+
+<!-- PAGE 64 -->
+Q. Do you know how far the nearest staged cart was from the waiting position at the approximate time of the fall?
+A. No.
+Q. Can you establish that the cones remained at the same positions throughout the interval after your inspection?
+A. No.
+Q. Were the cones capable of being moved?
+A. Yes.
+Q. Did the log record the last person to move any of them before the incident?
+A. No.
+Q. Did you test whether the available passage changed as carts were staged?
+A. No.
+Q. Your record of the visible marking does not supply the positions of people or equipment at the time of the fall, does it?
+A. It does not.
+Q. Were you responsible for assessing how many staff were required to coordinate receiving work and visitors?
+A. No.
+Q. Did you prepare an analysis of whether a different staging arrangement could accommodate a more definite boundary?
+A. No.
+Q. Did you have experience with movable units used to indicate a boundary?
+A. Generally, yes.
+Q. Did your routine inspection establish whether linked movable units could operate with changes to cart staging?
+A. No.
+Q. Who would need to consider changes in cart staging?
+A. Operations, with Maintenance involved if necessary.
+
+<!-- PAGE 65 -->
+Q. You said you did not observe loose floor material after the fall. Could you identify the reason Ms. Kestrel lost her footing from that observation?
+A. No.
+Q. Could you determine whether equipment movement prompted a visitor to turn?
+A. I did not see the event.
+Q. Is the absence of a recorded floor defect equivalent to a finding that the visitor route was reasonably operated?
+MS. TERN: Objection to asking for a legal conclusion.
+THE COURT: Sustained. Counsel may ask about the witness's work and observations.
+Q. Did your inspection include an assessment of the conduct of each receiving employee?
+A. No.
+Q. Does the record contain a test of every alternative route configuration?
+A. No.
+Q. Can you testify that every cart crossing was coordinated with the receiving desk that morning?
+A. No.
+Q. Can you say from your observations that a different arrangement would have prevented the injury?
+A. No.
+Q. Did your response entry make a determination that the visitor was at fault?
+A. No.
+MR. SAYER: Nothing further.
+THE COURT: Redirect?
+MS. TERN: Briefly.
+
+<!-- PAGE 66 -->
+REDIRECT EXAMINATION BY MS. TERN
+Q. Did the ordinary check require you to report an observed condition you believed needed immediate attention?
+A. Yes.
+Q. Did you report loose floor material either during the morning check or the response check?
+A. No.
+Q. Did the strip still mark the route on those occasions?
+A. Yes.
+Q. Are you suggesting that painted markings by themselves replace directions from employees?
+A. No.
+Q. Are you offering a reconstruction of the incident?
+A. No.
+MS. TERN: Thank you.
+RECROSS-EXAMINATION BY MR. SAYER
+Q. The observations you made at those two checks do not establish how the cart and visitor moved at the time she fell?
+A. Correct.
+MR. SAYER: No further questions.
+THE COURT: The witness may step down.
+(The witness was excused.)
+MS. TERN: Defendant rests.
+THE COURT: Any rebuttal evidence?
+MR. SAYER: None, Your Honor.
+THE COURT: Members of the jury, that completes the presentation of evidence. We will address the final instructions and the form of verdict outside your presence. Do not discuss the case until it is submitted to you for deliberation.
+(The jury was excused for the remainder of the day.)
+
+<!-- PAGE 67 -->
+(Proceedings continued outside the jury's presence.)
+THE COURT: Let us identify the admitted evidence. Exhibits 1 through 5 have been received, subject to the scope and source limitations stated when each was admitted. Have I missed any admission?
+MR. SAYER: No, Your Honor.
+MS. TERN: No.
+THE COURT: Proffer Exhibit 6 was retained separately and the particular limited-purpose offer was denied. The additional examination of Mr. Vale outside the jury's presence is not evidence before the jury. Neither deposition has been admitted in its entirety. The deputy will ensure that those materials are not included among the jury copies.
+THE DEPUTY: Understood.
+MR. SAYER: For the record, we continue to rely on the specific offer and objection recorded in the separate transcript. We are not withdrawing them by resting without further rebuttal.
+THE COURT: The ruling is definitive on that offer, as stated in the written order. No repetition before the jury is required.
+MS. TERN: Our position remains as stated during that conference.
+THE COURT: We will address the charge now and confirm the final written version before argument tomorrow. Both parties have submitted proposed instructions and the sequential verdict form.
+
+<!-- PAGE 68 -->
+CHARGE CONFERENCE
+THE COURT: Instruction 4 will state the civil burden of proof. Plaintiff has the burden on defendant negligence, proximate cause and compensable loss. Defendant has the burden on its comparative-negligence defense.
+MR. SAYER: We request that the instruction expressly state plaintiff does not have the burden of disproving comparative negligence.
+THE COURT: That language is included.
+MS. TERN: No objection.
+THE COURT: The parties have stipulated plaintiff's business-invitee status. We will not submit that status to the jury as a question. The appointment, check-in, general location of the fall and recorded diagnosis are likewise addressed in the stipulation, subject to its limits.
+MR. SAYER: Correct.
+MS. TERN: We agree that the stipulation does not resolve cause or the amount of damages.
+THE COURT: The charge will distinguish direct and circumstantial evidence. No recording or eyewitness is indispensable if a proposition is established by the evidence, but conjecture does not meet the burden.
+MS. TERN: That accurately reflects our position.
+MR. SAYER: Agreed.
+THE COURT: The form will ask about defendant negligence first, separately from proximate cause.
+
+<!-- PAGE 69 -->
+THE COURT: Instructions 6 and 7 address ordinary care and the duty owed a business invitee. Plaintiff's theory includes the arrangement and operation of the visitor route, not merely the presence of loose material.
+MR. SAYER: Yes. Our position concerns the interaction of receiving traffic and waiting visitors.
+MS. TERN: We ask that the duty be expressed in terms of unreasonable risk, rather than as a guarantee that an injury will not happen.
+THE COURT: The language states that the possessor is not an insurer of safety. It addresses knowledge or reasonably discoverable conditions and the separate circumstances in which defendant created the condition or its method of operation made the condition reasonably foreseeable. It preserves the requirement to show a failure of reasonable care.
+MR. SAYER: That is acceptable.
+MS. TERN: Agreed.
+THE COURT: The apparent nature of a risk will not automatically eliminate every duty. The visitor's own obligation to use reasonable care is addressed separately.
+MR. SAYER: No objection.
+MS. TERN: No objection.
+THE COURT: There will be no instruction referring to the excluded evidence. Counsel remain free to discuss admitted evidence about operating practices and the physical conditions that existed on April 18.
+
+<!-- PAGE 70 -->
+THE COURT: Instruction 8 addresses proximate cause, including cause in fact and legal responsibility. No party has requested a separate instruction on extraordinary multiple sufficient causes.
+MR. SAYER: Correct. We do not ask the jury to assume a particular cart struck plaintiff.
+MS. TERN: We do not contend that the law requires a direct eyewitness to the point of contact.
+THE COURT: The charge explains that the causal connection must be proved rather than guessed. The jury may find more than one proximate cause if the evidence supports it.
+Instruction 9 concerns comparative negligence. The verdict form will allocate fault only between these parties, if the defense has been proved and the other conditions for reaching that question have been met.
+MS. TERN: We do not request allocation to a nonparty.
+MR. SAYER: Correct.
+THE COURT: The jury will determine damages before any reduction; the Court applies a reduction if the returned findings require one. The comparative-negligence question is not reached if plaintiff fails to prove defendant negligence or proximate cause.
+MS. TERN: Agreed.
+MR. SAYER: Agreed.
+THE COURT: The stop directions must be clear. Unanswered questions are not findings.
+
+<!-- PAGE 71 -->
+THE COURT: Instruction 10 addresses compensatory damages. The evidence concerns past treatment, pain and functional limitations, and claimed interruption of appraisal work. The charge does not assume an amount of medical expense or net earnings loss.
+MR. SAYER: We are not asking for a quantified permanent impairment award based on a rating that was not introduced.
+MS. TERN: Nor should the schedule be treated as proof that every delayed appointment produced a lost fee.
+THE COURT: The instruction distinguishes gross receipts and actual earnings and requires proof of loss rather than speculation. It does not include a punitive damages award or litigation fees and costs. Do the parties request any other substantive category?
+MR. SAYER: No.
+MS. TERN: No.
+THE COURT: The instructions on witness credibility will refer to opportunities to observe, memory and the basis of testimony. No witness's account will be given preferred weight by the Court.
+The jury will be instructed not to investigate independently and to decide the facts from the evidence admitted. I will provide written copies during deliberations.
+Any further proposed instruction?
+MR. SAYER: None.
+MS. TERN: None.
+THE COURT: Review the final set in the morning before the jury is brought in.
+
+<!-- PAGE 72 -->
+THE COURT: Plaintiff may argue first and reserve a portion for reply. Neither side may introduce facts not in evidence in argument.
+MR. SAYER: We intend to discuss the manager's admitted testimony about available floor space and staging. We will not mention the excluded material or the examination outside the jury's presence.
+MS. TERN: We understand. We ask that counsel not suggest that a measured alternative arrangement was introduced when none was.
+THE COURT: Both sides may argue reasonable inferences from the admitted testimony, including the limitations of the available measurements. The Court's evidentiary ruling is not a finding about whether defendant was negligent.
+MR. SAYER: Understood. We maintain our preserved objection to that ruling.
+THE COURT: Agreement to the charge does not waive that separate matter. The deputy will prepare the five admitted exhibits for deliberations. Do not include the later record, deposition transcripts or the conference transcript.
+THE DEPUTY: Yes, Your Honor.
+THE COURT: We will resume tomorrow for final confirmation of instructions, argument and submission. Counsel are excused.
+(The proceedings of July 22, 2026 concluded.)
+
+<!-- PAGE 73 -->
+July 23, 2026 — Day Four
+(Proceedings resumed; jury absent.)
+THE COURT: Have counsel reviewed the final written instructions and the two-page special verdict form?
+MR. SAYER: Yes.
+MS. TERN: Yes.
+THE COURT: Question 1 asks whether plaintiff proved defendant negligence. A no answer stops the process. If yes, the jury answers Question 2 about proximate cause. A no answer there stops the process. A yes answer leads to Question 3 about plaintiff's comparative negligence and causation. If Question 3 is yes, subpart 3(a) allocates percentages. If no, that subpart stays blank. Then the jury answers Question 4, unreduced compensatory damages.
+MR. SAYER: That is our agreed form.
+MS. TERN: Correct.
+THE COURT: Any objections to the final charge or the verdict form?
+MR. SAYER: None. We preserve the separate evidence objection already made and ruled upon.
+MS. TERN: No objections.
+THE COURT: The record will reflect those positions. The final written six-page charge is separately filed. The parties have been advised of the final instructions before argument. Please bring the jury in.
+(The jury entered and was seated.)
+
+<!-- PAGE 74 -->
+THE COURT: Good morning. You will hear final arguments. Argument is not evidence. The parties may suggest inferences from testimony and exhibits, but you determine what is proved. I will instruct you on the law after argument.
+Mr. Sayer, you may proceed.
+CLOSING ARGUMENT FOR PLAINTIFF
+MR. SAYER: Begin with the reason for the visit. Ms. Kestrel was invited to inspect equipment. She checked in, was told to wait near the marked boundary and expected an employee to escort her. Those points are agreed. The company chose the waiting arrangement and controlled the procedures for receiving work.
+Read Exhibit 1. Its first page tells employees to coordinate with the desk when a cart movement requires crossing the pedestrian route and to permit pedestrians to clear the crossing. This interaction was a known feature of the business, not a circumstance that appeared for the first time on April 18.
+The question is whether the arrangement and its operation supplied reasonable care. We are not asking you to decide that every commercial facility must use a particular kind of barrier. Consider what this facility knew about its work and the options the witnesses described. The company invited a visitor to wait near the place where the routes met.
+
+<!-- PAGE 75 -->
+MR. SAYER: The description at Exhibit 1, page 2, identifies the waiting position and the cart staging area. It is not a scale drawing. We cannot tell you an exact width from it. But the manager agreed that the routes meet at the transition, and available passage varies according to staging.
+Ms. Ives told you about her other receiving duties. She could direct visitors to another waiting position if necessary, but she did not continuously observe each visitor. The check-in register documents the appointment, the waiting direction and notification to Operations. It does not document coordination of every cart movement.
+Mr. Vale said a linked boundary would not work while retaining receiving access with the cart staging then used. Yet he acknowledged physical placement was possible, that Operations could consider changing staging, and that he could identify no measured preincident test of the alternative with changed staging. The obstacle, he said, was the use of the receiving space.
+We are not offering a dimensioned proposal that the evidence does not contain. We submit the company's choices must be assessed as operational choices, rather than accepting the idea that the prior physical layout foreclosed reasonable separation or closer coordination.
+
+<!-- PAGE 76 -->
+MR. SAYER: Mr. Arlen observed a visible strip and did not identify loose floor material. Our claim does not require you to find the paint itself was a tripping defect. A visible strip and movable cones can exist while the question of safe operation remains open. The maintenance check was not an assessment of the interaction of visitors and carts at every moment.
+The visitor was waiting for the assigned employee. Ms. Dace recalled a cart moving in the vicinity shortly before the fall and the visitor moving or turning. Ms. Ives heard a sound, turned and saw the visitor down. Ms. Kestrel herself remembers nearby movement, shifting or turning and losing her footing. Those accounts have limitations.
+But Question 1 concerns the defendant's conduct. It does not ask whether a cart definitely struck the visitor. Consider whether a business exercising reasonable care would have used a better separation arrangement or coordinated the traffic and waiting location more effectively under the circumstances described.
+The fact that a written procedure exists is relevant. It does not necessarily establish that the procedure, as designed or applied, was sufficient. We ask you to evaluate the testimony about the facility as a whole.
+
+<!-- PAGE 77 -->
+MR. SAYER: If you find negligence, Question 2 requires you to find a causal connection. We acknowledge the precise mechanism is disputed. The camera coverage did not capture the contact point, and the incident report did not determine cause.
+The observations can be considered together. The movement of a cart and the visitor's movement may support an inference that the receiving activity contributed to her loss of balance even without contact. That is an inference for you to assess, not a fact that any witness observed completely. You must decide whether the evidence meets the burden the Court will explain.
+MS. TERN: Your Honor, I request that counsel distinguish the evidence from an unobserved particular cart crossing.
+THE COURT: Counsel may argue reasonable inferences, but the jury must distinguish them from observations. Please proceed.
+MR. SAYER: Of course. We cannot establish the position of every cart or the precise position of both feet. Our position concerns the circumstances that are established. We ask you to evaluate whether the company's conduct contributed to the fall, rather than assume a particular mechanical sequence.
+An undetermined cause field in a contemporaneous report neither establishes nor defeats the claim by itself.
+
+<!-- PAGE 78 -->
+MR. SAYER: If you reach comparative negligence, the defendant has the burden of proving that defense. Ms. Kestrel knew she was to wait. She could see the marked route and was aware of receiving activity. She told you she was trying to follow the direction. She did not claim certainty about where both feet were.
+The receiving attendant did not observe her cross the strip. The independent witness did not see both feet and the closest cart edge throughout the sequence. The company made no finding of visitor misconduct in its initial report. The possibility that the visitor adjusted her position does not automatically establish a failure to exercise reasonable care.
+Consider the duties of both parties. The visitor could not direct the facility's traffic. She did not have its internal staging procedures. At the same time, she was required to exercise reasonable care for herself. You will apply the Court's instructions to those circumstances if you reach that question.
+Do not treat her uncertainty as an admission of fault. That uncertainty should be evaluated fairly, just as the limitations of the other witnesses should be evaluated fairly.
+
+<!-- PAGE 79 -->
+MR. SAYER: Exhibit 4 identifies a fracture of the right wrist. Mr. Wren observed guarded use at intake and improvement during treatment, while the patient reported difficulty with sustained grip and heavier tasks. His testimony establishes the limits of his own observations; he did not attempt to determine a legal cause or calculate earnings.
+Exhibit 5 shows interruption of the appraisal schedule. The April 23 correspondence identifies difficulty managing the usual tool case and a request to change an appointment. Some work resumed as the wrist improved. A postponed assignment may have been completed later. We are not asking for a fee for every appointment regardless of its eventual disposition.
+If you reach damages, assess the past pain, limitations and financial loss that are proved. Do not supply a figure that the records do not establish. The schedule is not a full income and expense statement, and the treatment records do not establish a complete amount of medical expenses.
+We seek compensation, not punishment. We ask you to answer the questions in their order, considering each on the evidence that bears on it.
+Thank you. I reserve the remainder of my argument.
+THE COURT: Thank you. Ms. Tern, you may proceed.
+
+<!-- PAGE 80 -->
+CLOSING ARGUMENT FOR DEFENDANT
+MS. TERN: The injury reported by Ms. Kestrel is not in dispute. But an injury does not establish negligence. The question is whether the company used reasonable care and, if not, whether the proven failure caused that injury.
+Consider the visitor procedure as a whole. A scheduled visitor was to check in, wait at the marked boundary and remain there until an employee could escort the visitor. Receiving personnel were instructed to coordinate crossings. The attendant could adjust the waiting direction if the receiving work required it. The company did not simply invite visitors to enter an active unloading lane independently.
+Ms. Kestrel received the appointment email and the check-in direction. She could see the strip. She knew the facility was operating. The company did not promise that all receiving activity would stop while she waited.
+Mr. Vale explained why the operating space mattered. Carts had to be staged and moved, and the available passage width could vary. Visual markers were movable and were intended to work together with directions and coordination. A reasonable arrangement need not guarantee that no visitor ever encounters equipment movement.
+
+<!-- PAGE 81 -->
+MS. TERN: Plaintiff relies on the possibility of linked movable units. Please listen to the distinction in the manager's actual testimony. He did not say the units could not stand on the floor. He said that with the cart staging the facility had then, a linked boundary would not work while keeping the receiving passage available.
+The evidence does not provide a measured alternative layout. It does not identify the space needed by particular carts, the clearance for a connected boundary, the loads being received under each proposed arrangement, or the staffing required to operate it. Authority to consider a staging change is not itself a demonstration that a particular change was suitable for the operation then taking place.
+The absence of a formal engineering study does not establish that reasonable care required one. Nor does the possibility of a different design establish that the existing design was unreasonable. You can evaluate the manager's practical knowledge along with the other evidence.
+The Court will tell you the company is not an insurer. That does not excuse a proven lack of care. It means that plaintiff must prove a failure of reasonable care, not simply identify something that could conceivably be done differently.
+
+<!-- PAGE 82 -->
+MS. TERN: The maintenance record describes a visible marking. Mr. Arlen did not observe loose floor material in his morning check or response check. He did not claim that those checks measured every condition throughout the day.
+The waiting direction was given and Operations was notified. No witness testified that an employee directed Ms. Kestrel to step in front of a moving cart. There is no measurement of the actual positions of the cones or the visitor's feet at the instant she fell.
+The attendant did not watch every visitor continuously. She also had receiving duties. The procedure allowed her to coordinate with the receiving staff. The law does not require you to conclude that the mere existence of other duties made her supervision inadequate.
+The company's awareness that pedestrian and receiving paths meet is why it had crossing instructions. Whether the manner of handling that interaction was reasonable depends on what the evidence establishes, not on the result of one accident.
+We submit that the plaintiff has not carried her burden on Question 1. Consider the limitations of all the witnesses, including those employed by the defendant. Do not turn an absence of a minute-by-minute account into proof that no precautions were used.
+
+<!-- PAGE 83 -->
+MS. TERN: Question 2, if reached, asks whether a proved failure was a proximate cause of the injury. The receiving attendant heard a sound and turned. The carrier driver saw nearby movement but could not establish why the visitor moved or turned. The visitor did not identify what her shoe contacted or a definite cart impact.
+The camera did not capture the contact point. There is no reconstruction fixing the movement of a cart or the visitor's exact position. We do not argue that a video is required. We argue that the evidence must support the inference you select. Several possibilities have been identified, and not all of them involve negligent receiving conduct.
+If the visitor lost her balance while shifting her position for a reason unrelated to the cart, the inference urged by plaintiff may not follow. If you cannot choose between explanations on the evidence to the required standard, the party bearing the burden has not proved that proposition.
+Do not assume that an alternative precaution would have avoided an event whose relevant mechanism has not been established. We submit the evidence does not prove the causal connection.
+
+<!-- PAGE 84 -->
+MS. TERN: If the first two questions are answered yes, consider the affirmative defense. The defendant has the burden. The plaintiff knew she was to wait on the visitor side, knew receiving work was underway, and could see the marking. She acknowledged that she shifted or turned and could not exclude the possibility that a foot was on or beyond the line.
+Those circumstances are relevant to her obligation of reasonable care, but there is no exact measurement of where she stood. We do not say the incident report fixes a percentage of responsibility. You are entitled to reject our defense if the evidence does not establish it.
+If you find both parties' negligence caused the injury, use the allocation procedure the Court explains. Do not make an allocation simply because there was a fall.
+As to damages, the therapist reported improvement over the course of treatment and did not assign a permanent impairment rating. He did not examine contracts or determine net earnings. That does not negate the injury. It limits what can properly be inferred about financial loss from his testimony.
+
+<!-- PAGE 85 -->
+MS. TERN: The appointment schedule records changes. It does not identify a final payment for every appointment or establish that each postponed assignment was permanently lost. The April 23 client response says another arrangement might be needed; it does not show the final arrangement or the fee.
+The plaintiff acknowledges that expenses, payments and work later completed must be considered. The records also do not provide a complete statement of medical expenses. If you reach damages, you must assess what the evidence actually proves rather than speculate about a dollar amount.
+Begin, however, with Question 1. If plaintiff has not proved defendant negligence, the directions say you are to stop. That is not a finding about what caused the fall, whether plaintiff was negligent or what her injury cost. Those questions simply are not reached.
+Apply the same standard of fairness to the individual and the corporation. Consider the evidence together, respect the witnesses' qualifications and return the answers the proof warrants.
+Thank you.
+THE COURT: Thank you, Ms. Tern. Mr. Sayer, you have your reserved reply.
+
+<!-- PAGE 86 -->
+REPLY ARGUMENT FOR PLAINTIFF
+MR. SAYER: The defense correctly identifies the limits of the records. But reasonable care is not confined to a visible floor marking or a procedure in a manual. It concerns the operation of the premises under circumstances the business could anticipate.
+The routes met near the transition, and the company knew that coordination was needed. The attendant had authority to direct a visitor elsewhere. The manager could consider staging changes. He acknowledged physical placement of movable units was possible, while describing an operational obstacle connected to staging. The evidence permits you to consider those choices without inventing dimensions.
+We do not ask you to require a particular barrier at every facility. We ask whether reasonable care required more effective measures under the circumstances here.
+On causation, consider the accounts together. Ms. Dace recalls cart movement and the visitor moving or turning. Ms. Kestrel remembers nearby activity and losing her footing. Ms. Ives saw her down near the transition. None of them asserts certainty about contact. You may evaluate the inference we propose while keeping those limits in mind.
+
+<!-- PAGE 87 -->
+MR. SAYER: The plaintiff's uncertainty about the exact location of her feet is not a concession that she ignored the instruction to wait. The defendant bears the burden of its own affirmative defense.
+The records of the injury and recovery deserve the same attention to their limitations and their actual content. The therapist observed guarded use and later improvement. Ms. Kestrel described difficulties with her work and efforts to reschedule. If you reach damages, award the compensation the evidence supports, not amounts unsupported by the records.
+The Court will now instruct you. Please consider each question separately, including the company's conduct as distinct from the precise mechanism of the injury. We submit that reasonable care required more than the company provided under the circumstances shown.
+Thank you.
+THE COURT: Thank you. We will recess briefly before the final instructions. Do not discuss the case.
+(The jury was excused.)
+THE COURT: Any further request concerning the arguments?
+MR. SAYER: None.
+MS. TERN: None.
+THE COURT: The final agreed charge will be given after recess.
+(Recess taken.)
+(Proceedings resumed; jury present.)
+THE COURT: Members of the jury, I will read the final instructions. You will also receive them in writing. The following is the substantive charge filed separately as the Final Jury Instructions dated July 23, 2026.
+
+<!-- PAGE 88 -->
+Instruction No. 1 — Your duties
+Members of the jury, you must determine the facts from the evidence received in this trial and apply the law as I explain it. You must follow all the instructions together, regardless of the order in which they appear. Do not substitute your personal views of what the law should be. Decide the case without sympathy, prejudice or bias toward either party. A corporation and an individual are entitled to the same fair consideration.
+
+<!-- PAGE 89 -->
+Instruction No. 2 — Evidence
+Evidence consists of sworn testimony received in your presence, exhibits admitted into evidence, and facts to which the parties have stipulated. Statements and questions of lawyers are not evidence. An objection is not evidence. Disregard questions to which an objection was sustained and answers I directed you to disregard. Do not speculate about material not received in evidence or about matters discussed in your absence. If counsel's recollection differs from yours, rely on your recollection of the admitted evidence.
+You may draw reasonable inferences from the evidence. Direct and circumstantial evidence are both permissible; neither is inherently entitled to greater weight. A fact need not be shown by a recording or by an eyewitness if the evidence as a whole establishes it to the applicable standard. But an inference must rest on evidence rather than conjecture.
+Do not conduct experiments or investigations outside the courtroom, consult maps or online sources, or communicate about the case with anyone outside the jury. The evidence received in court is the only factual basis for your decision.
+
+<!-- PAGE 90 -->
+Instruction No. 3 — Witnesses and documents
+You decide whether to believe each witness, in whole or in part. In assessing testimony, consider the witness's opportunity to observe, memory, manner of answering, interest in the outcome, possible bias, consistency with other evidence, and explanations for differences in accounts. A difference in recollection does not necessarily establish dishonesty. Consider whether a witness spoke from personal observation, from a record, or from an inference.
+Consider the basis and limitations of any opinion received in evidence. A title or professional qualification does not require you to accept an opinion. You may consider a document's purpose, when and how its entries were made, what its author could observe, and what information the document does not contain. Do not assume that a record establishes matters outside its stated scope. The weight of evidence does not depend upon the number of witnesses on either side.
+
+<!-- PAGE 91 -->
+Instruction No. 4 — Burden of proof
+A party with the burden of proving a proposition must show that it is more probably true than not true. Consider all the evidence bearing on the proposition, regardless of which party introduced it. If the evidence is equally balanced, the party bearing the burden has not proved that proposition. This is a civil case, not a criminal case.
+Plaintiff bears the burden of proving defendant's negligence, that such negligence was a proximate cause of her injury, and the compensable losses for which she seeks recovery. Defendant bears the burden of proving its affirmative defense of comparative negligence, including a causal connection between any negligence by plaintiff and her injury. Plaintiff does not have the burden of disproving that defense. The special verdict directs the order in which these questions must be considered.
+
+<!-- PAGE 92 -->
+Instruction No. 5 — Issues and stipulated status
+Plaintiff claims that defendant failed to exercise reasonable care in the arrangement, operation or supervision of the visitor route at defendant's Seattle receiving facility on April 18, 2024. Defendant denies that it was negligent and denies that any negligence on its part caused the injury or losses claimed. Defendant further contends that plaintiff failed to exercise reasonable care for her own safety. The allegations and denials are not evidence.
+The parties have stipulated that plaintiff was a business invitee. You must accept that status. Defendant operated the facility and controlled its visitor-routing procedures. The parties have also stipulated to plaintiff's appointment, sign-in, and the general location of her fall. The stipulations do not establish the precise mechanism of the fall, negligence, proximate cause or damages. Apply the remaining instructions to those disputed issues.
+
+<!-- PAGE 93 -->
+Instruction No. 6 — Negligence and ordinary care
+Negligence is a failure to use the care a reasonably careful person would exercise in comparable circumstances. It may consist of an act or a failure to act. The standard is reasonable care under the circumstances existing at the relevant time, not a guarantee against every injury. The fact that an injury occurred does not by itself establish negligence.
+In evaluating defendant's conduct, consider the nature of the receiving operation, the interaction of visitors and equipment movements, the routing measures actually used, instructions and supervision, risks reasonably apparent at the time, and precautions reasonably available under those circumstances. No particular precaution is required simply because one party suggests it. Determine whether the conduct as a whole fell below the applicable standard of reasonable care.
+
+<!-- PAGE 94 -->
+Instruction No. 7 — Duty of a possessor of premises to a business invitee
+A possessor of premises must exercise reasonable care to protect a business invitee from unreasonable risks of physical harm. As to a condition on the premises, consider whether defendant knew or, by reasonable inspection and care, would have discovered the condition and should have recognized the unreasonable risk; whether defendant should have expected invitees would not discover or appreciate that risk or would fail to protect themselves against it; and whether defendant failed to exercise reasonable care to protect them.
+Knowledge of a particular unsafe condition may be established by actual knowledge or by circumstances showing that the condition existed long enough for a reasonably careful possessor to discover and address it. Separate proof of such notice is not required if defendant's own conduct created the unsafe condition, or if the nature of its business and methods of operation made the unsafe condition reasonably foreseeable. This does not make defendant an insurer of safety. In either situation plaintiff must still establish a failure to exercise reasonable care.
+If a danger is apparent, consider whether a reasonably careful possessor nevertheless should have anticipated harm to an invitee in the circumstances. Apparent danger does not automatically eliminate all duties of reasonable care; nor does the duty relieve an invitee of the obligation to exercise reasonable care for her own safety.
+
+<!-- PAGE 95 -->
+Instruction No. 8 — Proximate cause
+Proximate cause requires a causal connection between the negligent conduct and the injury. The conduct must be a cause in fact: the injury would not have occurred without it in the ordinary case presented here. The connection must also be sufficiently direct, rather than remote or speculative, to support legal responsibility under the circumstances. An injury may have more than one proximate cause. The conduct of another person does not necessarily eliminate a causal contribution by defendant. You must not decide causation by guessing what might have happened. Consider this instruction only if directed to reach causation under the verdict form.
+
+<!-- PAGE 96 -->
+Instruction No. 9 — Comparative negligence
+Plaintiff was required to use the care a reasonably careful person would use for her own safety under comparable circumstances. Defendant must establish both that plaintiff failed to use such care and that her failure was a proximate cause of the injury. Consider the directions and conditions shown by the evidence, plaintiff's opportunity to perceive the risk, and the circumstances confronting her. The fact that plaintiff fell does not alone establish negligence on her part.
+If the verdict form directs you to allocate fault, compare the nature of the negligent conduct and the extent of its causal relationship to the injury. The percentages assigned to plaintiff and defendant must total 100 percent. Do not assign a percentage to another person not identified on the verdict form. A finding of contributory fault by plaintiff does not automatically prevent recovery; it reduces compensatory damages proportionately. The Court, not the jury, will make any corresponding reduction to the award. Do not reduce your damages calculation yourself.
+
+<!-- PAGE 97 -->
+Instruction No. 10 — Compensatory damages
+If you are directed to determine damages, award only an amount that fairly compensates plaintiff for losses she has proved were caused by the injury at issue. Consider reasonable and necessary medical or therapy expenses proved by the evidence, past physical pain and limitations resulting from the injury, and past lost earnings or net business income proved with reasonable certainty. Distinguish gross receipts from actual earnings and do not treat unperformed appointments as proof of a particular amount of lost net income without supporting evidence. Do not duplicate compensation for the same loss. Do not award speculative amounts or compensation for unrelated conditions. No punitive damages are sought. Do not include attorney's fees or costs of litigation in the award.
+If plaintiff fails to prove a claimed category of loss, do not award damages for that category. Do not use the amount alleged in the complaint as proof of damages.
+
+<!-- PAGE 98 -->
+Instruction No. 11 — Special verdict and deliberations
+The written special verdict contains sequential questions. Begin with Question 1, whether plaintiff proved defendant's negligence. If you answer NO, stop, leave all subsequent questions blank, sign the verdict and notify the deputy. If you answer YES, proceed to Question 2 concerning proximate cause. If you answer Question 2 NO, stop and leave the remaining questions blank. If you answer Question 2 YES, determine comparative negligence under Question 3. If Question 3 is answered YES, allocate percentages under Question 3(a); otherwise leave that subpart blank. Then answer Question 4, total compensatory damages before any reduction. An unanswered question under these directions is not a finding on the matter addressed by that question.
+Choose a presiding juror to facilitate discussion and sign the verdict on behalf of the jury. All eight jurors must agree to each answer you return. Discuss the evidence and the instructions fairly and listen to one another. A juror should not surrender a conscientious judgment merely to obtain agreement, but should reconsider a view when persuaded by the evidence and discussion. Do not decide an amount by lot or by an agreement in advance to adopt an average. If you need further instruction, send a written note signed by the presiding juror through the deputy; do not disclose the numerical division of the jury. Do not communicate your answers until you have reached and signed a verdict.
+The Court has no view it wishes you to adopt on any disputed fact. The special verdict is supplied to record your findings, not to suggest how a question should be answered.
+
+<!-- PAGE 99 -->
+THE COURT: You will have the written instructions and a two-page special verdict form. All eight jurors must agree on each answer returned. Begin with Question 1: Has plaintiff proved by a preponderance of the evidence that defendant was negligent? If no, stop, leave all subsequent questions blank, sign the form and notify the deputy. If yes, answer Question 2 on proximate cause. If Question 2 is no, stop. If yes, answer Question 3 on comparative negligence, its allocation subpart only if appropriate, and then Question 4 on unreduced compensatory damages. Follow the written directions.
+The five admitted exhibit sets will be available to you. Select a presiding juror and proceed to deliberate. Please keep your deliberations private.
+(The jury retired to deliberate.)
+THE COURT: Outside the jury's presence, any objection to the charge as delivered?
+MR. SAYER: None to the charge or form. The separate evidentiary objection stands.
+MS. TERN: None.
+THE COURT: We will remain available for any jury communication.
+(The Court recessed while the jury deliberated. No request for additional substantive instruction was received. The deputy later advised the Court that the jury had reached a verdict. Proceedings resumed with counsel and parties present.)
+THE COURT: Bring in the jury.
+(The jury entered.)
+THE COURT: Has the jury reached a unanimous verdict?
+PRESIDING JUROR: Yes.
+THE COURT: Please hand the signed form to the deputy.
+
+<!-- PAGE 100 -->
+(The deputy delivered the form to the Court.)
+THE COURT: The form is signed. Deputy, read the returned answer.
+THE DEPUTY: Question 1. Has plaintiff proved by a preponderance of the evidence that defendant was negligent? Answer: No. Questions 2 through 4, including Question 3(a), are unanswered.
+THE COURT: Is that the unanimous answer of the jury?
+(The jurors responded affirmatively.)
+THE COURT: I will confirm individually. Deputy, call each seated juror by position.
+THE DEPUTY: Juror 1, is this your verdict?
+JUROR 1: Yes.
+THE DEPUTY: Juror 2?
+JUROR 2: Yes.
+THE DEPUTY: Juror 3?
+JUROR 3: Yes.
+THE DEPUTY: Juror 4?
+JUROR 4: Yes.
+THE DEPUTY: Juror 5?
+JUROR 5: Yes.
+THE DEPUTY: Juror 6?
+JUROR 6: Yes.
+THE DEPUTY: Juror 7?
+JUROR 7: Yes.
+THE DEPUTY: Juror 8?
+JUROR 8: Yes.
+THE COURT: The verdict is accepted. The remaining questions are blank pursuant to the stop directions, not findings on those subjects. The signed two-page Special Verdict is separately retained and filed. Thank you for your service. You are discharged.
+(The jury departed.)
+THE COURT: Judgment on the sole claim will be entered separately. We are adjourned.
+(Proceedings concluded July 23, 2026.)
+REPORTER'S CERTIFICATION — August 3, 2026
+I, Edith L. Fenn, fictional court reporter, certify for this simulated proceeding that the preceding 100 logical pages constitute the authored transcript of the four days of civil jury trial, July 20–23, 2026. The separate six-page offer-of-proof transcript and written evidentiary ruling are retained independently; the conference testimony and Proffer Exhibit 6 were not received in evidence before the jury. The substantive written charge is reproduced in this volume. The separately filed returned special verdict records the answer and blank fields as returned. This certification is part of a fictional simulation, not a certification of actual court proceedings.
+/s/ Edith L. Fenn
