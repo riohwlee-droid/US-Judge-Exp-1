@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "S0018-ca9-jan28-panel-waiting-room",
+  "parent": "S0017-ca9-jan28-preargument",
+  "parent_manifest_sha256": "dc49c17b93420b6adbe1549c97d6f357439e5f0dfa787e73867ea8fc863696b6",
+  "base_revision": 118,
+  "revision": 119,
+  "state_path": "saves/S0018-ca9-jan28-panel-waiting-room/state.json",
+  "events_path": "saves/S0018-ca9-jan28-panel-waiting-room/events.json",
+  "state_digest": "c46825c9aaeb87ba18761243e32d34bdf1e9891b454aee40827063447d20df8c",
+  "events_digest": "6503ebf6e5fef73c101077251605138fc112926741bda65b1343cea8cf81d273"
+}

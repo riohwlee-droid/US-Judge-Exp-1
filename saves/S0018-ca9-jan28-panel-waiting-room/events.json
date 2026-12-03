@@ -1,0 +1,9 @@
+[
+  {
+    "id": "EV-20270128-CA9-PANEL-WAITING-ROOM",
+    "type": "scene.set",
+    "payload": {
+      "scene": "panel_waiting_room_sf_2027_01_28"
+    }
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "request_id": "REQ-20270128-CA9-PANEL-WAITING-ROOM",
+  "request_sha256": "a000d3b601d7f9d281b205be4395bc66628be779f7a0e908bcdbedd91dca30fa",
+  "status": "accepted",
+  "checkpoint": "S0018-ca9-jan28-panel-waiting-room",
+  "revision": 119
+}
